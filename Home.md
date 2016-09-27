@@ -2,12 +2,6 @@ Welcome to the RenderToolbox wiki!
 
 The current version of RenderToolbox is [[RenderToolbox4]].
 
-#### Methods Paper
-We are pleased to have published a [methods paper](http://jov.arvojournals.org/article.aspx?articleid=2121666) which describes the design and usage of a previous version, RenderToolbox3 (version 1.1):
- * Heasly BS, Cottaris NP, Lichtman DP, Xiao B, Brainard DH, "RenderToolbox3: MATLAB tools that facilitate physically based stimulus rendering for vision research", J Vis. 2014 Feb 7, 14(2).
-
-Please cite this paper if you use RenderToolbox in published research.
-
 #### Introductory Pages
 
 | | |
@@ -44,6 +38,12 @@ RenderToolbox comes with a number of [ExampleScenes](https://github.com/RenderTo
 * [[Mappings File Format]]
 * [[Generic Scene Elements]]
 * [[Recipe API]]
+
+#### Methods Paper
+We are pleased to have published a [methods paper](http://jov.arvojournals.org/article.aspx?articleid=2121666) which describes the design and usage of a previous version, RenderToolbox3 (version 1.1):
+ * Heasly BS, Cottaris NP, Lichtman DP, Xiao B, Brainard DH, "RenderToolbox3: MATLAB tools that facilitate physically based stimulus rendering for vision research", J Vis. 2014 Feb 7, 14(2).
+
+Please cite this paper if you use RenderToolbox in published research.
 
 #### RenderToolbox3 team
  * [[About Us]]
