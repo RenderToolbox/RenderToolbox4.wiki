@@ -1,6 +1,6 @@
 The SpectralIllusion recipe produces a color illusion similar to an illusion seen [here](http://www.curiouser.co.uk/illusions/lotto/colour.htm), by Lotto and Purves.  The creation of the illusion relies on a rendering principle tested in the [[SimpleSquare]] scene, that reflected spectrum is obtained as the product of reflectance and illuminant spectra.
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/SpectralIllusion/SpectralIllusionClever%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/SpectralIllusion/SpectralIllusionClever%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -20,14 +20,12 @@ A third "reference" pip has the same reflectance as the target pip but sits on t
 **Note**: this illusion was produced with respect to a chosen target _pixel_ and destination _pixel_, as opposed to whole pips.  The quality of the RGB match between target and destination varies over the pip surfaces because there are illumination gradients.
 
 #### Rendering
-The executive script `MakeSpectralIllusion.m` produced the image above.  It is located at here:
-```
-(path-to-RenderToolbox3)/ExampleScenes/SpectralIllusion/MakeSpectralIllusion.m
-```
-#### Figure
-`MakeSpectralIllusion.m` also produces a figure that examines the rendering in detail.
+Use the script `rtbMakeSpectralIllusion.m` to produce the image above.
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/SpectralIllusion/SpectralIllusionFigure.png]]
+#### Figure
+`rtbMakeSpectralIllusion.m` also produces a figure that examines the rendering in detail.
+
+[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/SpectralIllusion/SpectralIllusionFigure.png]]
 
 The top of the figure shows sRGB representations of 2 scene renderings.  The image on the left is from an "initial" rendering, used to estimate the illumination impinging on the destination pip.  The image on the right is from the final "clever" rendering that contains the visual illusion.  The image on the right is the same as the large image at the top of this page.
 
@@ -35,6 +33,6 @@ The bottom of the figure shows the spectral distributions for the target and des
 
 The topmost plot shows the reflectance spectra specified for the target and destination pixels in the "initial" rendering, and for the destination pixel in the "clever" rendering.  The reflectances are all different.
 
-The middle plot shows the spectra of the illumination impinging on the cube, at the locations corresponding to target and destination image pixels.  These illuminations were calculated for each pixel by dividing the pixel's rendered output spectrum by the specified reflectance spectrum of the corresponding cube facet.  The inferred illumination at the "initial" destination pixel is approximately the same as the inferred illumination at the "clever" destination pixel, indicating that effects of interreflection are negligible for this scene.
+The middle plot shows the spectra of the illumination impinging on the cube, at the locations corresponding to target and destination image pixels.  These illuminations were calculated for each pixel by dividing the pixel's rendered output spectrum by the specified reflectance spectrum of the corresponding cube facet.  The inferred illumination at the "initial" destination pixel is approximately the same as the inferred illumination at the "clever" destination pixel, indicating that effects of [[Interreflection]] are negligible for this scene.
 
 The bottom plot shows the rendered output spectrum for each pixel, obtained directly from Mitsuba.  The output spectrum of the "clever" destination pixel is approximately the same as the output spectrum of the "initial" target pixel, even though the corresponding cube locations have different reflectances and impinging illuminations.
