@@ -1,4 +1,5 @@
-RenderToolbox3 uses a conditions file to organize variables that manipulate the parent scene.  Some variables control the rendering process and these use special keyword names.  Other variables are user-defined and have arbitrary names.  Every variable gets a list of values, and the number of values determines how many variants of the scene should be rendered.
+RenderToolbox3 uses a "Conditions File" to organize variables that manipulate the parent scene.
+Some variables control the rendering process and these use special keyword names.  Other variables are user-defined and have arbitrary names.  Every variable gets a list of values, and the number of values determines how many variants of the scene should be rendered.
 
 #### Layout
 The conditions file should be a plain text file with a tabular format.  Columns are tab-separated and declare variables for manipulating the parent scene.  Rows are separated by new lines, and each row contains a set of values for each variable.
@@ -33,17 +34,17 @@ nightPark     myParkScene.dae    0     1     moonLight.spd
 #### Keyword Variables
 Variables with keyword names affect RenderToolbox3 batch processing:
 * `sceneFile` specifies the scene to render for each condition.
-* `renderer` specifies which renderer should render the scene ("PBRT" or "Mitsuba").
-* `adjustmentsFile` specifies a renderer adjustmentsFile, which includes scene elements that Collada doesn't know about.
 * `imageName` specifies a base name for the output image (default is numbered images).
 * `imageHeight` specifies the height in pixels of the output image
 * `imageWidth` specifies the width in pixels of the output image
 * `mappingsFile` specifies a mappings file, which associates variables with parts of the scene.
-* `groupName` specifies which blocks of mappings to use from the mappings file.
+* `groupName` selects specific mappings from the mappings file.
 
 All of the keyword variables are optional.  All of them besides `imageName` and `groupName` can be specified by other means when invoking batch processing utilities.  When a variable is specified more than once, the value in the conditions file takes precedence.
 
-See [[Adjustments Files]] for more about adjustments files.  See [[Mappings File Format]] for more about mappings files.
+See [[Mappings File Format]] for more about mappings files.
 
 #### User-Defined Variables
 User-defined variables can have arbitrary names.  It's probably a good idea if they contain only alphanumeric characters.
+
+You can include lots of user-defined variables.  Whatever you need for each rendering condition.
