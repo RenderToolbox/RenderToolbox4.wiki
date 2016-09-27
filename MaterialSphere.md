@@ -28,7 +28,7 @@ _Above, PBRT rendered the scene._
 _Above, Mitsuba rendered the scene._
 
 #### Remodeled Variant
-MaterialSphereRemodeled is a variant of the MaterialSphere recipe that uses a "remodeler" hook function to modify vertices on the fly during batch processing.
+MaterialSphereRemodeled is a variant of the MaterialSphere recipe that uses a [remodeler](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/ExampleScenes/MaterialSphere/rtbJitterVertices.m) hook function to modify vertices on the fly during batch processing.
 
 Use the script `rtbMakeMaterialSphereRemodeled.m` to produce the variant images below.
 
