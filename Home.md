@@ -20,22 +20,22 @@ RenderToolbox comes with a number of [ExampleScenes](https://github.com/RenderTo
 
 | | |
 | --- | --- |
-| [[BlenderPython]] | how to do 3D modeling programmatically with Python and Blender |
-| [[CoordinatesTest]] |  |
-| [[Dice]] |  |
-| [[Dragon]] |  |
-| [[Interior]] |  |
-| [[Interreflection]] |  |
-| [[LightFieldSphere]] |  |
-| [[MaterialSphere]] |  |
-| [[RadianceTest]] |  |
-| [[RGBPromotion]] |  |
-| [[ScalingTest]] |  |
-| [[SceneFromScratch]] |  |
-| [[SimpleSphere]] |  |
-| [[SimpleSquare]] |  |
-| [[SpectralIllusion]] |  |
-| [[WildScene]] |  |
+| [[BlenderPython]] | programmatic 3D modeling with Python and Blender |
+| [[CoordinatesTest]] | render a simple scene as-is |
+| [[Dice]] | UV mapping for surface reflectance image texture |
+| [[Dragon]] | area lights |
+| [[Interior]] | challenges with physically-based lighting |
+| [[Interreflection]] | path tracing, sanity check for physics principles |
+| [[LightFieldSphere]] | lighting from a spherical image map |
+| [[MaterialSphere]] | fancy materials, bump maps, "remodeling" on the fly |
+| [[RadianceTest]] | sanity check for physics principles |
+| [[RGBPromotion]] | renderer representation of RGB reflectances, "remodeling" on the fly |
+| [[ScalingTest]] | sanity check for renderer numerical scaling |
+| [[SceneFromScratch]] | programmatic 3D modeling in Matlab |
+| [[SimpleSphere]] | sanity check for physics principles |
+| [[SimpleSquare]] | sanity check for physics principles |
+| [[SpectralIllusion]] | image analysis, perceptual illusion |
+| [[WildScene]] | rendering "wild" scenes from the internet |
 
 #### More
 * [[Docker]]
