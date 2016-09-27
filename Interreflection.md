@@ -1,10 +1,10 @@
 The Interreflection recipe demonstrates how renderers can control the reflection of light among scene objects, and how these reflections affect the spectrum of light that reaches the camera and perceived object color.
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Interreflection/Interreflection%20%28PBRT%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Interreflection/Interreflection%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Interreflection/Interreflection%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Interreflection/Interreflection%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -17,15 +17,12 @@ The scene has 3 conditions that affect how light reflects between the panels:
  * In the "convex" condition, the panels are rotated so that the camera views their exterior angle instead of their interior angle.  Even with the path tracing integrator, there is no opportunity for light to reflect between panels, and the white panel acquires no "blueness".
 
 #### Rendering
-The executive script `MakeInterreflection.m` produced the images above.  It is located at here:
-```
-(path-to-RenderToolbox3)/ExampleScenes/Interreflection/MakeInterreflection.m
-```
+Use the script `rtbMakeInterreflection.m` to produce the images above.
 
 #### Figure
-The executive script `MakeInterreflectionFigure.m` produces a figure summarizing the results from the 3 Interreflection conditions.
+The script `rtbMakeInterreflectionFigure.m` produces a figure summarizing the results from the 3 Interreflection conditions.
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Interreflection/InterreflectionFigure.png]]
+[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Interreflection/InterreflectionFigure.png]]
 
 Renderings and data from each condition are shown in separate rows.  The bottom row shows details from each rendering, at the location of the orange or blue square.  These emphasize visually the "blueness" of the white panel in the "reference" condition.
 
