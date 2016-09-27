@@ -1,10 +1,10 @@
 The RadianceTest recipe tests renderer outputs for consistency with physical principles.  It varies things like light intensity, distance between light and target, and distance between target and camera, and checks for expected changes in output magnitude.
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RadianceTest/RadianceTest%20%28PBRT%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/RadianceTest/RadianceTest%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RadianceTest/RadianceTest%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/RadianceTest/RadianceTest%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -29,15 +29,12 @@ The scene has 8 conditions that affect how much light should reach the reflector
 For PBRT and Mitsuba, the results of all conditions are consistent with physical expectations for point lights, area lights, diffuse reflectors, and pinhole cameras.
 
 #### Rendering
-The executive script `MakeRadianceTest.m` produced the images above.  It is located at here:
-```
-(path-to-RenderToolbox3)/ExampleScenes/RadianceTest/MakeRadianceTest.m
-```
+Use the script `rtbMakeRadianceTest.m` to produce the images above.
 
 #### Figure
-The executive script `MakeRadianceTestFigure.m` produces a figure with a summary of results from the  RadianceTest conditions.
+Use the script `rtbMakeRadianceTestFigure.m` to produce a figure with a summary of results from the  RadianceTest conditions.
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RadianceTest/RadianceTestFigure.png]]
+[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/RadianceTest/RadianceTestFigure.png]]
 
 Renderings and data from each condition are shown in separate rows.  The column on the left shows renderings from PBRT.  The middle column shows renderings from Mitsuba.  By visual inspection, the renderers produce similar renderings.
 
@@ -86,12 +83,6 @@ _Particular units of power, area, and wavelength._  The above carries through th
 
 _Note on wavelength sampling convention._  The renderers are happy to spline input spectra to the wavelength sampling that they have been compiled to use. And, they do this using a Power Per Unit Wavelength convention, so that the value at a particular wavelength does not change with the wavelength sample spacing.  Thus, for the renderers, the natural convention with respect to wavelength sampling is to treat light power as being in units of Power per Unit Wavelength. That is the convention we've adopted above and more generally for RenderToolbox3. Typically we think in nanometers, but the renderers really don't care.  Note that this convention differs from the Psychtoolbox, which uses the convention that light power is in units of Power per Wavelength Band. This difference will matter to us (a lot) when we convert images produced by RTB into (e.g.) XYZ or LMS images for use with PTB calibration and display routines, as we will have to handle this convention switch properly in the code that integrates the output hyperspectral images from RTB against sensor sensitivities.  Basically, in the code that converts to XYZ or other sensor coordinates, we should multiply the answer we get from RTB by the delta wavelength sampling that the renderer is using.  We would typically omit that factor in a PTB summation over wavelength when computing sensor responses, because the PTB expects Power per Wavelength Band.
 
-_Automatic conversion to physical radiance units._ RenderToolbox3 automatically scales the outputs from PBRT and Mitsuba into physical radiance units.  This makes it easier to compare outputs between renderers or to swap one renderer for the other.  RenderToolbox3 initially uses a default `rendererRadiometricUnitFactor` for each renderer.  These should be sufficient for configurations that followed the basic installation instructions and for scenes that are similar to the RenderToolbox3 example scenes.  New radiometric unit factors can be computed for unusual situations, using the `ComputeRadiometricScaleFactors()` function, located here:
-```
-(path-to-RenderToolbox3)/BatchRender/ComputeRadiometricScaleFactors.m
-```
-This will store a new radiometric unit factor for each renderer as a Matlab preference value.  These will be applied automatically by the BatchRender() function.  They can also be applied to renderer outputs "by hand" using the functions `PBRTDataToRadiance()` and `MitsubaDataToRadiance()`, located here:
-```
-(path-to-RenderToolbox3)/BatchRender/PBRTDataToRadiance.m
-(path-to-RenderToolbox3)/BatchRender/MitsubaDataToRadiance.m
-```
+_Automatic conversion to physical radiance units._ RenderToolbox3 automatically scales the outputs from PBRT and Mitsuba into physical radiance units.  This makes it easier to compare outputs between renderers or to swap one renderer for the other.  RenderToolbox3 initially uses a default `rendererRadiometricUnitFactor` for each renderer.  These should be sufficient for configurations that followed the basic installation instructions and for scenes that are similar to the RenderToolbox3 example scenes.  New radiometric unit factors can be computed for unusual situations, using the `rtbComputeRadiometricScaleFactor()`.
+
+This will store a new radiometric unit factor for each renderer as a Matlab preference value.  These will be applied automatically by the BatchRender() function.
