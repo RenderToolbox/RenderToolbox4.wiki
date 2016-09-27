@@ -1,10 +1,10 @@
 The SimpleSquare recipe tests a simple rendering principle: that the spectrum of light reflected from an object should be equal to the element-wise product of the object's reflectance spectrum and the spectrum of illumination impinging on the object.
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/SimpleSquare/SimpleSquare%20%28PBRT%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/SimpleSquare/SimpleSquare%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/SimpleSquare/SimpleSquare%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/SimpleSquare/SimpleSquare%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -18,15 +18,12 @@ The scene has 24 conditions that vary the reflectance of the the reflector.  Eac
 By visual inspection, the PBRT and Mistuba renderings are similar.
 
 #### Rendering
-The executive script `MakeSimpleSquare.m` produced the images above.  It is located at here:
-```
-(path-to-RenderToolbox3)/ExampleScenes/SimpleSquare/MakeSimpleSquare.m
-```
+Use the script `rtbMakeSimpleSquare.m` to produce the images above.
 
 #### Figure
-The executive script `MakeSimpleSquareFigure.m` produces a summary of results from the  SimpleSquare conditions.
+Use the script `rtbMakeSimpleSquareFigure.m` to produce a summary of results from the  SimpleSquare conditions.
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/SimpleSquare/SimpleSquareFigure.png]]
+[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/SimpleSquare/SimpleSquareFigure.png]]
 
 The montage at the top of the figure is an sRGB representation of PBRT, Mitsuba, and "predicted" output spectra, all interleaved for side-by-side comparison.  The PBRT and Mitsuba portions make up the top and bottom of each colored square, respectively.  These were obtained directly from the renderers and converted to sRGB.  The "predicted" patches in the center of each colored square were obtained by computing the element-wise product of the D65 illuminant spectrum with the reflectance spectrum of each square, converting the product to an sRGB representation, and filling the patch with that sRGB value.
 
