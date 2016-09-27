@@ -1,21 +1,18 @@
 The RGBPromotion recipe exposes the algorithms that renderers use to "promote" RGB reflectances to internal spectral representations, and checks the promoted spectra for sanity.
 
 #### Description
-The RGBPromotion recipe is based on the `PromoteRGBReflectance()` utility, which renders a matte reflector with a given RGB reflectance, under an arbitrary illuminant.  The `PromoteRGBReflectance()` utility is located here:
-```
-(path-to-RenderToolbox3)/Utilities/SpectralPromotion/PromoteRGBReflectance.m
-```
+The RGBPromotion recipe is based on the `rtbPromoteRGBReflectance()` utility, which renders a matte reflector with a given RGB reflectance, under an arbitrary illuminant.
 
-`PromoteRGBReflectance()` is based on a simple parent scene.  A camera views a square matte reflector, such that the camera's viewing axis coincides with the normal vector at the center of the reflector.  The reflector uses an arbitrary RGB reflectance provided by the user.  The scene is illuminated with a "sun" light aligned so that all of the illuminating rays are parallel with the camera's viewing axis.  The "sun" uses an arbitrary spectrum provided by the user.
+`rtbPromoteRGBReflectance()` is based on a simple parent scene.  A camera views a square matte reflector, such that the camera's viewing axis coincides with the normal vector at the center of the reflector.  The reflector uses an arbitrary RGB reflectance provided by the user.  The scene is illuminated with a "sun" light aligned so that all of the illuminating rays are parallel with the camera's viewing axis.  The "sun" uses an arbitrary spectrum provided by the user.
 
-`PromoteRGBReflectance()` allows a renderer to render the simple scene, and obtains a multi-spectral output image.  It reads the output spectrum from a pixel that corresponds to the center of the matte reflector.  This output spectrum depends on several quantities including:
+`rtbPromoteRGBReflectance()` allows a renderer to render the simple scene, and obtains a multi-spectral output image.  It reads the output spectrum from a pixel that corresponds to the center of the matte reflector.  This output spectrum depends on several quantities including:
  * the RGB reflectance that the user provided
  * the illuminant spectrum that the user provided
  * the algorithm that the renderer used to "promote" the RGB reflectance to its internal spectral representation
 
-`PromoteRGBReflectance()` estimates the "promoted" reflectance spectrum that the renderer used internally by taking an output pixel spectrum, dividing out the illuminant spectrum, and dividing out a scene-specific constant that is related to the scene geometry.  It returns this "promoted" spectrum.  It also returns a new RGB reflectance, based on the "promoted" spectrum, for direct comparison with the original RGB reflectance that the user provided.  The RGB down-conversion is based on CIE XYZ 1931 color matching functions via the sRGB standard.
+`rtbPromoteRGBReflectance()` estimates the "promoted" reflectance spectrum that the renderer used internally by taking an output pixel spectrum, dividing out the illuminant spectrum, and dividing out a scene-specific constant that is related to the scene geometry.  It returns this "promoted" spectrum.  It also returns a new RGB reflectance, based on the "promoted" spectrum, for direct comparison with the original RGB reflectance that the user provided.  The RGB down-conversion is based on CIE XYZ 1931 color matching functions via the sRGB standard.
 
-The RGB Promotion recipe invokes `PromoteRGBReflectance()` several times, with different RGB reflectances and illuminant spectra.  It plots the original RGB reflectances for visual comparison with the "promoted" spectra, and with the down-converted RGB reflectances based on CIE XYZ 1931.  It superimposes results from PBRT and Mitsuba.
+The RGB Promotion recipe invokes `rtbPromoteRGBReflectance()` several times, with different RGB reflectances and illuminant spectra.  It plots the original RGB reflectances for visual comparison with the "promoted" spectra, and with the down-converted RGB reflectances based on CIE XYZ 1931.  It superimposes results from PBRT and Mitsuba.
 
 Generally, by visual comparison:
  * the "promoted" spectra from PBRT and Mitsuba are quite similar
@@ -24,15 +21,12 @@ Generally, by visual comparison:
  * the sum of "red", "green" and "blue" promoted spectra is approximately but not exactly equal to the a "white" promoted spectrum, so the renderers seem to be promoting RGB values to spectral representations in a fashion that is not exactly linear.
  * the down-converted RGB reflectances based on CIE XYZ 1931/sRGB are not the same as the original RGB reflectances.
 
-There isn't any a priori reason why the down-converted RGB reflectances should match RGB specified for promotion, we were just interested in the comparison.  Indeed, we expect that the main application of understanding the promotion algorithm is to be able to produce full reflectance spectra that can be used elsewhere in a scene that employs RGB texture mapping, and that will match the texture mapped surfaces in reflectance. Thus, `PromoteRGBReflectance()` makes it easy to expose the promotion that the renderers perform.
+There isn't any a priori reason why the down-converted RGB reflectances should match RGB specified for promotion, we were just interested in the comparison.  Indeed, we expect that the main application of understanding the promotion algorithm is to be able to produce full reflectance spectra that can be used elsewhere in a scene that employs RGB texture mapping, and that will match the texture mapped surfaces in reflectance. Thus, `rtbPromoteRGBReflectance()` makes it easy to expose the promotion that the renderers perform.
 
 #### Figure
-The executive script `MakeRGBPromotionFigure.m` produces a summary of RGB promotion results.  It is located here:
-```
-(path-to-RenderToolbox3)/ExampleScenes/RGBPromotion/MakeRGBPromotionFigure.m
-```
+Use the script `rtbMakeRGBPromotionFigure.m` to produce a summary of RGB promotion results.
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RGBPromotion/RGBPromotionFigure.png]]
+[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/RGBPromotion/RGBPromotionFigure.png]]
 
 Each row contains results for a different condition, with a different initial RGB value:
  * the "irregular" RGB has all different red, green, and blue components, and none zero or saturated.
