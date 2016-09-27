@@ -17,7 +17,7 @@ The dragon is manipulated to use a beige-looking reflectance.  The floor, ceilin
 Use the script `rtbMakeDragon.m` to produce the images above.
 
 #### Color Checker Variant
-DragonColorChecker is a variant of the Dragon recipe.  It produces a family of 24 renderer-native scene files and renderings, one with each of the [Color Checker](http://en.wikipedia.org/wiki/ColorChecker) colors applied to dragon's diffuse reflectance.  See [[DragonColorChecker Example Scene]].
+DragonColorChecker is a variant of the Dragon recipe.  It produces a family of 24 renderer-native scene files and renderings, one with each of the [Color Checker](http://en.wikipedia.org/wiki/ColorChecker) colors applied to dragon's diffuse reflectance.
 
 Use the script `rtbMakeDragonColorChecker.m` produced the variant images below.
 
