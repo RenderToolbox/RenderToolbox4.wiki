@@ -3,7 +3,7 @@ RenderToolbox defines a few "Generic Scene Elements" that can be specified in ma
 Generic scene elements must be specified in the [mappings file](Mappings File Format) with the `destination` = `generic`.
 
 #### Things That Can Be Generic
-In order for RenderToolbox3 to define a generic scene element:
+In order for RenderToolbox to define a generic scene element:
 * PBRT and Mitsuba must agree on a particular behavior.
 * We have to know that they agree.
 * We have to know how to specify the behavior for both renderers.

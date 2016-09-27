@@ -62,12 +62,12 @@ Although it came from the rough-edged die, it will still work with the rounded d
 The renderings above used a similar UV layout image, with red circles and blue squares drawn in.
 
 #### Collada Export (Blender)
-You can copy and modify the die to produce a fun parent scene.  In this parent scene, the die is copied, translated, and rotated four times, to evoke tumbling dice.  This parent scene also contains a floor, a sun light, and a point light.  When you have a parent scene you like, you can export a Collada file for use with RenderToolbox3:
+You can copy and modify the die to produce a fun parent scene.  In this parent scene, the die is copied, translated, and rotated four times, to evoke tumbling dice.  This parent scene also contains a floor, a sun light, and a point light.  When you have a parent scene you like, you can export a Collada file for use with RenderToolbox:
 
 **File** -> **Export** -> **COLLADA (.dae)**
 
-#### Rendering with a Texture (RenderToolbox3)
-RenderToolbox3 defines a generic mappings syntax for assigning texture images to materials.
+#### Rendering with a Texture (RenderToolbox)
+RenderToolbox defines a generic mappings syntax for assigning texture images to materials.
 
 The first step is to define a new texture based on an image file.  OpenEXR images should work for both PBRT and Mitsuba.  The next step is to assign the texture to a target material, in this case the material of the dice.  All the hard work of wrapping the image around the dice is handled by the renderers, based on the UV coordinates created in Blener.
 

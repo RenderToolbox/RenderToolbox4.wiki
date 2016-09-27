@@ -72,7 +72,7 @@ scene = SceneUtilsV1.sceneManager(params);
 ```
 Save the code. Before re-running the script, note that the 3D view contains Blender's stock scene. Now hit the `Run Script` button. Note that the 3D viewport is now empty, only displaying a 20x20 spatial grid. 
  
-The above code block, instantiates a ``sceneManager`` object. The ``sceneManager`` class is defined in the ``SceneUtilsV1`` module, and contains several utility methods for managing a Blender scene. This particular initialization, asks to erase all components of the previous scene, sets the size of the rendered image to 1024x768 (this can be changed in RenderToolbox3), specifies a metric coordinate system in which units are 1 cm, and sets a 20x20 display grid with a 10 cm line separation.  
+The above code block, instantiates a ``sceneManager`` object. The ``sceneManager`` class is defined in the ``SceneUtilsV1`` module, and contains several utility methods for managing a Blender scene. This particular initialization, asks to erase all components of the previous scene, sets the size of the rendered image to 1024x768 (this can be changed in RenderToolbox), specifies a metric coordinate system in which units are 1 cm, and sets a 20x20 display grid with a 10 cm line separation.  
 
 Check the terminal. You should see no errors, and a bunch of messages, like so:
 ```
@@ -99,8 +99,8 @@ _**Step 3: Generating materials for different scene components.**_
 In the Text Editor viewport, add the following:
 ```
 # Generate the materials
-# 1. Generate dictionary with specs for the cylinder material. These can be changed in RenderToolbox3.
-params = { 'name'              : 'cylinderMaterial',           # tag with which RenderToolbox3 can access this material
+# 1. Generate dictionary with specs for the cylinder material. These can be changed in RenderToolbox.
+params = { 'name'              : 'cylinderMaterial',           # tag with which RenderToolbox can access this material
            'diffuse_shader'    : 'LAMBERT',
            'diffuse_intensity' : 0.5,
            'diffuse_color'     : Vector((0.0, 1.0, 0.0)),
@@ -111,8 +111,8 @@ params = { 'name'              : 'cylinderMaterial',           # tag with which 
          }; 
 cylinderMaterialType = scene.generateMaterialType(params);
 
-# 2. Generate dictionary with specs for the room (walls) material. These can be changed in RenderToolbox3.
-params = { 'name'              : 'roomMaterial',              # tag with which RenderToolbox3 can access this material
+# 2. Generate dictionary with specs for the room (walls) material. These can be changed in RenderToolbox.
+params = { 'name'              : 'roomMaterial',              # tag with which RenderToolbox can access this material
            'diffuse_shader'    : 'LAMBERT',
            'diffuse_intensity' : 0.5,
            'diffuse_color'     : Vector((0.6, 0.6, 0.6)),
@@ -123,8 +123,8 @@ params = { 'name'              : 'roomMaterial',              # tag with which R
          }; 
 roomMaterialType = scene.generateMaterialType(params);
 
-# 3. Generate dictionary with specs for the cloth material. These can be changed in RenderToolbox3.
-params = { 'name'              : 'clothMaterial',            # tag with which RenderToolbox3 can access this material
+# 3. Generate dictionary with specs for the cloth material. These can be changed in RenderToolbox.
+params = { 'name'              : 'clothMaterial',            # tag with which RenderToolbox can access this material
            'diffuse_shader'    : 'LAMBERT',
            'diffuse_intensity' : 0.5,
            'diffuse_color'     : Vector((0.7, 0.0, 0.1)),
@@ -135,8 +135,8 @@ params = { 'name'              : 'clothMaterial',            # tag with which Re
          }; 
 clothMaterialType = scene.generateMaterialType(params);
 
-# 4. Generate dictionary with specs for the dark check material. These can be changed in RenderToolbox3.
-params = { 'name'              : 'darkCheckMaterial',        # tag with which RenderToolbox3 can access this material
+# 4. Generate dictionary with specs for the dark check material. These can be changed in RenderToolbox.
+params = { 'name'              : 'darkCheckMaterial',        # tag with which RenderToolbox can access this material
            'diffuse_shader'    : 'LAMBERT',
            'diffuse_intensity' : 0.1,
            'diffuse_color'     : Vector((0.5, 0.5, 0.5)),
@@ -147,8 +147,8 @@ params = { 'name'              : 'darkCheckMaterial',        # tag with which Re
          }; 
 darkCheckMaterialType = scene.generateMaterialType(params);
 
-# 5. Generate dictionary with specs for the light check material. These can be changed in RenderToolbox3.
-params = { 'name'              : 'lightCheckMaterial',       # tag with which RenderToolbox3 can access this material
+# 5. Generate dictionary with specs for the light check material. These can be changed in RenderToolbox.
+params = { 'name'              : 'lightCheckMaterial',       # tag with which RenderToolbox can access this material
            'diffuse_shader'    : 'LAMBERT',
            'diffuse_intensity' : 0.7,
            'diffuse_color'     : Vector((0.55, 0.55, 0.40)),
@@ -170,7 +170,7 @@ _**Step 4: Adding a lamp.**_
 In the Text Editor viewport, add the following:
 ```
 # Generate an area lamp model
-params = {'name'           : 'areaLampModel',    # tag with which RenderToolbox3 can access this lamp model
+params = {'name'           : 'areaLampModel',    # tag with which RenderToolbox can access this lamp model
           'color'          : Vector((1,1,1)),    # white color
           'fallOffDistance': 120,                # distance at which intensity falls to 0.5 
           'width1'         : 20,                 # width of the area lamp
@@ -191,7 +191,7 @@ leftAreaLampLooksAt = Vector((
                              20           # elevation (z-coord)
                            ));
 # Generate dictionary containing the lamp name and model, its location and direction
-params = { 'name'     : 'leftAreaLamp',   # tag with which RenderToolbox3 can access this lamp object
+params = { 'name'     : 'leftAreaLamp',   # tag with which RenderToolbox can access this lamp object
            'model'    : brightLight100, 
            'showName' : True, 
            'location' : leftAreaLampPosition, 
@@ -219,7 +219,7 @@ frontAreaLampLooksAt = Vector((
                              90       # elevation (z-coord)
                              ));
 # Generate dictionary containing properties of the second lamp.
-params = { 'name'     : 'frontAreaLamp',      # tag with which RenderToolbox3 can access this lamp object
+params = { 'name'     : 'frontAreaLamp',      # tag with which RenderToolbox can access this lamp object
            'model'    : brightLight100, 
            'showName' : True, 
            'location' : frontAreaLampPosition, 
@@ -248,7 +248,7 @@ cameraType = scene.generateCameraType(params);
 cameraHorizPosition = -57;
 cameraDepthPosition = -74;
 cameraElevation     = 45;
-params = { 'name'       : 'Camera',                  # tag with which RenderToolbox3 can access this camera object
+params = { 'name'       : 'Camera',                  # tag with which RenderToolbox can access this camera object
            'cameraType' : cameraType,
            'location'   : Vector((cameraHorizPosition, cameraDepthPosition, cameraElevation)),     
            'lookAt'     : Vector((-13,-17,10)),
@@ -436,4 +436,4 @@ The RenderToolbox-3 rendered scene (Mitsuba) is shown below.
 
 [[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/BlenderPython/CheckerShadowDimples.png]]
 
-See [[BlenderPython]] for more about rendering the scene with RenderToolbox3.
+See [[BlenderPython]] for more about rendering the scene with RenderToolbox.

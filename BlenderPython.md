@@ -1,4 +1,4 @@
-The BlenderPython example uses a parent scene generated procedurally via the Blender-Python API and a custom python module for RenderToolbox3 Python module.
+The BlenderPython example uses a parent scene generated procedurally via the Blender-Python API and a custom python module for RenderToolbox Python module.
 
 [[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/BlenderPython/CheckerShadowDimples.png]]
 

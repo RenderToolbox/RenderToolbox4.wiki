@@ -1,4 +1,4 @@
-RenderToolbox3 uses a "Conditions File" to organize variables that manipulate the parent scene.
+RenderToolbox uses a "Conditions File" to organize variables that manipulate the parent scene.
 Some variables control the rendering process and these use special keyword names.  Other variables are user-defined and have arbitrary names.  Every variable gets a list of values, and the number of values determines how many variants of the scene should be rendered.
 
 #### Layout
@@ -32,7 +32,7 @@ nightPark     myParkScene.dae    0     1     moonLight.spd
 ```
 
 #### Keyword Variables
-Variables with keyword names affect RenderToolbox3 batch processing:
+Variables with keyword names affect RenderToolbox batch processing:
 * `sceneFile` specifies the scene to render for each condition.
 * `imageName` specifies a base name for the output image (default is numbered images).
 * `imageHeight` specifies the height in pixels of the output image

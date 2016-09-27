@@ -38,7 +38,7 @@ Blender's scene object **outliner** helped me with many of the steps below.  Thi
 **Note**: I used Blender version 2.63.  For more tips about using Blender, see [Blender Cookie](http://cgcookie.com/blender/). In particular, see the [Getting Started videos](http://cgcookie.com/blender/get-started-with-blender/).
 
 ##### Tweak the Camera (Blender)
-The camera in this parent scene uses some Blender features that interfere with RenderToolbox3.  I had to disable these before exporting to Collada.
+The camera in this parent scene uses some Blender features that interfere with RenderToolbox.  I had to disable these before exporting to Collada.
 
 First, I turned off the "AutoTrack" feature, which constrains what the camera can look at.
   * In the  **outliner**, I selected the `Camera` object by clicking it.
@@ -91,7 +91,7 @@ Instead, I added large area lights to the parent scene, like picture windows.  T
 
 [[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Interior/blender/area-lights.png]]
 
-These "area lights" are really just rectangular meshes.  I could not use Blender's native area light functionality, because these do not survive the Collada export process.  Instead, I just created meshes and gave them memorable names.  Later, in the RenderToolbox3 mappings file, I "blessed" these meshes with area light functionality.
+These "area lights" are really just rectangular meshes.  I could not use Blender's native area light functionality, because these do not survive the Collada export process.  Instead, I just created meshes and gave them memorable names.  Later, in the RenderToolbox mappings file, I "blessed" these meshes with area light functionality.
 
 The area light on the right sits directly behind the camera, so I called it `CameraLight`.  The other area light sits in front of an existing wall, so I called it `WallLight`.
 

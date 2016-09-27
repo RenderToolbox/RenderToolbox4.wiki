@@ -44,6 +44,6 @@ We are pleased to have published a [methods paper](http://jov.arvojournals.org/a
 
 Please cite this paper if you use RenderToolbox in published research.
 
-#### RenderToolbox3 team
+#### RenderToolbox team
  * [[About Us]]
  * [[Join Us]]
