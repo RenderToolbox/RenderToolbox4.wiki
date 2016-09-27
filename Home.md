@@ -37,7 +37,6 @@ RenderToolbox comes with a number of [ExampleScenes](https://github.com/RenderTo
 * [[Conditions File Format]]
 * [[Mappings File Format]]
 * [[Generic Scene Elements]]
-* [[Recipe API]]
 
 #### Methods Paper
 We are pleased to have published a [methods paper](http://jov.arvojournals.org/article.aspx?articleid=2121666) which describes the design and usage of a previous version, RenderToolbox3 (version 1.1):
