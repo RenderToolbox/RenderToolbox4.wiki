@@ -2,7 +2,7 @@ RenderToolbox is a set of [Matlab](http://www.mathworks.com/products/matlab/) to
 
 A particular focus is on easy manipulation of surface spectral reflectances, surface materials, and illuminant spectral power distributions.  One target application for the toolbox is visual psychophysics, where often manipulating these variables is of experimental interest.
 
-![4 dragons](images/DragonMaterials (PBRT).jpg)
+[[http://RenderToolbox3.github.io/RenderToolbox4/ExampleScenes/Dragon/DragonMaterials (PBRT).png]]
 
 _Above, the renderer PBRT rendered a dragon scene, 4 times, with the dragon's material as a variable._
 
@@ -44,10 +44,10 @@ A montage of 24 ["Color Checker"](http://www.babelcolor.com/main_level/ColorChec
 * **Rendering** Each renderer produced 24 multi-spectral data files, one for each color.
 * **Image Processing** For each renderer, the family of 24 multi-spectral data files was condensed into a single sRGB montage.
 
-[[http://RenderToolbox.github.io/RenderToolbox/ExampleScenes/Dragon/DragonColorChecker%20%28PBRT%29.png]]
+[[http://RenderToolbox3.github.io/RenderToolbox4/ExampleScenes/Dragon/DragonColorChecker%20%28PBRT%29.png]]
 
 _Above, PBRT rendered a dragon scene, 24 times, with the dragon's color as a variable._
 
-[[http://RenderToolbox.github.io/RenderToolbox/ExampleScenes/Dragon/DragonColorChecker%20%28Mitsuba%29.png]]
+[[http://RenderToolbox3.github.io/RenderToolbox4/ExampleScenes/Dragon/DragonColorChecker%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered a dragon scene, 24 times, with the dragon's color as a variable._
