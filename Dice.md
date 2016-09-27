@@ -19,7 +19,7 @@ Here is the customized texture image:
 [[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Dice/DiceUVColored.png]]
 
 #### Rendering
-Use the script script `MakeDice.m` to produce the images above.
+Use the script script `rtbMakeDice.m` to produce the images above.
 
 #### Transformations Variant
 DiceTransformations is a variant of the Dice recipe.  It produces a family of four renderer-native scene files and renderings, using a variety of spatial transformations on one of the dice.  These demonstrate interactions between spatial transformations that you might want to apply to an object with spatial transformations exported from the modeled, and one way to handle with the interactions.
