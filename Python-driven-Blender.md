@@ -422,18 +422,18 @@ _**Generated 3D model**_
 
 When finished, the generated scene model displayed in Blender's 3D viewport should look like the one shown in panel (a) below. If you zoom in, the internal scene should look like the one shown in the panel (b) below.
 
-[[https://davidbrainard.github.com/RenderToolbox3/ExampleScenes/BlenderPython/GeneratedSceneModel.png]]
+[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/BlenderPython/GeneratedSceneModel.png]]
 
 _**Rendered scene (non-dimpled checkerboard).**_
 
 The RenderToolbox-3 rendered scene (Mitsuba) is shown below. 
 
-[[https://davidbrainard.github.com/RenderToolbox3/ExampleScenes/BlenderPython/CheckerShadowNoDimples.png]]
+[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/BlenderPython/CheckerShadowNoDimples.png]]
 
 _**Rendered scene (dimpled checkerboard).**_
 
 The RenderToolbox-3 rendered scene (Mitsuba) is shown below. 
 
-[[https://davidbrainard.github.com/RenderToolbox3/ExampleScenes/BlenderPython/CheckerShadowDimples.png]]
+[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/BlenderPython/CheckerShadowDimples.png]]
 
 See [[BlenderPython]] for more about rendering the scene with RenderToolbox3.
