@@ -111,6 +111,6 @@ Finally, RenderToolbox provides several utilities for processing and analyzing t
 This may be where you write most of your own code, once you have RenderToolbox working for you.
 
 # More Examples
-Here is the code for the [[Dragon]] example above.
+Here is the code for the [Dragon](https://github.com/RenderToolbox3/RenderToolbox4/tree/master/ExampleScenes/Dragon) example above.
 
 RenderToolbox comes with several more example scenes, outlined at the wiki [[Home]].
