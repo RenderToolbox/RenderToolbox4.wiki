@@ -10,7 +10,7 @@ We imported this model into [Blender](https://www.blender.org/) to add a box for
 
 <img src="https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/Misc/dragon-model.png" width="50%">
 
-RenderToolbox can read the `.blend` that Blender uses to save scenes.  Under the hood, RenderToolbox uses a library called [Assimp](http://www.assimp.org/) to load the scene into memory, then uses a wrapper called [mexximp](https://github.com/RenderToolbox3/mexximp) to convert the scene into a Matlab struct.
+RenderToolbox can read the `.blend` files saved by Blender.  Under the hood, it uses a library called [Assimp](http://www.assimp.org/) to load the scene into memory, then uses a wrapper called [mexximp](https://github.com/RenderToolbox3/mexximp) to convert the scene into a Matlab struct.
 
 #### Batch Processing with Conditions and Mappings
 <img src="https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/Misc/color-checker.jpg" width="50%">
