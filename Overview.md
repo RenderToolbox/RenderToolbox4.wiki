@@ -14,9 +14,9 @@ The workflow involves a few different applications and files.
 #### 3D Modeling
 Most scenes start life in a 3D modeling application, which allows the user to define a 3D scene which contains a camera, lights, shapes, and materials.  The modeling application also lets the user save a scene file.
 
-[Blender](http://www.blender.org/) is ine nice, open-source 3D modeling application.  We developed RenderToolbox with Blender in mind.
+[Blender](http://www.blender.org/) is one nice, open-source 3D modeling application.
 
-RenderToolbox uses [Assimp](http://www.assimp.org/) to read scene files into memory.  Assimp supports a [wide variety of input formats](http://www.assimp.org/main_features_formats.html) and a handfull of output formats.
+RenderToolbox uses [Assimp](http://www.assimp.org/) to read scene files into memory.  Assimp supports a [wide variety of input formats](http://www.assimp.org/main_features_formats.html) and a handful of output formats.
 
 #### Batch Processing
 RenderToolbox has a "batch renderer", which runs in Matlab.  The batch renderer can manipulate a Collada parent scene and produce a family of renderer-native scene files, each of which may differ by parameter values.
