@@ -83,6 +83,29 @@ The dragon scene is one specific example of how RenderToolbox works.  Here is a 
 
 [[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/Misc/render-toolbox-4.png]]
 
+## 3D Models
+In the gray box in the top-left, we have 3D models.  Assimp is able to import many 3D model formats and mexximp is able to bring these into Matlab.
+
+It's also possible to use mexximp to create scenes from scratch, entirely in Matlab.
+
+Finally, mexximp is able to take scene data in Matlab and push it out to Assimp.  In turn, Assimp is able to export scene data to several 3D model formats.
+
+## Manipulations
+In the red box in the top-right, we have scene manipulations.  These are specified as variables and values in a conditions file.  The values are mapped to the 3D scene by way of a mappings file.
+
+## Batch Processing
+In the orange box in the upper-middle, we have batch processing.  This begins with an executive script that pulls together the 3D scene, conditions file, and mappings file, and invokes RenderToolbox functions.
+
+In turn, RenderToolbox uses tools like mPbrt and mMitusba to generate renderer-native scene files.  It may generate many such files, one for each row of the conditions file.
+
+## Rendering
+In the Blue box in the lower-middle, we have Rendering.  RenderToolbox takes care of invoking renderers like PBRT and Mitsuba with the generated scene files, and reading multi-spectral outputs from the renderers back into Matlab.
+
+RenderToolbox was written and tested with PBRT and Mitsuba in mind.  We make pre-build renderers available via [[Docker]] containers.
+
+It would be possible to support additional as well, by extending the [Renderer](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/BatchRenderer/RtbRenderer.m) and [Converter](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/BatchRenderer/RtbConverter.m) classes.
+
+## ImageProcessing
 
 # More Examples
 [[Dragon]]
