@@ -36,7 +36,7 @@ RenderToolbox will create a variant of the original dragon scene, one for each r
 ## Batch Processing: Mappings File
 The conditions file is just a text file with values organized into rows and columns.  To connect these values to the scene, we need to do some kind of mapping from the conditions file to elements of the 3D scene.  For this we use a [[Mappings File|Mappings File Format]].
 
-RenderToolbox mappings files are JSON documents that identify elements of the 3D scene and their properties, and assign constant values or conditions file variables to them.  Here's an excerpt for the dragon scene:
+RenderToolbox mappings files are JSON documents that identify elements of the 3D scene and assign values to them.  Here's an excerpt for the dragon scene:
 
 ```
   {
