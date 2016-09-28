@@ -79,7 +79,7 @@ For this example we had 24 multi-spectral data files, one for each square on the
 Making a montage like this is only one possibility.  Once you have the multi-spectral images in Matlab, you can process them and analyze them however want.
 
 # Overview
-The dragon scene is one specific example of how RenderToolbox works.  Here is a flow chart outlining the general RenderToolbox workflow:
+The dragon scene gives one specific example of how RenderToolbox works.  Here is a flow chart outlining the general RenderToolbox workflow:
 
 [[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/Misc/render-toolbox-4.png]]
 
