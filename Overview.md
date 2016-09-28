@@ -19,30 +19,29 @@ Most scenes start life in a 3D modeling application, which allows the user to de
 RenderToolbox uses [Assimp](http://www.assimp.org/) to read scene files into memory.  Assimp supports a [wide variety of input formats](http://www.assimp.org/main_features_formats.html) and a handful of output formats.
 
 #### Batch Processing
-RenderToolbox has a "batch renderer", which runs in Matlab.  The batch renderer can manipulate a Collada parent scene and produce a family of renderer-native scene files, each of which may differ by parameter values.
+RenderToolbox has a "batch renderer", which runs in Matlab.  The batch renderer can manipulate a scene loaded by Assimp and produce a family of renderer-native scene files, each of which may differ by parameter values.
+Parameters and values are defined in a [[conditions file|Conditions File Format]] and assigned to parts of the scene in a [[mappings file|Mappings File Format]].
 
-Parameters and values are defined in a "conditions file" and a "mappings file".
-
-The conditions file is a user-defined text file that uses the RenderToolbox [[Conditions File Format]].  It contains variables and values which can modify the scene or affect how the scene is rendered.  It also determines how many variants of the scene to render.
-
-The mappings file is a user-defined JSON file that uses the RenderToolbox [[Mappings File Format]].  It specifies how to take variables from the conditions file and apply them to elements of the parent scene.  For example, a variable named "surfaceReflectance" could be applied to a material, and a variable named "lightSpectrum" could be applied to a light source.
+Examples of values that can be assigned to the scene are multi-spectral reflectances and illuminant spectra.
 
 #### Rendering
-RenderToolbox can use two different physically-based renderers: [PBRT](http://pbrt.org/) and [Mitsuba](http://www.mitsuba-renderer.org/).  Both are open-source.  The RenderToolbox batch processing utilities can produce native scene files for either renderer.
+RenderToolbox supports two different physically-based renderers: [PBRT](http://pbrt.org/) and [Mitsuba](http://www.mitsuba-renderer.org/).  Both are open-source.  The RenderToolbox batch processing utilities can produce native scene files for either renderer.
 
 RenderToolbox works with sampled spectra, as opposed to RGB colors.  This requires special multi-spectral builds of the renderers.  We have made such builds available via [[Docker]].
 
 The RenderToolbox rendering utilities produce mat-files that store multi-spectral images in units of radiance.  This facilitates comparisons of renderings produced by the two renderers, and other analyses.
 
-#### Image Processing
-Multi-spectral data files are rich in information, but difficult to visualize.  RenderToolbox includes image processing utilities for converting multi-spectral data to sRGB images and montages, and other "sensor images" that calculated with arbitrary color matching functions.  These utilities are largely based on utilities from the [Psychophysics Toolbox](http://psychtoolbox.org/HomePage).
+It would be possible to add additional renderers as long as they support spectral rendering and produce renderings in a spectral image format.
 
-## Example: ColorChecker Dragons
+#### Image Processing
+Multi-spectral image files are rich in information, but difficult to visualize.  RenderToolbox includes image processing utilities for converting multi-spectral data to sRGB images and montages, and other "sensor images" that calculated with arbitrary color matching functions.  These utilities are largely based on utilities from the [Psychophysics Toolbox](http://psychtoolbox.org/HomePage).
+
+## Example: ColorChecker Dragon
 A montage of 24 ["Color Checker"](http://www.babelcolor.com/main_level/ColorChecker.htm) dragons represents the typical RenderToolbox workflow:
-* **3D Modeling** The scene was modeled in Blender and saved in a Collada file, which included a camera, lights, a floor, walls, and a 3D dragon model.
+* **3D Modeling** The scene was modeled in Blender and saved in a Blender file, which included a camera, lights, a floor, walls, and a 3D dragon model.
 * **Batch Processing** A conditions file specified 24 "Color Checker" colors.  A mappings file associated the colors with the dragon's surface material.  Batch processing utilities produced a family of 24 renderer-native scene files, one for each color.
 * **Rendering** Each renderer produced 24 multi-spectral data files, one for each color.
-* **Image Processing** For each renderer, the family of 24 multi-spectral data files was condensed into a single sRGB montage.
+* **Image Processing** For each renderer, the 24 multi-spectral data files were combined into a single sRGB montage.
 
 [[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Dragon/DragonColorChecker%20%28PBRT%29.png]]
 
