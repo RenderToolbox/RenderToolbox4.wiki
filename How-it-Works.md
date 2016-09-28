@@ -1,5 +1,7 @@
 Here are some more details about how RenderToolbox works.
 
+Work in progress...
+
 ## Example: ColorChecker Dragon
 
 #### 3D Model
