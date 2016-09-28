@@ -19,5 +19,5 @@ Here are some more details about how RenderToolbox works.
 
 
 ## More Examples
-[[DragonColorChecker]]
+[[Dragon]]
 [[Home]]
