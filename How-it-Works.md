@@ -19,7 +19,7 @@ For this example, we would like to render the dragon scene many times, each time
 
 <img src="https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/Misc/color-checker.jpg" width="50%">
 
-We add these to our scene by way of a [[Conditions File|Conditions File Format]].  This is a text file with columns of variables and rows of values.  In this example, we have a column for the image name, and a column for the name of a ColorChecker spectrum file.  We have a row for each square on the ColorChecker chart:
+We can add ColorChecker reflectances to our scene by way of a [[Conditions File|Conditions File Format]].  This is a text file with columns of variables and rows of values.  In this example, we have a column for the image name, and a column for the name of a ColorChecker spectrum file.  We have a row for each square on the ColorChecker chart:
 
 ```
 imageName         dragonColor	
