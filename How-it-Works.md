@@ -10,7 +10,9 @@ We imported this model into [Blender](https://www.blender.org/) to add a box for
 
 <img src="https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/Misc/dragon-model.png" width="50%">
 
-RenderToolbox can read the `.blend` files saved by Blender.  Under the hood, it uses a library called [Assimp](http://www.assimp.org/) to load the scene into memory, then uses a wrapper called [mexximp](https://github.com/RenderToolbox3/mexximp) to convert the scene into a Matlab struct.  Assimp and mexximp are handy tools that you might wish to use with or without RenderToolbox.
+RenderToolbox can read the `.blend` files saved by Blender.  Under the hood, it uses a library called [Assimp](http://www.assimp.org/) to load the scene into memory, then uses a wrapper called [mexximp](https://github.com/RenderToolbox3/mexximp) to convert the scene into a Matlab struct.
+
+Assimp and mexximp are handy tools that you might wish to use with or without RenderToolbox.
 
 ## Batch Processing: Conditions File
 For this example, we would like to render the dragon scene many times, each time with a different surface reflectance for the dragon.  We will use the 24 [ColorChecker](https://en.wikipedia.org/wiki/ColorChecker) reflectances that are [included](https://github.com/RenderToolbox3/RenderToolbox4/tree/master/RenderData/Macbeth-ColorChecker) with RenderToolbox.  Here's a photo of a real-life ColorChecker chart:
