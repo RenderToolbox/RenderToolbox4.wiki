@@ -95,14 +95,14 @@ Here are the expected mapping fields and their interpretations.
 
 | Field | Default | Interpretation |
 | --- | --- | --- |
-| name |  |  |
-| broadType |  |  |
-| index |  |  |
-| specificType |  |  |
-| destination |  |  |
-| operation |  |  |
-| group |  |  |
-| properties |  |  |
+| name | '' |  |
+| broadType | '' |  |
+| index | [] |  |
+| specificType | '' |  |
+| destination | 'Generic' |  |
+| operation | 'create' |  |
+| group | '' |  |
+| properties | [] |  |
 
 # Property Fields
 Each mapping object may have an array of properties that refer to specific properties of a scene element.
@@ -111,10 +111,10 @@ Here are the expected property fields and their interpretations.
 
 | Field | Default | Interpretation |
 | --- | --- | --- |
-| name |  |  |
-| operation | '=' | assign `value` to the property, or evaluate expression |
-| value |  |  |
-| valueType |  |  |
+| name | '' |  |
+| operation | '=' | assign `value` to the property, or [[evaluate expression|Mappings File Format#Operation as Matlab Expression]] |
+| value | [] |  |
+| valueType | '' |  |
 
 ## Operation as Matlab Expression
 
