@@ -6,7 +6,7 @@ Let's start with an example.  We'll take a 3D dragon scene, apply some condition
 #### 3D Model
 We'll start with a dragon model which was produced at [Stanford University](http://graphics.stanford.edu/data/3Dscanrep/) and made available at [MrBlueSummers.com](http://www.mrbluesummers.com/3572/downloads/stanford-dragon-model).
 
-We imported this model into [Blender](https://www.blender.org/) to add a box for the dragon to sit in and some meshes that act as area lights.  Here's a screen shot from Blender:
+We imported this model into [Blender](https://www.blender.org/) to add a box for the dragon to sit in, some meshes to act as area lights, and a camera.  Here's a screen shot from Blender:
 
 <img src="https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/Misc/dragon-model.png" width="50%">
 
