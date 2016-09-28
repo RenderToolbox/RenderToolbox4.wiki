@@ -117,7 +117,27 @@ Here are the expected property fields and their interpretations.
 | valueType | '' |  |
 
 ## Operation as Matlab Expression
+Usually it makes sense just to assign a value to a property.  But sometimes it makes sense to do a little calculation to choose a property value.  Indeed, the calculation might need use the old value of a property when deciding a new value.
 
+To support this, a mapping property `operation` may be a Matlab expression to pass to `eval()`, instead of the default assignment operation '='.  The value of the evaluated expression will be assigned to the property.
+
+Before evaluating the expression, RenderToolbox will bind two variables that the expression may wish to use: `oldValue` will be taken from the property before any change was made.  `value` will be taken from the mapping property object's `value` field.
+
+Here's an example from the [[RadianceTest]] example scene:
+```
+  {
+    "name": "Point",
+    "broadType": "nodes",
+    "operation": "update",
+    "destination": "mexximp", 
+      "properties": {
+      "name": "transformation",
+      "operation": "mexximpTranslate([0 0 (lightDistance)]) * oldValue"
+    }
+  }
+```
+
+This example adjusts the spatial transformation applied to a point light.  The `oldValue` is whatever spatial transformation was applied by the 3D modeler and saved in the 3D scene file.  This transformation is adjusted or "nudged" by an additional translation.
 
 # JSON or Struct Array
 Mappings files are stored as JSON because it's a convenient, machine-and-human-readable way to store data.
