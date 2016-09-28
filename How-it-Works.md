@@ -31,7 +31,7 @@ macbethDragon-5   mccBabel-5.spd
 ...               ...
 ```
 
-RenderToolbox will create a variants of the original dragon scene, one for each row in the conditions file.  Note the name of the seconds column, `dragonColor`.  This is a variable name that we will use below.
+RenderToolbox will create a variant of the original dragon scene, one for each row in the conditions file.  Note the name of the second column, `dragonColor`.  This is a variable name that we will use below.
 
 ## Batch Processing: Mappings File
 The conditions file is just a text file with values organized into rows and columns.  To connect these values to the scene, we need to do some kind of mapping from the conditions file to elements of the 3D scene.  For this we use a [[Mappings File|Mappings File Format]].
