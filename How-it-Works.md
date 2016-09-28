@@ -99,7 +99,7 @@ In the orange box in the upper-middle, we have batch processing.  This begins wi
 In turn, RenderToolbox uses tools like mPbrt and mMitusba to generate renderer-native scene files.  It may generate many such files, one for each row of the conditions file.
 
 ## Rendering
-In the Blue box in the lower-middle, we have Rendering.  RenderToolbox takes care of invoking renderers like PBRT and Mitsuba with the generated scene files, and reading multi-spectral outputs from the renderers back into Matlab.
+In the blue box in the lower-middle, we have Rendering.  RenderToolbox takes care of invoking renderers like PBRT and Mitsuba with the generated scene files, and reading multi-spectral outputs from the renderers back into Matlab.
 
 RenderToolbox was written and tested with PBRT and Mitsuba in mind.  We make pre-build renderers available via [[Docker]] containers.
 
