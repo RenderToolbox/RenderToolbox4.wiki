@@ -101,7 +101,7 @@ In turn, RenderToolbox uses tools like mPbrt and mMitusba to generate renderer-n
 ## Rendering
 In the blue box in the lower-middle, we have Rendering.  RenderToolbox takes care of invoking renderers like PBRT and Mitsuba with the generated scene files, and reading multi-spectral outputs from the renderers back into Matlab.
 
-RenderToolbox was written and tested with PBRT and Mitsuba in mind.  We make pre-build renderers available via [[Docker]] containers.
+RenderToolbox was written and tested with PBRT and Mitsuba in mind.  We make pre-built renderers available as [[Docker]] images.
 
 It would be possible to support additional as well, by extending the [Renderer](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/BatchRenderer/RtbRenderer.m) and [Converter](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/BatchRenderer/RtbConverter.m) classes.
 
