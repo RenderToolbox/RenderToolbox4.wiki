@@ -91,7 +91,7 @@ It's also possible to use mexximp to create scenes from scratch, entirely in Mat
 Finally, mexximp is able to take scene data in Matlab and push it out to Assimp.  In turn, Assimp is able to export scene data to several 3D model formats.
 
 ## Manipulations
-In the red box in the top-right, we have scene manipulations.  These are specified as variables and values in a conditions file.  The values are mapped to the 3D scene by way of a mappings file.
+In the red box in the top-right, we have scene manipulations.  These are specified as variables and values in a [[Conditions File|Conditions File Format]].  The values are mapped to the 3D scene by way of a [[Mappings File|Mappings File Format]].
 
 ## Batch Processing
 In the orange box in the upper-middle, we have batch processing.  This begins with an executive script that pulls together the 3D scene, conditions file, and mappings file, and invokes RenderToolbox functions.
@@ -106,8 +106,11 @@ RenderToolbox was written and tested with PBRT and Mitsuba in mind.  We make pre
 It would be possible to support additional as well, by extending the [Renderer](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/BatchRenderer/RtbRenderer.m) and [Converter](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/BatchRenderer/RtbConverter.m) classes.
 
 ## ImageProcessing
+Finally, RenderToolbox provides several utilities for processing and analyzing the multi-spectral images produced by the renderers.
+
+This may be where you write most of your own code, once you have RenderToolbox working for you.
 
 # More Examples
-[[Dragon]]
+Here is the code for the [[Dragon]] example above.
 
-[[Home]]
+RenderToolbox comes with several more example scenes, outlined at the wiki [[Home]].
