@@ -1,5 +1,5 @@
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/Misc/color-checker.jpg]]
+[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/Misc/color-checker.jpg|width=100]]
 
 [[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/Misc/dragon-model.png]]
 
