@@ -56,7 +56,7 @@ This JSON object identifies a material with the name `DragonMaterial`.  This was
 
 It further specifies that we want to update a property of the material named `diffuseReflectance`.  This property takes a `spectrum` value.  The value we are assigning comes from a variable named `dragonColor`, which corresponds to a column in the conditions file, above.
 
-In short, this JSON object maps the dragonColor values from the conditions file to the surface reflectance spectrum property of the dragon.
+In short: this JSON object maps `dragonColor` values from the conditions file to the `diffuseReflectance` property of the dragon's material.
 
 ## Rendering with PBRT and Mitsuba
 As RenderToolbox processes the dragon scene, conditions file, and mappings file, it will produce scene files suitable for specific renderers.  In this example, [PBRT](http://www.pbrt.org/) and [Mitsuba](https://www.mitsuba-renderer.org/).
