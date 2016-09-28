@@ -59,7 +59,9 @@ In short, this JSON object maps the dragonColor values from the conditions file 
 ## Rendering with PBRT and Mitsuba
 As RenderToolbox processes the dragon scene, conditions file, and mappings file, it will produce scene files suitable for specific renderers.  In this example, [PBRT](http://www.pbrt.org/) and [Mitsuba](https://www.mitsuba-renderer.org/).
 
-Under the hood, RenderToolbox uses object-oriented models of renderer scene formats.  These make it possible to create and modify the native scene representations during batch processing, before dumping out actual renderer scene files.  The models are called [mPbrt](https://github.com/RenderToolbox3/mPbrt) and [mMitsuba](https://github.com/RenderToolbox3/mMitsuba).  These are handy tools that you might wish to use with or without RenderToolbox.
+Under the hood, RenderToolbox uses object-oriented models of renderer scene formats.  These make it possible to create and modify the native scene representations during batch processing, before dumping out actual renderer scene files.
+
+The object-oriented models are called [mPbrt](https://github.com/RenderToolbox3/mPbrt) and [mMitsuba](https://github.com/RenderToolbox3/mMitsuba).  These are handy tools that you might wish to use with or without RenderToolbox.
 
 RenderToolbox takes care of invoking each renderer to perform the rendering, and reading the multi-spectral image files from each renderer back into Matlab.
 
