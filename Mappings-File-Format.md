@@ -1,4 +1,4 @@
-The RenderToolbox "mappings file" connects the 3D scene constants and variables specified in the [[conditions file|Conditions File Format]].  It allows the user to introduce new kinds of values into the scene, including sampled spectra and values that are renderer-specific.
+The RenderToolbox "mappings file" connects the 3D scene with constant values and [[conditions file|Conditions File Format]] variables.  It allows the user to introduce new kinds of values into the scene, including sampled spectra and values that are renderer-specific.
 
 The mappings file is [JSON](http://www.json.org/).  Each "mapping" is a JSON object, and the whole file contains an array of these objects.
 
