@@ -89,7 +89,35 @@ The last `diffuseReflectance` property is bound to a variable as `(dragonColor)`
 In short: they assign reflectance spectra to four materials.
 
 # Mapping Fields
-Here's specific documentation for each field of a mappings object.
+Mapping objects are expected to have specific fields.  Each helps RenderToolbox to identify an element of the 3D scene, or instructs RenderToolbox what to do with that element.
+
+Here are the expected mapping fields and their interpretations.
+
+| Field | Default | Interpretation |
+| --- | --- | --- |
+| name |  |  |
+| broadType |  |  |
+| index |  |  |
+| specificType |  |  |
+| destination |  |  |
+| operation |  |  |
+| group |  |  |
+| properties |  |  |
+
+# Property Fields
+Each mapping object may have an array of properties that refer to specific properties of a scene element.
+
+Here are the expected property fields and their interpretations.
+
+| Field | Default | Interpretation |
+| --- | --- | --- |
+| name |  |  |
+| operation | '=' | assign `value` to the property, or evaluate expression |
+| value |  |  |
+| valueType |  |  |
+
+## Operation as Matlab Expression
+
 
 # JSON or Struct Array
 Mappings files are stored as JSON because it's a convenient, machine-and-human-readable way to store data.
