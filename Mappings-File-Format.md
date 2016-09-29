@@ -99,7 +99,7 @@ Here are the expected mapping fields and their interpretations.
 | broadType | '' | general type used to identify the element: `cameras`, `lights`, `materials`, etc. |
 | index | [] | index used to identify the element, among elements of the same `broadType`|
 | specificType | '' | concrete type of element to set or update: `matte`, `anisoward`, `plastic`, etc. |
-| destination | 'Generic' | where to apply this mapping: `mexximp`, `Mitsuba`, `PBRT`, or `Generic` -- see [[Generic|Generic Scene Elements]] |
+| destination | 'Generic' | where to apply this mapping: [[mexximp|Mexximp Scene Elements]], [[Mitsuba|Mitsuba Scene Elements]], [[PBRT|PBRT Scene Elements]], or [[Generic|Generic Scene Elements]] |
 | operation | 'create' | what to do with this element: `delete`, `create`, `update`, `blessAsAreaLight`, or `blessAsBumpMap` |
 | group | '' | used to select subsets of mappings, see `groupName` conditions file [[keyword|Conditions-File-Format#keyword-variables]] |
 | properties | [] | array of element properties, see [[Property Fields|Mappings File Format#Property Fields]] |
@@ -144,3 +144,4 @@ Mappings files are stored as JSON because it's a convenient, machine-and-human-r
 
 Under the hood, RenderToolbox reads the JSON into a Matlab struct array using [jsonlab](https://github.com/fangq/jsonlab).  jsonlab is a great utility that you might want to use with or without RenderToolbox.
 
+You can work with mappings as Matlab struct arrays instead of reading and writing JSON text.
