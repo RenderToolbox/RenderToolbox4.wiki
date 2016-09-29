@@ -144,4 +144,15 @@ Mappings files are stored as JSON because it's a convenient, machine-and-human-r
 
 Under the hood, RenderToolbox reads the JSON into a Matlab struct array using [jsonlab](https://github.com/fangq/jsonlab).  jsonlab is a great utility that you might want to use with or without RenderToolbox.
 
-You can work with mappings as Matlab struct arrays instead of reading and writing JSON text.
+So, you can work with mappings as Matlab struct arrays instead of reading and writing JSON text.  Here's an example:
+
+```
+% read in the JSON
+mappings = rtbLoadJsonMappings(which('DragonMappings.json'));
+
+% change something
+mappings(4).properties(1).value = '300:1 800:1';
+
+% write it out
+rtbWriteJson(mappings, 'fileName', 'NewMappings.json');
+```
