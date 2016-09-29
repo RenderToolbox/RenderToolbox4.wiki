@@ -95,7 +95,7 @@ Here are the expected mapping fields and their interpretations.
 
 | Field | Default | Interpretation |
 | --- | --- | --- |
-| name | '' | name used to identify the element, for example a name typed into Blender |
+| name | '' | name used to identify the element, for example the name you would type into Blender |
 | broadType | '' | general type used to identify the element: `cameras`, `lights`, `materials`, etc. |
 | index | [] | index used to identify the element, among elements of the same `broadType`|
 | specificType | '' | concrete type of element to set or update: `matte`, `anisoward`, `plastic`, etc. |
