@@ -99,7 +99,7 @@ Here are the expected mapping fields and their interpretations.
 | broadType | '' | general type used to identify the element: `cameras`, `lights`, `materials`, etc. |
 | index | [] | index used to identify the element, among elements of the same `broadType`|
 | specificType | '' | concrete type of element to set or update: `matte`, `anisoward`, `plastic`, etc. |
-| destination | 'Generic' | where to apply this mapping: `mexximp`, `Mitsuba`, `PBRT, or [[Generic|Generic Scene Elements]] |
+| destination | 'Generic' | where to apply this mapping: `mexximp`, `Mitsuba`, `PBRT`, or [[Generic|Generic Scene Elements]] |
 | operation | 'create' | what to do with the scene element: `delete`, `create`, `update`, `blessAsAreaLight`, etc. |
 | group | '' | used to select subsets of mappings, see `groupName` conditions file [[keyword|Conditions-File-Format#keyword-variables]] |
 | properties | [] | array of element properties, see [[Property Fields|Mappings File Format#Property Fields]] |
