@@ -111,10 +111,10 @@ Here are the expected property fields and their interpretations.
 
 | Field | Default | Interpretation |
 | --- | --- | --- |
-| name | '' |  |
+| name | '' | name used to identify the property: `diffuseReflectance`, `intensity`, etc. |
 | operation | '=' | assign `value` to the property, or [[evaluate expression|Mappings File Format#Operation as Matlab Expression]] |
-| value | [] |  |
-| valueType | '' |  |
+| value | [] | numeric or string value to assign to the property |
+| valueType | '' | the type of the value: `integer`, `float`, `spectrum`, `texture`, etc. |
 
 ## Operation as Matlab Expression
 Usually it makes sense just to assign a value to a property.  But sometimes it makes sense to do a little calculation to choose a property value.  Indeed, the calculation might need use the old value of a property when deciding a new value.
