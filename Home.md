@@ -32,11 +32,11 @@ RenderToolbox comes with a number of [ExampleScenes](https://github.com/RenderTo
 | [[WildScene]] | rendering "wild" scenes from the internet |
 
 #### More
-* [[Docker]]
-* [[Spectrum Bands]]
 * [[Conditions File Format]]
 * [[Mappings File Format]]
 * [[Generic Scene Elements]]
+* [[Spectrum Bands]]
+* [[Docker]]
 
 #### Methods Paper
 We are pleased to have published a [methods paper](http://jov.arvojournals.org/article.aspx?articleid=2121666) which describes the design and usage of a previous version, RenderToolbox3 (version 1.1):
