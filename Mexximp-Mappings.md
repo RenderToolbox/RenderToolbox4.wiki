@@ -28,8 +28,20 @@ elements =
 This will give you a `scene` struct which represents the scene in a hierarchical, intuitive way.  It will also give you a struct array `elements`, which is a flattened view of the same scene struct.
 
 # Mexximp Scene Elements
+Here are several examples of mexximp scene elements that you can specify in the [[mappings file|Mappings File Format]], with `destination` `mexximp`.
 
+Each element is presented as a JSON object which you could copy into your mappings file.  You could change the property names to other field names within the `scene` struct.  You could change the property values to anything sensible.
 
-Each element is presented as a JSON object which you could copy into your mappings file.  The property values given will be the defaults.  You could omit any properties to accept the defaults, or change their values to whatever you want.
+You should also change the mapping `name` field from `Foo` or `Bar` to the name of an element in your own 3D scene.
 
-You should also change the `name` field from `Foo` or `Bar` to the name of an element in your own 3D scene.
+## `cameras`
+
+## `lights`
+
+## `materials`
+
+## `meshes`
+
+## `embeddedTextures`
+
+## `nodes`
