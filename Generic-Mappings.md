@@ -39,6 +39,57 @@ The `matte` material is for diffuse, Lambertian reflectors.
 }
 ```
 
+### `anisoward`
+The `anisoward` material is for the anisotropic Ward reflectance model.
+```
+{
+  "name": "Foo",
+  "broadType": "materials",
+  "specificType": "anisoward",
+  "destination": "Generic",
+  "operation": "update",
+  "properties": [
+    {
+      "name": "diffuseReflectance",
+      "valueType": "spectrum",
+      "value": "300:0 800:0"
+    },
+    {
+      "name": "specularReflectance",
+      "valueType": "spectrum",
+      "value": "300:0.5 800:0.5"
+    },
+    {
+      "name": "alphaU",
+      "valueType": "float",
+      "value": 0.15
+    },
+    {
+      "name": "alphaV",
+      "valueType": "float",
+      "value": 0.15
+    }
+  ]
+}
+```
+
+### `matte`
+The `matte` material is for diffuse, Lambertian reflectors.
+```
+{
+  "name": "Foo",
+  "broadType": "materials",
+  "specificType": "matte",
+  "destination": "Generic",
+  "operation": "update",
+  "properties": {
+    "name": "diffuseReflectance",
+    "valueType": "spectrum",
+    "value": "300:0 800:0"
+  }
+}
+```
+
 ## Lights
 Coming soon...
 
