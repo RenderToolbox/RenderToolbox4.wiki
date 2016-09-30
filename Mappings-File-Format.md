@@ -2,7 +2,7 @@ The RenderToolbox "mappings file" connects the 3D scene with constant values and
 
 The mappings file is [JSON](http://www.json.org/).  Each "mapping" is a JSON object, and the whole file contains an array of these objects.
 
-You can apply mappings to the input representation of the scene, using [[Mexximp Mappings]].  You can apply mappings to renderer-native scenes as they are generated using [[PBRT Mappings]], [[Mitsuba Mappings]], and [[Generic Mappings]].  You can put all of these in the same mappings file.
+You can apply mappings to the input representation of the scene using [[Mexximp Mappings]].  You can apply mappings to renderer-native scenes as they are generated using [[PBRT Mappings]], [[Mitsuba Mappings]], and [[Generic Mappings]].  You can put all of these in the same mappings file.
 
 # Example: ColorChecker Dragon
 Let's start with an example.  Here is the complete mappings file used in the [[Dragon]] example scene:
