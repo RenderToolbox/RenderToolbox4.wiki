@@ -152,7 +152,7 @@ You can use mappings to specify a value for any mesh field, for example the `ver
 ```
 
 ## `nodes`
-The `rootNode` field of the `scene` struct contains a hierarchy of `nodes`.  Each node has a spatial transformation and refers to one or more of the scene `meshes`.  Thus, nodes the way to place objects into the 3D scene.
+The `rootNode` field of the `scene` struct contains a hierarchy of `nodes`.  Each node has a spatial transformation and points to one or more of the scene `meshes`.  Thus, nodes are the way objects get placed into the 3D scene.
 
 ```
 >> scene.rootNode
