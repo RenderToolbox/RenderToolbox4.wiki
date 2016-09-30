@@ -21,12 +21,12 @@ This example modifies the default scene camera to have type `thinlens`.
     {
       "name": "apertureRadius",
       "valueType": "float",
-      "value": ".2"
+      "value": .1
     },
     {
       "name": "focusDistance",
       "valueType": "float",
-      "value": "100"
+      "value": 5
     }
   ]
 }
