@@ -15,13 +15,32 @@ For example, consider a rough metal material.  Both renderers define surface ref
 # Generic Scene Elements
 Here are all of the Generic scene elements that you can specify in the [[mappings file|Mappings File Format]], with `destination` `Generic`.
 
-Each element is presented as a JSON object which you could copy into your mappings file.  The property values given will be the defaults.  You could omit any properties to accept the defaults, or change their values to whatever you want.  You should also change the `Name` `Foo` to the name of an element in your own 3D scene.
+Each element is presented as a JSON object which you could copy into your mappings file.  The property values given will be the defaults.  You could omit any properties to accept the defaults, or change their values to whatever you want.
 
-##### Materials
+You should also change the `name` field from `Foo` to the name of an element in your own 3D scene.
+
+## Materials
+Available Generic materials are `matte`, `anisoward`, and `metal`.
+
+### `matte`
+The `matte` material is for diffuse, Lambertian reflectors.
+```
+{
+  "name": "Foo",
+  "broadType": "materials",
+  "specificType": "matte",
+  "destination": "Generic",
+  "operation": "update",
+  "properties": {
+    "name": "diffuseReflectance",
+    "valueType": "spectrum",
+    "value": "300:0 800:0"
+  }
+}
+```
+
+## Lights
 Coming soon...
 
-##### Lights
-Coming soon...
-
-##### Textures
+## Textures
 Coming soon...
