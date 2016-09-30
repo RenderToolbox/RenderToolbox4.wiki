@@ -34,6 +34,7 @@ This example modifies properties of the scene perspective camera.
 
 It would produce PBRT syntax like this:
 ```
+# 1_Camera
 Camera "perspective" 
   "float lensradius" [0.1] 
   "float focaldistance" [5] 
@@ -76,24 +77,24 @@ This example modifies the default scene sampler to use a large number of samples
 ```
 {
   "name": "sampler",
-  "broadType": "sampler",
-  "specificType": "ldsampler",
-  "destination": "Mitsuba",
+  "broadType": "Sampler",
+  "specificType": "lowdiscrepancy",
   "operation": "update",
+  "destination": "PBRT",
   "properties": {
-    "name": "sampleCount",
+    "name": "pixelsamples",
     "valueType": "integer",
     "value": 2048
   }
 }
 ```
 
-It would produce Mitsuba syntax like this:
+It would produce PBRT syntax like this:
 
 ```
-<sampler id="sampler" type="ldsampler">
-  <integer name="sampleCount" value="2048"/>
-</sampler>
+# sampler
+Sampler "lowdiscrepancy" 
+  "integer pixelsamples" [2048] 
 ```
 
 ## `bsdf`
