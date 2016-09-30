@@ -104,6 +104,33 @@ You can use mappings to specify a value for any light field.  Use the `name` or 
 ```
 
 ## `materials`
+The `materials` field of the `scene` struct can contain zero or more surface reflectance materials.  Here's what mexximp materials look like:
+
+```
+>> scene.materials
+
+ans = 
+
+1x2 struct array with fields:
+
+    properties
+
+>> scene.materials(1).properties
+
+ans = 
+
+1x40 struct array with fields:
+
+    key
+    dataType
+    data
+    textureSemantic
+    textureIndex
+```
+
+As you can see, the representation of materials in mexximp is rather cumbersome.  It's also restricted to RGB colors.
+
+You could try to specify materials using mexximp mappings, but it would be awkward.  Instead, you should use other kinds of mappings like [[Generic|Generic Mappings]], [[PBRT|PBRT Mappings]], and [[Mitsuba|Mitsuba Mappings]].
 
 ## `meshes`
 
