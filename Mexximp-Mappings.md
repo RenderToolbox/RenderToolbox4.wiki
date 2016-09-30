@@ -146,7 +146,7 @@ You can use mappings to specify a value for any mesh field, for example the `ver
   "operation": "update",
   "properties": {
     "name": "vertices",
-    "operation": "mexximpApplyTransform(oldValue, mexximpScale([0.5 0.5 0.5])"
+    "operation": "mexximpApplyTransform(oldValue, mexximpScale([0.5 0.5 0.5]))"
   }
 }
 ```
