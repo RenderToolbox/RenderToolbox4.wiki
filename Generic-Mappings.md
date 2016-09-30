@@ -73,20 +73,32 @@ The `anisoward` material is for the anisotropic Ward reflectance model.
 }
 ```
 
-### `matte`
-The `matte` material is for diffuse, Lambertian reflectors.
+### `metal`
+The `metal` material is for rough metallic reflectors, based on measured parameters "eta" and "k".
 ```
 {
   "name": "Foo",
   "broadType": "materials",
-  "specificType": "matte",
+  "specificType": "metal",
   "destination": "Generic",
   "operation": "update",
-  "properties": {
-    "name": "diffuseReflectance",
-    "valueType": "spectrum",
-    "value": "300:0 800:0"
-  }
+  "properties": [
+    {
+      "name": "eta",
+      "valueType": "spectrum",
+      "value": "300:0 800:0"
+    },
+    {
+      "name": "k",
+      "valueType": "spectrum",
+      "value": "300:0 800:0"
+    },
+    {
+      "name": "roughness",
+      "valueType": "float",
+      "value": 0.05
+    }
+  ]
 }
 ```
 
