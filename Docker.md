@@ -1,8 +1,8 @@
 RenderToolbox uses [Docker](https://www.docker.com/) to distribute pre-built executables including renderers.
 
-Docker is a great tool to distributing applications and their dependencies in one package called an image.  The idea is you install Docker on your machine, and then you can run all the Docker images that you and others create.  Docker is available for [Linux, OS X, and Windows](https://www.docker.com/products/overview).
+Docker is a great tool to distributing applications and their dependencies in one package called an "image".  The idea is you install Docker on your machine, and then you can run all the Docker images that you and others create.  Docker is available for [Linux, OS X, and Windows](https://www.docker.com/products/overview).
 
-Note that on Linux, you may need to add your user to the "docker" user group.  This will allow RenderToolbox to use Docker without using `sudo` and requiring a password.  Here's how you'd add the current user to the docker group.
+Note that on Linux, you may need to add your user to the "docker" user group.  This will allow RenderToolbox to use Docker without using `sudo` and requiring a password.  Here's how you can add the current user to the docker group.
 ```
 sudo groupadd docker
 sudo usermod -aG docker $USER
