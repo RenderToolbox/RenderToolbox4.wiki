@@ -34,7 +34,10 @@ RenderToolbox comes with a number of [ExampleScenes](https://github.com/RenderTo
 #### More
 * [[Conditions File Format]]
 * [[Mappings File Format]]
-* [[Generic Scene Elements]]
+* [[Generic Mappings]]
+* [[Mexximp Mappings]]
+* [[Mitsuba Mappings]]
+* [[PBRT Mappings]]
 * [[Spectrum Bands]]
 * [[Docker]]
 
