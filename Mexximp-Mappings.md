@@ -35,6 +35,37 @@ Each element is presented as a JSON object which you could copy into your mappin
 You should also change the mapping `name` field from `Foo` or `Bar` to the name of an element in your own 3D scene.
 
 ## `cameras`
+The `cameras` field of the `scene` struct can contain zero or more cameras.  Usually there's only one.  Here's an example:
+
+```
+>> scene.cameras
+
+ans = 
+
+               name: 'Camera'
+           position: [3x1 double]
+    lookAtDirection: [3x1 double]
+        upDirection: [3x1 double]
+        aspectRatio: 0
+      horizontalFov: 0.4288
+       clipPlaneFar: 100
+      clipPlaneNear: 0.1000
+```
+
+You can use mappings to specify a value for any camera field, for example the `horizontalFov`, which is in radians:
+```
+{
+  "name": "Camera",
+  "broadType": "cameras",
+  "destination": "mexximp",
+  "operation": "update",
+  "properties": {
+    "name": "horizontalFov",
+    "value": 1.0472
+  }
+}
+```
+
 
 ## `lights`
 
