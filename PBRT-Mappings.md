@@ -1,11 +1,11 @@
-RenderToolbox allows you to specify mappings that modify the imported 3D scene, before converting to any renderer-native format.  These mappings must use the `destination` `Mitsuba`.
+RenderToolbox allows you to specify mappings that directly modify PBRT scene files as they are generated.  These mappings must use the `destination` `PBRT`.
 
-These mappings will apply to the struct representation of the scene provided by the [mMitsuba](https://github.com/RenderToolbox3/mMitsuba) tool that RenderToolbox uses internally.
+These mappings will apply to the object-oriented representation of the PBRT scene provided by the [mPbrt](https://github.com/RenderToolbox3/mPbrt) tool that RenderToolbox uses internally.
 
-# Mitsuba Scene Elements
-Here are several examples of Mitsuba scene elements that you can specify in the [[mappings file|Mappings File Format]], with `destination` `Mitsuba`.
+# PBRT Scene Elements
+Here are several examples of PBRT scene elements that you can specify in the [[mappings file|Mappings File Format]], with `destination` `PBRT`.
 
-Each element is presented as a JSON object which you could copy into your mappings file.  You can change the names, types, and values used in these examples to other names, types, and values that you find in the [Mitsuba documentation](https://www.mitsuba-renderer.org/docs.html).
+Each element is presented as a JSON object which you could copy into your mappings file.  You can change the names, types, and values used in these examples to other names, types, and values that you find in the [PBRT documentation](http://www.pbrt.org/fileformat.html).
 
 ## `sensor`
 This example modifies the default scene camera to have type `thinlens`.
