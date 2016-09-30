@@ -93,7 +93,7 @@ Sampler "lowdiscrepancy"
 ```
 
 ## `MakeNamedMaterial`
-This example modifies a named material, aka "MakeNamedMaterial", to use a PBRT-specific model for glass.
+This example modifies a named material declaration, aka `MakeNamedMaterial`, to use a PBRT-specific model for glass.
 
 ```
 {
