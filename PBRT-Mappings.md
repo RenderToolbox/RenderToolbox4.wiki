@@ -92,35 +92,27 @@ Sampler "lowdiscrepancy"
   "integer pixelsamples" [2048] 
 ```
 
-## `bsdf`
-This example modifies a material, aka "bsdf", to use a Mitsuba-specific model for rough plastic.
+## `MakeNamedMaterial`
+This example modifies a named material, aka "MakeNamedMaterial", to use a PBRT-specific model for glass.
 
 ```
 {
-  "name": "cylinderMaterial",
-  "broadType": "bsdf",
-  "specificType": "roughplastic",
-  "destination": "Mitsuba",
+  "name": "DragonMaterial",
+  "broadType": "MakeNamedMaterial",
+  "specificType": "glass",
   "operation": "update",
-  "properties": [
-    {
-      "name": "diffuseReflectance",
-      "valueType": "spectrum",
-      "value": "BlueRGB_scale0.70_Spectrum.spd"
-    },
-    {
-      "name": "alpha",
-      "valueType": "float",
-      "value": "0.01"
-    }
-  ]
+  "destination": "PBRT",
+  "properties": {
+    "name": "index",
+    "valueType": "float",
+    "value": 1.5
+  }
 }
 ```
 
-It would produce Mitsuba syntax like this:
+It would produce PBRT syntax like this:
 ```
-<bsdf id="2_cylinderMaterial" type="roughplastic">
-  <spectrum filename="resources/BlueRGB_scale0.70_Spectrum.spd" name="diffuseReflectance"/>
-  <float name="alpha" value="0.01"/>
-</bsdf>
+# 4_DragonMaterial
+MakeNamedMaterial "4_DragonMaterial" "string type" "glass" 
+  "float index" [1.500000] 
 ```
