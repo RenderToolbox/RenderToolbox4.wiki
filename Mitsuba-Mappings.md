@@ -72,5 +72,60 @@ It would produce Mitsuba syntax like this:
 ```
 
 ## `sampler`
+This example modifies the default scene sampler to use a large number of samples.
+
+```
+{
+  "name": "sampler",
+  "broadType": "sampler",
+  "specificType": "ldsampler",
+  "destination": "Mitsuba",
+  "operation": "update",
+  "properties": {
+    "name": "sampleCount",
+    "valueType": "integer",
+    "value": 2048
+  }
+}
+```
+
+It would produce Mitsuba syntax like this:
+
+```
+<sampler id="sampler" type="ldsampler">
+  <integer name="sampleCount" value="2048"/>
+</sampler>
+```
 
 ## `bsdf`
+This example modifies a material, aka "bsdf", to use a Mitsuba-specific model for rough plastic.
+
+```
+{
+  "name": "cylinderMaterial",
+  "broadType": "bsdf",
+  "specificType": "roughplastic",
+  "destination": "Mitsuba",
+  "operation": "update",
+  "properties": [
+    {
+      "name": "diffuseReflectance",
+      "valueType": "spectrum",
+      "value": "BlueRGB_scale0.70_Spectrum.spd"
+    },
+    {
+      "name": "alpha",
+      "valueType": "float",
+      "value": "0.01"
+    }
+  ]
+}
+```
+
+It would produce Mitsuba syntax like this:
+```
+<bsdf id="2_cylinderMaterial" type="roughplastic">
+  <spectrum filename="resources/BlueRGB_scale0.70_Spectrum.spd" name="diffuseReflectance"/>
+  <float name="alpha" value="0.01"/>
+</bsdf>
+```
