@@ -7,38 +7,37 @@ Here are several examples of PBRT scene elements that you can specify in the [[m
 
 Each element is presented as a JSON object which you could copy into your mappings file.  You can change the names, types, and values used in these examples to other names, types, and values that you find in the [PBRT documentation](http://www.pbrt.org/fileformat.html).
 
-## `sensor`
-This example modifies the default scene camera to have type `thinlens`.
+## `Camera`
+This example modifies properties of the scene perspective camera.
 
 ```
 {
   "name": "Camera",
-  "broadType": "sensor",
-  "specificType": "thinlens",
+  "broadType": "Camera",
+  "specificType": "perspective",
   "operation": "update",
-  "destination": "Mitsuba",
+  "destination": "PBRT",
   "properties": [
     {
-      "name": "apertureRadius",
+      "name": "lensradius",
       "valueType": "float",
-      "value": .1
+      "value": "0.1"
     },
     {
-      "name": "focusDistance",
+      "name": "focaldistance",
       "valueType": "float",
-      "value": 5
+      "value": "5"
     }
   ]
 }
 ```
 
-It would produce Mitsuba syntax like this:
+It would produce PBRT syntax like this:
 ```
-<sensor id="1_Camera" type="thinlens">
-  <float name="apertureRadius" value="0.1"/>
-  <float name="focusDistance" value="5"/>
+Camera "perspective" 
+  "float lensradius" [0.1] 
+  "float focaldistance" [5] 
   ...
-</sensor>
 ```
 
 ## `integrator`
