@@ -103,7 +103,78 @@ The `metal` material is for rough metallic reflectors, based on measured paramet
 ```
 
 ## Lights
-Coming soon...
+Available Generic lights are `point`, `spot`, and `directional`.
+
+### `point`
+The `point` light is for point-like emitters.
+```
+{
+  "name": "Foo",
+  "broadType": "lights",
+  "specificType": "point",
+  "destination": "Generic",
+  "operation": "update",
+  "properties": {
+    "name": "intensity",
+    "valueType": "spectrum",
+    "value": "300:0 800:0"
+  }
+}
+```
+
+### `spot`
+The `spot` light is for cone-shaped emitters.
+```
+{
+  "name": "Foo",
+  "broadType": "lights",
+  "specificType": "spot",
+  "destination": "Generic",
+  "operation": "update",
+  "properties": {
+    "name": "intensity",
+    "valueType": "spectrum",
+    "value": "300:0 800:0"
+  }
+}
+```
+
+### `directional`
+The `directional` light is for parallel-ray emitters, like very distant light sources.
+```
+{
+  "name": "Foo",
+  "broadType": "lights",
+  "specificType": "directional",
+  "destination": "Generic",
+  "operation": "update",
+  "properties": {
+    "name": "intensity",
+    "valueType": "spectrum",
+    "value": "300:0 800:0"
+  }
+}
+```
+
+## Area Lights
+Mesh elements may be "blesses" as area lights.  This will cause the mesh to emit light with a given spectrum.
+
+### `area`
+Note that the `broadType` is `meshes`, not `lights`.  Also note the special `operation`, `blessAsAreaLight`.
+```
+{
+  "name": "Foo",
+  "broadType": "meshes",
+  "specificType": "area",
+  "destination": "Generic",
+  "operation": "blessAsAreaLight",
+  "properties": {
+    "name": "intensity",
+    "valueType": "spectrum",
+    "value": "300:1 800:1"
+  }
+}
+```
 
 ## Textures
 Coming soon...
