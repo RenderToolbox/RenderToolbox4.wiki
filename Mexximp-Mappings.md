@@ -205,7 +205,9 @@ This example uses a custom `operation` to adjust the current camera position by 
 ## `embeddedTextures`
 Embedded textures are a way for mexximp scenes to incorporate image textures directly, as binary data.  This is an alternative to referring to an external image file by name.
 
-We have not yet encountered a scene that uses embedded textures.  Moreover, image data embedded in the scene itself would not be accessible to renderers.  You should use other kinds of mappings like [[Generic|Generic Mappings]], [[PBRT|PBRT Mappings]], and [[Mitsuba|Mitsuba Mappings]] to specify textures with external image files.
+We have not yet encountered a scene that requires embedded textures.  Moreover, image data embedded in the scene itself would not be accessible to renderers further on in the workflow.
+
+You should use other kinds of mappings like [[Generic|Generic Mappings]], [[PBRT|PBRT Mappings]], and [[Mitsuba|Mitsuba Mappings]] to specify textures that refer to external image files.
 
 ## `materials`
 The `materials` field of the `scene` struct can contain zero or more surface reflectance materials.  Here's what mexximp materials look like:
