@@ -188,7 +188,7 @@ You can use mappings to specify a value for any node field, for example the `tra
 }
 ```
 
-This example uses a custom `operation` to rotate the camera pi/6 radians about the x-axis:
+This example uses a custom `operation` to adjust the current camera position by rotating it pi/6 radians about the x-axis:
 ```
 {
   "name": "Camera",
