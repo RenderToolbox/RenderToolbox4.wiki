@@ -210,22 +210,22 @@ You should provide a path to an image file in the `filename` property.
       "value": 20
     },
     {
-      "name": "uoffset",
+      "name": "offsetU",
       "valueType": "float",
       "value": 0
     },
     {
-      "name": "voffset",
+      "name": "offsetV",
       "valueType": "float",
       "value": 0
     },
     {
-      "name": "uscale",
+      "name": "scaleU",
       "valueType": "float",
       "value": 1
     },
     {
-      "name": "vscale",
+      "name": "scaleV",
       "valueType": "float",
       "value": 1
     },
@@ -235,7 +235,7 @@ You should provide a path to an image file in the `filename` property.
       "value": "repeat"
     },
     {
-      "name": "filterType",
+      "name": "filterMode",
       "valueType": "float",
       "value": "ewa"
     }
@@ -250,29 +250,39 @@ The `checkerboard` texture is for wrapping a pattern of square checkers around a
 {
   "name": "Foo",
   "broadType": "spectrumTextures",
-  "specificType": "bitmap",
+  "specificType": "checkerboard",
   "destination": "Generic",
   "operation": "create",
   "properties": [
     {
-      "name": "diffuseReflectance",
+      "name": "oddColor",
       "valueType": "spectrum",
       "value": "300:0 800:0"
     },
     {
-      "name": "specularReflectance",
+      "name": "evenColor",
       "valueType": "spectrum",
-      "value": "300:0.5 800:0.5"
+      "value": "300:0 800:0"
     },
     {
-      "name": "alphaU",
+      "name": "offsetU",
       "valueType": "float",
-      "value": 0.15
+      "value": 0
     },
     {
-      "name": "alphaV",
+      "name": "offsetV",
       "valueType": "float",
-      "value": 0.15
+      "value": 0
+    },
+    {
+      "name": "checksPerU",
+      "valueType": "float",
+      "value": 0
+    },
+    {
+      "name": "checksPerV",
+      "valueType": "float",
+      "value": 0
     }
   ]
 }
