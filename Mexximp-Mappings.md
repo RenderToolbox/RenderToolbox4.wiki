@@ -7,7 +7,7 @@ Here are several examples of Mitsuba scene elements that you can specify in the 
 
 Each element is presented as a JSON object which you could copy into your mappings file.  You can change the names, types, and values used in these examples to other names, types, and values that you find in the [Mitsuba documentation](https://www.mitsuba-renderer.org/docs.html).
 
-## sensor
+## `sensor`
 This example modifies the default scene camera to have type `thinlens`.
 
 ```
@@ -41,8 +41,8 @@ It would produce Mitsuba syntax like this:
 </sensor>
 ```
 
-## integrator
+## `integrator`
 
-## sampler
+## `sampler`
 
-## bsdf
+## `bsdf`
