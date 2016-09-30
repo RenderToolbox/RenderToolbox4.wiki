@@ -42,33 +42,28 @@ Camera "perspective"
 ```
 
 ## `integrator`
-This example modifies the default scene integrator to do bidirectional path tracing.
+This example modifies the default scene integrator to do path tracing.
 
 ```
 {
   "name": "integrator",
-  "broadType": "integrator",
-  "specificType": "bdpt",
-  "destination": "Mitsuba",
+  "broadType": "SurfaceIntegrator",
+  "specificType": "path",
+  "destination": "PBRT", 
   "operation": "update",
-  "properties": [
-    {
-      "name": "maxDepth",
-      "valueType": "integer",
-      "value": 7
-    }
-  ]
+  "properties": {
+    "name": "maxdepth",
+    "valueType": "integer",
+    "value": "8"
+  }
 }
 ```
 
-It would produce Mitsuba syntax like this:
+It would produce PBRT syntax like this:
 ```
-   <integrator id="integrator" type="bdpt">
-      <integer name="shadingSamples" value="32"/>
-      <integer name="maxDepth" value="7"/>
-      <boolean name="sampleDirect" value="true"/>
-      <boolean name="lightImage" value="true"/>
-   </integrator>
+# integrator
+SurfaceIntegrator "path" 
+  "integer maxdepth" [8] 
 ```
 
 ## `sampler`
