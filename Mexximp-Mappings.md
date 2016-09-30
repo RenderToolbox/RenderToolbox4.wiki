@@ -66,8 +66,42 @@ You can use mappings to specify a value for any camera field, for example the `h
 }
 ```
 
-
 ## `lights`
+The `lights` field of the `scene` struct can contain zero or more light sources.  Each light may have type `directional`, `point`, or `spot`.  Here's an example:
+
+```
+>> scene.lights
+
+ans = 
+
+                    name: 'Point'
+                position: [3x1 double]
+                    type: 'point'
+         lookAtDirection: [3x1 double]
+          innerConeAngle: 1
+          outerConeAngle: 1
+     constantAttenuation: 0
+       linearAttenuation: 0
+    quadraticAttenuation: 0
+            ambientColor: [3x1 double]
+            diffuseColor: [3x1 double]
+           specularColor: [3x1 double]
+```
+
+You can use mappings to specify a value for any light field.  Use the `name` or `index` field to select one light in particular.
+```
+{
+  "name": "Point",
+  "index": 1, 
+  "broadType": "lights",
+  "destination": "mexximp",
+  "operation": "update",
+  "properties": {
+    "name": "diffuseColor",
+    "value": [1 1 0]
+  }
+}
+```
 
 ## `materials`
 
