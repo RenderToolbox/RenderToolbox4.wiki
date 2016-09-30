@@ -156,7 +156,7 @@ The `directional` light is for parallel-ray emitters, like very distant light so
 }
 ```
 
-## Area Lights
+### `blessAsAreaLight`
 Mesh elements may be "blesses" as area lights.  This will cause the mesh to emit light with a given spectrum.
 
 Note that the `broadType` is `meshes`, not `lights`.  Also note the special `operation`, `blessAsAreaLight`.
