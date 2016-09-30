@@ -175,4 +175,111 @@ Note that the `broadType` is `meshes`, not `lights`.  Also note the special `ope
 ```
 
 ## Textures
-Coming soon...
+Available Generic textures are `bitmap` and `checkerboard`.
+
+You should create a texture as a separate scene element, then apply it to a material.  See below.
+
+### `bitmap`
+The `bitmap` texture is for wrapping an image file around a shape.
+
+Note the `broadType` `spectrumTextures`, which makes sense for RGB images.  `broadType` `floatTextures` is also allowed, which makes sense for monochrome or single-channel images.
+
+You should provide a path to an image file in the `filename` property.
+
+```
+{
+  "name": "Foo",
+  "broadType": "spectrumTextures",
+  "specificType": "bitmap",
+  "destination": "Generic",
+  "operation": "create",
+  "properties": [
+    {
+      "name": "filename",
+      "valueType": "string",
+      "value": ""
+    },
+    {
+      "name": "gamma",
+      "valueType": "float",
+      "value": "1"
+    },
+    {
+      "name": "maxAnisotropy",
+      "valueType": "float",
+      "value": 20
+    },
+    {
+      "name": "uoffset",
+      "valueType": "float",
+      "value": 0
+    },
+    {
+      "name": "voffset",
+      "valueType": "float",
+      "value": 0
+    },
+    {
+      "name": "uscale",
+      "valueType": "float",
+      "value": 1
+    },
+    {
+      "name": "vscale",
+      "valueType": "float",
+      "value": 1
+    },
+    {
+      "name": "wrapMode",
+      "valueType": "float",
+      "value": "repeat"
+    },
+    {
+      "name": "filterType",
+      "valueType": "float",
+      "value": "ewa"
+    }
+  ]
+}
+```
+
+### `checkerboard`
+The `checkerboard` texture is for wrapping a pattern of square checkers around a shape.
+
+```
+{
+  "name": "Foo",
+  "broadType": "spectrumTextures",
+  "specificType": "bitmap",
+  "destination": "Generic",
+  "operation": "create",
+  "properties": [
+    {
+      "name": "diffuseReflectance",
+      "valueType": "spectrum",
+      "value": "300:0 800:0"
+    },
+    {
+      "name": "specularReflectance",
+      "valueType": "spectrum",
+      "value": "300:0.5 800:0.5"
+    },
+    {
+      "name": "alphaU",
+      "valueType": "float",
+      "value": 0.15
+    },
+    {
+      "name": "alphaV",
+      "valueType": "float",
+      "value": 0.15
+    }
+  ]
+}
+```
+
+## Applying Textures
+You can apply a texture to an existing material, to give it spatially-varying reflectance.
+
+You can also use the special operation `blessAsBumpMap` to give a material spatially-varying hight adjustments.
+
