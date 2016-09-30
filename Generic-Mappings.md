@@ -17,7 +17,7 @@ Here are all of the Generic scene elements that you can specify in the [[mapping
 
 Each element is presented as a JSON object which you could copy into your mappings file.  The property values given will be the defaults.  You could omit any properties to accept the defaults, or change their values to whatever you want.
 
-You should also change the `name` field from `Foo` to the name of an element in your own 3D scene.
+You should also change the `name` field from `Foo` or `Bar` to the name of an element in your own 3D scene.
 
 ## Materials
 Available Generic materials are `matte`, `anisoward`, and `metal`.
@@ -188,7 +188,7 @@ You should provide a path to an image file in the `filename` property.
 
 ```
 {
-  "name": "Foo",
+  "name": "Bar",
   "broadType": "spectrumTextures",
   "specificType": "bitmap",
   "destination": "Generic",
@@ -248,7 +248,7 @@ The `checkerboard` texture is for wrapping a pattern of square checkers around a
 
 ```
 {
-  "name": "Foo",
+  "name": "Bar",
   "broadType": "spectrumTextures",
   "specificType": "checkerboard",
   "destination": "Generic",
@@ -293,3 +293,49 @@ You can apply a texture to an existing material, to give it spatially-varying re
 
 You can also use the special operation `blessAsBumpMap` to give a material spatially-varying hight adjustments.
 
+### Reflectance
+You can use a `texture` property type instead of `spectrum` for many types of materials and material properties.  This causes spatially-varying reflectances.
+
+This specific example uses `matte` material and applies a texture named `Bar` to the `diffuseReflectance`.  You can use other material types and properties.
+
+```
+{
+  "name": "Foo",
+  "broadType": "materials",
+  "specificType": "matte",
+  "destination": "Generic",
+  "operation": "update",
+  "properties": [
+    {
+      "name": "diffuseReflectance",
+      "valueType": "texture",
+      "value": "Bar"
+    }
+  ]
+}
+```
+
+### `blessAsBumpMap`
+You can use the special `operation` `blessAsBumpMap` to apply a texture to a material, to cause spatially-varying height adjustments.
+
+```
+{
+  "name": "Foo",
+  "broadType": "materials",
+  "specificType": "matte",
+  "destination": "Generic",
+  "operation": "blessAsBumpMap",
+  "properties": [
+    {
+      "name": "texture",
+      "valueType": "string",
+      "value": "Bar"
+    },
+    {
+      "name": "scale",
+      "valueType": "float",
+      "value": 0.1
+    }
+  ]
+}
+```
