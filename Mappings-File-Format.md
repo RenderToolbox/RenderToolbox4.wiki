@@ -76,10 +76,12 @@ Let's start with an example.  Here is the complete mappings file used in the [[D
 
 That's a wall of text.  But there are only six JSON objects, and they all have the same structure.  Here's what they do.
 
+## The First Two
 The first two identify `meshes` in the 3D scene named `LightX` and `LightY`.  These are planar meshes intended to act as area lights.  The mappings instruct RenderToolbox to apply the `operation` `blessAsAreaLight` to each mesh.  In addition, they instruct RenderToolbox to set the illuminant `intensity` for each light to a `spectrum` file named `D65.spd`.
 
 In short: they turn two meshes into area lights with a daylight spectrum.
 
+## The Last Four
 The last four identify `materials` in the scene named `ReflectorMaterial`, `WallMaterial`, `FloorMaterial`, and `DragonMaterial`.  Each instructs RenderToolbox to `update` the material to have type `matte` -- ie Lambertian reflectance.  Each also assigns a `spectrum` value to the `diffuseReflectance` property of the material.
 
 Three of the `diffuseReflectance` spectra are constants, specified as explicit `wavelength:reflectance` pairs.
