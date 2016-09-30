@@ -63,12 +63,9 @@ This example modifies the default scene integrator to do bidirectional path trac
 
 It would produce Mitsuba syntax like this:
 ```
-   <integrator id="integrator" type="bdpt">
-      <integer name="shadingSamples" value="32"/>
-      <integer name="maxDepth" value="7"/>
-      <boolean name="sampleDirect" value="true"/>
-      <boolean name="lightImage" value="true"/>
-   </integrator>
+<integrator id="integrator" type="bdpt">
+  <integer name="maxDepth" value="7"/>
+</integrator>
 ```
 
 ## `sampler`
