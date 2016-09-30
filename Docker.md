@@ -36,3 +36,9 @@ docker run -ti ninjaben/pbrt-v2-spectral-docker pbrt --help
 ```
 
 ## exr-tools
+The image [ninjaben/exrtools-docker](https://hub.docker.com/r/ninjaben/exrtools-docker/) contains a pre-built version of exr-tools, which RenderToolbox will use to convert texture images to exr format, which is compatible with both Mitsuba and PBRT.
+
+Example usage:
+```
+docker run -ti ninjaben/exrtools-docker exrtopng --help
+```
