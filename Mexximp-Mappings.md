@@ -126,9 +126,18 @@ ans =
     data
     textureSemantic
     textureIndex
+>> scene.materials(1).properties(2)
+
+ans = 
+
+                key: 'specular'
+           dataType: 'float'
+               data: [1 1 1]
+    textureSemantic: 'none'
+       textureIndex: 0
 ```
 
-As you can see, the representation of materials in mexximp is rather cumbersome.  It's also restricted to RGB colors.
+As you can see, the representation of materials in mexximp is deeply nested and rather cumbersome.  It's also restricted to RGB color values.
 
 You could try to specify materials using mexximp mappings, but it would be awkward.  Instead, you should use other kinds of mappings like [[Generic|Generic Mappings]], [[PBRT|PBRT Mappings]], and [[Mitsuba|Mitsuba Mappings]].
 
