@@ -18,7 +18,7 @@ To get the scene data from Assimp into Matlab, RenderToolbox4 uses a new mex-fun
 This enables new kinds of workflows, for example [examining unfamiliar scenes](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/ExampleScenes/WildScene/rtbWildScene.m) or [authoring scenes from scratch](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/ExampleScenes/SceneFromScratch/rtbSceneFromScratch.m) entirely in Matlab.
 
 ## JSON
-RenderToolbox4 uses JSON as the [[Mappings File Format]], instead of the old custom text file format.  This seems like a sane approach because reading and writing text files is a solved problem.
+RenderToolbox4 uses JSON as the [[Mappings File Format]], instead of the old custom text file format.  This seems like a better approach because reading and writing text files from programs is a solved problem.
 
 Indeed, with the tool [jsonlab](https://github.com/fangq/jsonlab), it's now possible to read and write mappings files as Matlab structs, without having to write mappings files by hand.
 
