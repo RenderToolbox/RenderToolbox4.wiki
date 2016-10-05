@@ -20,7 +20,7 @@ This enables new kinds of workflows, for example [examining unfamiliar scenes](h
 ## JSON
 RenderToolbox4 uses JSON as the [[Mappings File Format]], instead of the old custom text file format.  This seems like a better approach because reading and writing text files from programs is a solved problem.
 
-Indeed, with the tool [jsonlab](https://github.com/fangq/jsonlab), it's now possible to read and write mappings files as Matlab structs, without having to write mappings files by hand.
+Moreover, with the tool [jsonlab](https://github.com/fangq/jsonlab), it's now possible to read and write mappings files as Matlab structs, without having to write mappings files by hand.
 
 ## `rtb` prefix
 All of the RenderToolbox4 functions now begin with the prefix `rtb`.  This is to distinguish RenderToolbox from other toolboxes that might be on your Matlab path.
