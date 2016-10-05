@@ -22,7 +22,7 @@ RenderToolbox4 uses JSON as the [[Mappings File Format]], instead of the old cus
 
 Moreover, with the tool [jsonlab](https://github.com/fangq/jsonlab), it's now possible to read and write mappings files as Matlab structs, without having to write mappings files by hand.
 
-## `rtb` prefix
+## `rtb` Prefix
 All of the RenderToolbox4 functions now begin with the prefix `rtb`.  This is to distinguish RenderToolbox from other toolboxes that might be on your Matlab path.
 
 This is conceptually a small change, but it will affect every call you make to RenderToolbox.
