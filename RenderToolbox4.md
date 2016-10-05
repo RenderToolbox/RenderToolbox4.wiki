@@ -4,7 +4,7 @@ Here are some notes about what's new in RenderToolbox4.  The previous version wa
 RenderToolbox4 is a lot like RenderToolbox3, but better.
 
 The basic [workflow](https://github.com/RenderToolbox3/RenderToolbox4/wiki/How-it-Works#overview) is the same.  Much has changed under the hood to make it better.  The biggest changes are:
- - We now use [Assimp](http://www.assimp.org/) to read and write 3D scene file formats, not just Collada.
+ - We now use [Assimp](http://www.assimp.org/) to read and write many 3D scene formats, not just Collada.
  - We now use JSON for the [[Mappings File Format]].
  - more below...
 
