@@ -27,7 +27,7 @@ All of the RenderToolbox4 functions now begin with the prefix `rtb`.  This is to
 
 This is conceptually a small change, but it will affect every call you make to RenderToolbox.
 
-For reverse compatibility, a few functions are still included that don't use the `rtb` prefix.  These will print annoying warnings encouraging you to update your code.  See Compatibility and Migration, below.
+For reverse compatibility, a few functions are still included that don't use the `rtb` prefix.  These will print annoying warnings encouraging you to update your code.  See [Compatibility and Migration](https://github.com/RenderToolbox3/RenderToolbox4/wiki/RenderToolbox4#rendertoolbox3-compatibility-and-migration), below.
 
 ## `inputParser` for Function Arguments
 All of the RenderToolbox4 functions now use Matlab's `inputParser` class to handle their arguments.  This changes the style of argument passing:
