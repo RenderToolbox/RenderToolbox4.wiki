@@ -34,7 +34,7 @@ All of the RenderToolbox4 functions now use Matlab's `inputParser` class to hand
  - Required arguments always come first.
  - Optional arguments always come as name-value pairs.
 
-This makes for a cleaner, more self-explanatory style.  No more padding out an argument list with `[], [], ...` just to supply an argument at the end.
+This makes for a cleaner, more self-descriptive style.  No more padding out an argument list with `[], [], ...` just to supply an argument at the end.
 
 Here's an example.  Say you want to call `MakeSceneFiles()` but you want to leave out the optional arguments `conditionsFile` and `mappingsFile`.  This used to require ugly padding:
 ```
