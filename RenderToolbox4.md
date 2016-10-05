@@ -1,29 +1,62 @@
-Here are some notes about what's new in RenderToolbox4.
-
-The previous version was [RenderToolbox3](https://github.com/RenderToolbox3/RenderToolbox3).
-
-Work in progress...
+Here are some notes about what's new in RenderToolbox4.  The previous version was [RenderToolbox3](https://github.com/RenderToolbox3/RenderToolbox3).
 
 # Summary
-The basic [workflow](https://github.com/RenderToolbox3/RenderToolbox4/wiki/How-it-Works#overview) for RenderToolbox4 is the same as in RenderToolbox3.
+RenderToolbox4 is a lot like RenderToolbox3, but better.
 
-But lot has changed under the hood to make it better:
- - We now use [Assimp](http://www.assimp.org/) to read and write a variety of 3D scene file formats, instead of just reading Collada files.
- - We now use JSON for the [[Mappings File Format]], instead of the old custom text format.
- - Functions now start with `rtb` in order to distinguish RenderToolbox from other toolboxes that might be on your Matlab path.
+The basic [workflow](https://github.com/RenderToolbox3/RenderToolbox4/wiki/How-it-Works#overview) is the same.  But lot has changed under the hood to make it better.  The biggest changes are:
+ - We now use [Assimp](http://www.assimp.org/) to read and write 3D scene file formats, not just Collada.
+ - We now use JSON for the [[Mappings File Format]].
  - more below...
 
 # Big Changes
-Add "rtb" prefix
-Use inputParser
-Batch Render Strategies
-ToolboxToolbox
-Docker
+
+## Assimp and mexximp
+RenderToolbox4 uses the Assimp library to read and write a [variety of 3D scene file formats](http://www.assimp.org/main_features_formats.html).  This includes Collada as always, and many others.
+
+To get the scene data from Assimp into Matlab, RenderToolbox4 uses a new mex-function called [mexximp](https://github.com/RenderToolbox3/mexximp).  This gives you the whole scene as a Matlab struct, which you can explore and edit like any other Matlab struct.  Not that bad!
+
+This enables new kinds of workflows, for example [examining unfamiliar scenes](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/ExampleScenes/WildScene/rtbWildScene.m) or [authoring scenes from scratch](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/ExampleScenes/SceneFromScratch/rtbSceneFromScratch.m) entirely in Matlab.
+
+## JSON
+RenderToolbox4 uses JSON as the [[Mappings File Format]], instead of the old custom text file format.  This seems like a sane approach because reading and writing text files is a solved problem.
+
+Indeed, with the tool [jsonlab](https://github.com/fangq/jsonlab), it's now possible to read and write mappings files as Matlab structs, without having to write mappings files by hand.
+
+## `rtb` prefix
+All of the RenderToolbox4 functions now begin with the prefix `rtb`.  This is to distinguish RenderToolbox from other toolboxes that might be on your Matlab path.
+
+This is conceptually a small change, but it will affect every call you make to RenderToolbox.
+
+For reverse compatibility, a few functions are still included that don't use the `rtb` prefix.  These will print annoying warnings encouraging you to update your code.  See Compatibility and Migration, below.
+
+## `inputParser` for Function Arguments
+All of the RenderToolbox4 functions now use Matlab's `inputParser` class to handle their arguments.  This changes the style of argument passing:
+ - Required arguments always come first.
+ - Optional arguments always come as name-value pairs.
+
+This makes for a cleaner, more self-explanatory style.  No more padding out an argument list with `[], [], ...` just to supply an argument at the end.
+
+Here's an example.  Say you want to call `MakeSceneFiles()` but you want to leave out the optional arguments `conditionsFile` and `mappingsFile`.  This used to require ugly padding:
+```
+MakeSceneFiles(colladaFile, [], [], hints)
+```
+
+Now you can leave out the padding, and the optional arguments you do supply get a name so you can tell what they are at a glance:
+```
+rtbMakeSceneFiles(colladaFile, 'hints', hints);
+```
+
+This is not a deep change in how RenderToolbox works, but it will affect every call you make to RenderToolbox.
+
+## Installation with ToolboxToolbox and Docker
 
 # Small Changes
-Add unit test coverage
-Remove dynamic library path "hints"
-Use plain old "help" documentation
+
+## Unit Tests
+
+## Remove dynamic library path from hints
+
+## Plain Old `help` Documentation
 
 # RenderToolbox3 Compatibility and Migration
 We want your old code from RenderToolbox3 to keep working with RenderToolbox4.  To support this, we added a "Collada Strategy" to the internals of RenderToolbox4.  This should behave like RenderToolbox3 by reading Collada scenes and mappings in the old custom text format.
