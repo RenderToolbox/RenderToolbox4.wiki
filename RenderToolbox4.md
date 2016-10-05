@@ -91,5 +91,5 @@ Please use rtbBatchRender instead.
 
 For help migrating to RenderToolbox4, please see the new [Example Scenes](https://github.com/RenderToolbox3/RenderToolbox4/tree/master/ExampleScenes).  Many of them do the same things as the old example scenes from RenderToolbox3, so the comparison may be helpful.
 
-# Conclusion
+# Have Fun!
 We think RenderToolbox4 is cool and we hope you will enjoy using it!
