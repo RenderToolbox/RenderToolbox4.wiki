@@ -9,6 +9,7 @@ The basic [workflow](https://github.com/RenderToolbox3/RenderToolbox4/wiki/How-i
  - more below...
 
 # Big Changes
+These are the big changes that we're most excited about.  They will affect how you work with RenderToolbox.
 
 ## Assimp and mexximp
 RenderToolbox4 uses the Assimp library to read and write a variety of 3D scene file formats.  This includes Collada as always, and [many others](http://www.assimp.org/main_features_formats.html).
@@ -60,12 +61,22 @@ Docker is a win because it allows us to distribute pre-built renderers and other
 Now that Docker is available on [OS X and Windows](https://blog.docker.com/2016/07/docker-for-mac-and-windows-production-ready/), not just Linux, we hope the days of asking you to build native dependencies are coming to an end!
 
 # Small Changes
+These changes are good, too.  But you might not notice them.
 
 ## Unit Tests
+We added an [automated test suite](https://github.com/RenderToolbox3/RenderToolbox4/tree/master/Test/Automated) based on Matlab's [unit test framework](https://www.mathworks.com/help/matlab/class-based-unit-tests.html).  
 
-## Remove dynamic library path from hints
+This allows us to check the code for regressions, without having to do renderings and comparisons by eye.  We should have had this all along.  Now we do!
+
+## Remove Dynamic Library Path from `hints`
+RenderToolbox4 no longer uses the [hints](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/BatchRenderer/rtbDefaultHints.m) struct to configure the dynamic library search path used with the `system()` command.  On some systems this was necessary when invoking renderers.  But `hints` was the wrong place for it.
+
+Now, the dynamic library search path is configured in a renderer-specific way.  And with [[Docker]], this may be unnecessary altogether.
 
 ## Plain Old `help` Documentation
+RenderToolbox4 functions now contain documentation text compatible with Matlab's `help` command.  This is probably how most users expect to read documentation in Matlab, and makes the text easier to read when editing a function.
+
+In RenderToolbox3, we used a different style of documentation intended for use with tools like [Doxygen](http://www.stack.nl/~dimitri/doxygen/).  Doxygen is still an awesome tool.  But it turned out we rarely updated the published docs, and having separate docs was not a natural fit for Matlab workflows.
 
 # RenderToolbox3 Compatibility and Migration
 We want your old code from RenderToolbox3 to keep working with RenderToolbox4.  To support this, we added a "Collada Strategy" to the internals of RenderToolbox4.  This should behave like RenderToolbox3 by reading Collada scenes and mappings in the old custom text format.
