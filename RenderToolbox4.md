@@ -1,7 +1,5 @@
 Here are some notes about what's new in RenderToolbox4.  The previous version was [RenderToolbox3](https://github.com/RenderToolbox3/RenderToolbox3).
 
-We think RenderToolbox4 is cool and we hope you will enjoy using it!
-
 # Summary
 RenderToolbox4 is a lot like RenderToolbox3, but better.
 
@@ -92,3 +90,6 @@ Please use rtbBatchRender instead.
 ```
 
 For help migrating to RenderToolbox4, please see the new [Example Scenes](https://github.com/RenderToolbox3/RenderToolbox4/tree/master/ExampleScenes).  Many of them do the same things as the old example scenes from RenderToolbox3, so the comparison may be helpful.
+
+# Conclusion
+We think RenderToolbox4 is cool and we hope you will enjoy using it!
