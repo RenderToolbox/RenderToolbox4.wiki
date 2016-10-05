@@ -57,7 +57,7 @@ ToolboxToolbox is a win because it automates downloading toolboxes and adding th
 
 Docker is a win because it allows us to distribute pre-built renderers and other tools, and lets them run in a portable, isolated environment.  This means you have less software to build, and fewer headaches about installed system libraries.
 
-Now that Docker is available on [OS X and Windows](https://blog.docker.com/2016/07/docker-for-mac-and-windows-production-ready/), not just Linux, we the days of asking you to build native dependencies are coming to an end!
+Now that Docker is available on [OS X and Windows](https://blog.docker.com/2016/07/docker-for-mac-and-windows-production-ready/), not just Linux, we hope the days of asking you to build native dependencies are coming to an end!
 
 # Small Changes
 
