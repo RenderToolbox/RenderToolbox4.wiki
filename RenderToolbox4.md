@@ -51,7 +51,7 @@ This is not a deep change in how RenderToolbox works, but it will affect every c
 ## Installation with ToolboxToolbox and Docker
 RenderToolbox4 can be installed with the [ToolboxToolbox](https://github.com/ToolboxHub/ToolboxToolbox, and pre-build renderers distributed with [[Docker]].
 
-This is an attempt to make the installation process easier for you, and easier for us to maintain.  Compare the [RenderToolox4 instructions](https://github.com/RenderToolbox3/RenderToolbox4#installation) to the [RenderToolbox3 instructions](https://github.com/RenderToolbox3/RenderToolbox3/wiki/Installing-RenderToolbox3).  Note the shorter length and fewer ifs, ands, or buts.
+This is an attempt to make the installation process easier for you, and easier for us to maintain.  Compare the [RenderToolox4 instructions](https://github.com/RenderToolbox3/RenderToolbox4#installation) to the [RenderToolbox3 instructions](https://github.com/RenderToolbox3/RenderToolbox3/wiki/Installing-RenderToolbox3).  Note the shorter length and fewer ifs, ands, and buts.
 
 ToolboxToolbox is a win because it automates downloading toolboxes and adding them to the Matlab path.  So you have less clicking, reading, and typing to do.  It also makes this process declarative and less error-prone.
 
