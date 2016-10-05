@@ -49,6 +49,15 @@ rtbMakeSceneFiles(colladaFile, 'hints', hints);
 This is not a deep change in how RenderToolbox works, but it will affect every call you make to RenderToolbox.
 
 ## Installation with ToolboxToolbox and Docker
+RenderToolbox4 can be installed with the [[ToolboxToolbox]](https://github.com/ToolboxHub/ToolboxToolbox, and pre-build renderers distributed with [[Docker]].
+
+This is an attempt to make the installation process easier for you, and easier for us to maintain.  Compare the [RenderToolox4 instructions](https://github.com/RenderToolbox3/RenderToolbox4#installation) to the [RenderToolbox3 instructions](https://github.com/RenderToolbox3/RenderToolbox3/wiki/Installing-RenderToolbox3).  Note the shorter length and fewer ifs, ands, or buts.
+
+ToolboxToolbox is a win because it automates downloading toolboxes and adding them to the Matlab path.  So you have less clicking, reading, and typing to do.  It also makes this process declarative and less error-prone.
+
+Docker is a win because it allows us to distribute pre-built renderers and other tools, and lets them run in a portable, isolated environment.  This means you have less software to build, and fewer headaches about installed system libraries.
+
+Now that Docker is available on [OS X and Windows](https://blog.docker.com/2016/07/docker-for-mac-and-windows-production-ready/), not just Linux, we hope your days of building native dependencies are coming to an end.
 
 # Small Changes
 
