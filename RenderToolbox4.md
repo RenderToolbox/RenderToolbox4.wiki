@@ -11,7 +11,7 @@ The basic [workflow](https://github.com/RenderToolbox3/RenderToolbox4/wiki/How-i
 # Big Changes
 
 ## Assimp and mexximp
-RenderToolbox4 uses the Assimp library to read and write a [variety of 3D scene file formats](http://www.assimp.org/main_features_formats.html).  This includes Collada as always, and many others.
+RenderToolbox4 uses the Assimp library to read and write a variety of 3D scene file formats.  This includes Collada as always, and [many others](http://www.assimp.org/main_features_formats.html).
 
 To get the scene data from Assimp into Matlab, RenderToolbox4 uses a new mex-function called [mexximp](https://github.com/RenderToolbox3/mexximp).  This gives you the whole scene as a Matlab struct, which you can explore and edit like any other Matlab struct.  Not that bad!
 
