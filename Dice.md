@@ -16,7 +16,7 @@ The dice are manipulated to use a matte material with diffuse reflectance taken 
 The flat plane is manipulated to use a brown-looking multi-spectral refelctance.
 
 Here is the customized texture image:
-[[https://raw.githubusercontent.com/RenderToolbox/ExampleScenes/Dice/DiceUVColored.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dice/DiceUVColored.png]]
 
 #### Rendering
 Use the script script `rtbMakeDice.m` to produce the images above.
