@@ -1,10 +1,10 @@
 The Dragon recipe contains a detailed mesh model of a dragon, which was produced at [Stanford University](http://graphics.stanford.edu/data/3Dscanrep/) and made available at [MrBlueSummers.com](http://www.mrbluesummers.com/3572/downloads/stanford-dragon-model).
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Dragon/Dragon%20%28PBRT%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dragon/Dragon%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Dragon/Dragon%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dragon/Dragon%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -21,11 +21,11 @@ DragonColorChecker is a variant of the Dragon recipe.  It produces a family of 2
 
 Use the script `rtbMakeDragonColorChecker.m` produced the variant images below.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Dragon/DragonColorChecker%20%28PBRT%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dragon/DragonColorChecker%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Dragon/DragonColorChecker%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dragon/DragonColorChecker%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -34,10 +34,10 @@ DragonMaterials is a variant of the Dragon recipe.  It produces a family of four
 
 Use the script `rtbMakeDragonMaterials.m` to produce the variant images below.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Dragon/DragonMaterials%20%28PBRT%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dragon/DragonMaterials%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Dragon/DragonMaterials%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox/ExampleScenes/Dragon/DragonMaterials%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._

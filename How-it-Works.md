@@ -8,16 +8,16 @@ We'll start with a dragon model which was produced at [Stanford University](http
 
 We imported this model into [Blender](https://www.blender.org/) to add a box for the dragon to sit in, some meshes to act as area lights, and a camera.  Here's a screen shot from Blender:
 
-<img src="https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/Misc/dragon-model.png" width="50%">
+<img src="https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/Misc/dragon-model.png" width="50%">
 
-RenderToolbox can read the `.blend` files saved by Blender.  Under the hood, it uses a library called [Assimp](http://www.assimp.org/) to load the scene into memory, then uses a wrapper called [mexximp](https://github.com/RenderToolbox3/mexximp) to convert the scene into a Matlab struct.
+RenderToolbox can read the `.blend` files saved by Blender.  Under the hood, it uses a library called [Assimp](http://www.assimp.org/) to load the scene into memory, then uses a wrapper called [mexximp](https://github.com/RenderToolbox/mexximp) to convert the scene into a Matlab struct.
 
 Assimp and mexximp are handy tools that you might wish to use with or without RenderToolbox.
 
 ## Batch Processing: Conditions File
-For this example, we would like to render the dragon scene many times, each time with a different surface reflectance for the dragon.  We will use the 24 [ColorChecker](https://en.wikipedia.org/wiki/ColorChecker) reflectances that are [included](https://github.com/RenderToolbox3/RenderToolbox4/tree/master/RenderData/Macbeth-ColorChecker) with RenderToolbox.  Here's a photo of a real-life ColorChecker chart:
+For this example, we would like to render the dragon scene many times, each time with a different surface reflectance for the dragon.  We will use the 24 [ColorChecker](https://en.wikipedia.org/wiki/ColorChecker) reflectances that are [included](https://github.com/RenderToolbox/RenderToolbox4/tree/master/RenderData/Macbeth-ColorChecker) with RenderToolbox.  Here's a photo of a real-life ColorChecker chart:
 
-<img src="https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/Misc/color-checker.jpg" width="50%">
+<img src="https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/Misc/color-checker.jpg" width="50%">
 
 We can add ColorChecker reflectances to our scene by way of a [[Conditions File|Conditions File Format]].  This is a text file with columns of variables and rows of values.  In this example, we have a column for the image name, and a column for the name of a ColorChecker spectrum file.  We have a row for each square on the ColorChecker chart:
 
@@ -63,7 +63,7 @@ As RenderToolbox processes the dragon scene, conditions file, and mappings file,
 
 Under the hood, RenderToolbox uses object-oriented models of renderer scene formats.  These make it possible to create and modify the native scene representations during batch processing, before dumping out actual renderer scene files.
 
-The object-oriented models are called [mPbrt](https://github.com/RenderToolbox3/mPbrt) and [mMitsuba](https://github.com/RenderToolbox3/mMitsuba).  These are handy tools that you might wish to use with or without RenderToolbox.
+The object-oriented models are called [mPbrt](https://github.com/RenderToolbox/mPbrt) and [mMitsuba](https://github.com/RenderToolbox/mMitsuba).  These are handy tools that you might wish to use with or without RenderToolbox.
 
 RenderToolbox takes care of invoking each renderer to perform the rendering, and reading the multi-spectral image files from each renderer back into Matlab.
 
@@ -74,14 +74,14 @@ These utilities are based on [Psychtoolbox-3](http://psychtoolbox.org/), which i
 
 For this example we had 24 multi-spectral data files, one for each square on the ColorChecker chart.  We converted each one to RGB for viewing, and assembled them all into a montage that resembles the original chart:
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/Misc/rtbMakeDragonColorChecker-Mitsuba.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/Misc/rtbMakeDragonColorChecker-Mitsuba.png]]
 
 Making a montage like this is only one possibility.  Once you have the multi-spectral images in Matlab, you can process them and analyze them however want.
 
 # Overview
 The dragon scene gives one specific example of how RenderToolbox works.  Here is a flow chart outlining the general RenderToolbox workflow:
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/Misc/render-toolbox-4.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/Misc/render-toolbox-4.png]]
 
 ## 3D Models
 In the gray box in the top-left, we have 3D models.  Assimp is able to import many 3D model formats and mexximp is able to bring these into Matlab.
@@ -103,7 +103,7 @@ In the blue box in the lower-middle, we have Rendering.  RenderToolbox takes car
 
 RenderToolbox was written and tested with PBRT and Mitsuba in mind.  We make pre-built renderers available as [[Docker]] images.
 
-It would be possible to support additional as well, by extending the [Renderer](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/BatchRenderer/RtbRenderer.m) and [Converter](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/BatchRenderer/RtbConverter.m) classes.
+It would be possible to support additional as well, by extending the [Renderer](https://github.com/RenderToolbox/RenderToolbox4/blob/master/BatchRenderer/RtbRenderer.m) and [Converter](https://github.com/RenderToolbox/RenderToolbox4/blob/master/BatchRenderer/RtbConverter.m) classes.
 
 ## ImageProcessing
 Finally, RenderToolbox provides several utilities for processing and analyzing the multi-spectral images produced by the renderers.
@@ -111,6 +111,6 @@ Finally, RenderToolbox provides several utilities for processing and analyzing t
 This may be where you write most of your own code, once you have RenderToolbox working for you.
 
 # More Examples
-Here is the code for the [Dragon](https://github.com/RenderToolbox3/RenderToolbox4/tree/master/ExampleScenes/Dragon) example above.
+Here is the code for the [Dragon](https://github.com/RenderToolbox/RenderToolbox4/tree/master/ExampleScenes/Dragon) example above.
 
 RenderToolbox comes with several more example scenes, outlined at the wiki [[Home]].

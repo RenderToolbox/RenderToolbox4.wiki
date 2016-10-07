@@ -1,6 +1,6 @@
 RenderToolbox allows you to specify mappings that directly modify Mitsuba scene files as they are generated.  These mappings must use the `destination` `Mitsuba`.
 
-These mappings will apply to the object-oriented representation of the Mitsuba scene provided by the [mMitsuba](https://github.com/RenderToolbox3/mMitsuba) tool that RenderToolbox uses internally.
+These mappings will apply to the object-oriented representation of the Mitsuba scene provided by the [mMitsuba](https://github.com/RenderToolbox/mMitsuba) tool that RenderToolbox uses internally.
 
 # Mitsuba Scene Elements
 Here are several examples of Mitsuba scene elements that you can specify in the [[mappings file|Mappings File Format]], with `destination` `Mitsuba`.

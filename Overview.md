@@ -2,7 +2,7 @@ RenderToolbox is a set of [Matlab](http://www.mathworks.com/products/matlab/) to
 
 A particular focus is on easy manipulation of surface spectral reflectances, surface materials, and illuminant spectral power distributions.  One target application for the toolbox is visual psychophysics, where often manipulating these variables is of experimental interest.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Dragon/DragonMaterials%20(PBRT).png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dragon/DragonMaterials%20(PBRT).png]]
 
 _Above, the renderer PBRT rendered a dragon scene, 4 times, with the dragon's material as a variable._
 
@@ -43,10 +43,10 @@ A montage of 24 ["Color Checker"](http://www.babelcolor.com/main_level/ColorChec
 * **Rendering** Each renderer produced 24 multi-spectral data files, one for each color.
 * **Image Processing** For each renderer, the 24 multi-spectral data files were combined into a single sRGB montage.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Dragon/DragonColorChecker%20%28PBRT%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dragon/DragonColorChecker%20%28PBRT%29.png]]
 
 _Above, PBRT rendered a dragon scene, 24 times, with the dragon's color as a variable._
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Dragon/DragonColorChecker%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dragon/DragonColorChecker%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered a dragon scene, 24 times, with the dragon's color as a variable._

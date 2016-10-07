@@ -1,10 +1,10 @@
 The CoordinatesTest recipe makes a test pattern for visual inspection of 3D coordinate handedness and transformations.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/CoordinatesTest/CoordinatesTest%20%28PBRT%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/CoordinatesTest/CoordinatesTest%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/CoordinatesTest/CoordinatesTest%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/CoordinatesTest/CoordinatesTest%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 

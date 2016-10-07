@@ -1,6 +1,6 @@
 RenderToolbox allows you to specify mappings that modify the imported 3D scene, before converting to any renderer-native format.  These mappings must use the `destination` `mexximp`.
 
-These mappings will apply to the struct representation of the scene provided by the [mexximp](https://github.com/RenderToolbox3/mexximp) tool that RenderToolbox uses internally.
+These mappings will apply to the struct representation of the scene provided by the [mexximp](https://github.com/RenderToolbox/mexximp) tool that RenderToolbox uses internally.
 
 You can explore this scene representation yourself.  For example:
 ```

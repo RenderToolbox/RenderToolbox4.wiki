@@ -1,14 +1,14 @@
-The SimpleSphere recipe compares outputs from 3 different renderers: PBRT, Mitsuba, and the [Sphere Renderer Toolbox](https://github.com/RenderToolbox3/SphereRendererToolbox).  The Sphere Renderer Toolbox tests some rendering principles with a simple implementation, so it is able to validate the outputs from relatively complex renderers.
+The SimpleSphere recipe compares outputs from 3 different renderers: PBRT, Mitsuba, and the [Sphere Renderer Toolbox](https://github.com/RenderToolbox/SphereRendererToolbox).  The Sphere Renderer Toolbox tests some rendering principles with a simple implementation, so it is able to validate the outputs from relatively complex renderers.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/SimpleSphere/SimpleSphere%20%28PBRT%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/SimpleSphere/SimpleSphere%20%28PBRT%29.png]]
 
 _Above, the Sphere Renderer Toolbox rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/SimpleSphere/SimpleSphere%20%28PBRT%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/SimpleSphere/SimpleSphere%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/SimpleSphere/SimpleSphere%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/SimpleSphere/SimpleSphere%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -25,7 +25,7 @@ Use the scripts `rtbMakeMatlabSimpleSphere.m` and `rtbMakeSimpleSphere.m` to pro
 #### Figure
 Use the script script `rtbMakeSimpleSphereFigure.m` to produce a figure with a summary of results from the SimpleSphere renderings.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/SimpleSphere/SimpleSphereFigure.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/SimpleSphere/SimpleSphereFigure.png]]
 
 6 images at the top of the figure show sRGB representations of renderer outputs: one image for each renderer, and one difference image for each pair of renderers.  The differences were computed before sRGB conversion.  The 6 images are arranged so that each difference image neighbors both of its source images.
 

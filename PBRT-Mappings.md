@@ -1,6 +1,6 @@
 RenderToolbox allows you to specify mappings that directly modify PBRT scene files as they are generated.  These mappings must use the `destination` `PBRT`.
 
-These mappings will apply to the object-oriented representation of the PBRT scene provided by the [mPbrt](https://github.com/RenderToolbox3/mPbrt) tool that RenderToolbox uses internally.
+These mappings will apply to the object-oriented representation of the PBRT scene provided by the [mPbrt](https://github.com/RenderToolbox/mPbrt) tool that RenderToolbox uses internally.
 
 # PBRT Scene Elements
 Here are several examples of PBRT scene elements that you can specify in the [[mappings file|Mappings File Format]], with `destination` `PBRT`.

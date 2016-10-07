@@ -1,6 +1,6 @@
 The SpectralIllusion recipe produces a color illusion similar to an illusion seen [here](http://www.curiouser.co.uk/illusions/lotto/colour.htm), by Lotto and Purves.  The creation of the illusion relies on a rendering principle tested in the [[SimpleSquare]] scene, that reflected spectrum is obtained as the product of reflectance and illuminant spectra.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/SpectralIllusion/SpectralIllusionClever%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/SpectralIllusion/SpectralIllusionClever%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -25,7 +25,7 @@ Use the script `rtbMakeSpectralIllusion.m` to produce the image above.
 #### Figure
 `rtbMakeSpectralIllusion.m` also produces a figure that examines the rendering in detail.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/SpectralIllusion/SpectralIllusionFigure.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/SpectralIllusion/SpectralIllusionFigure.png]]
 
 The top of the figure shows sRGB representations of 2 scene renderings.  The image on the left is from an "initial" rendering, used to estimate the illumination impinging on the destination pip.  The image on the right is from the final "clever" rendering that contains the visual illusion.  The image on the right is the same as the large image at the top of this page.
 

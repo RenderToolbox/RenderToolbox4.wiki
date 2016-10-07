@@ -1,10 +1,10 @@
 The Dice recipe wraps a bitmap texture around modeled dice that are roughly cube-shaped.  Since the dice are modeled with smooth edges and indented "pips", the texture wrapping requires a custom UV map. 
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Dice/Dice%20%28PBRT%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dice/Dice%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Dice/Dice%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dice/Dice%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -16,7 +16,7 @@ The dice are manipulated to use a matte material with diffuse reflectance taken 
 The flat plane is manipulated to use a brown-looking multi-spectral refelctance.
 
 Here is the customized texture image:
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Dice/DiceUVColored.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox/ExampleScenes/Dice/DiceUVColored.png]]
 
 #### Rendering
 Use the script script `rtbMakeDice.m` to produce the images above.
@@ -32,11 +32,11 @@ The Dice scene began with a model of a 6-sided die.  This video tutorial, ["How 
 
 The tutorial shows how to create a cube-shaped die with rounded edges that look good in Blender.  These rely on a Blender feature called "Subsurf modifier".  In order to export the rounded edges, you must _apply_ the modifier to the die's mesh data.  You can do this by clicking on the "Apply" button in the Subsurf dialog, as discussed in this [Blender forum](http://www.blender.org/forum/viewtopic.php?p=70226&sid=03e5b18ccdbba955ec7fda8e9359048d).
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Dice/Subsurf%20dialog.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dice/Subsurf%20dialog.png]]
 
 At this point the modeled die will have the correct shape, but it will have boring coloring.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Dice/Naked%20Die.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dice/Naked%20Die.png]]
 
 #### Adding a Texture (Blender)
 You can add fancy coloring by wrapping a texture around the die model.  Texture wrapping requires you to define "UV" texture coordinates for each point on the surface of the die.  These coordinates range from 0 to 1, and indicate to horizontal and vertical locations in an image file.
@@ -55,7 +55,7 @@ The modeling tutorial above produces a die with rounded edges.  However, the sub
 
 This would result in a UV layout image like this one:
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/Dice/Die%20UV%20layout.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dice/Die%20UV%20layout.png]]
 
 Although it came from the rough-edged die, it will still work with the rounded die.  Just make sure that "Subdivied UVs" is checked in the Subsurf dialog (It should be checked by default).
 

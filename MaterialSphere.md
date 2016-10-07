@@ -1,10 +1,10 @@
 The MaterialSphere recipe renders a sphere in three different materials.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphere%20%28PBRT%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphere%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphere%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphere%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -19,23 +19,23 @@ MaterialSphereBumps is a variant of the MaterialSphere recipe that adds bumps to
 
 Use the script `rtbMakeMaterialSphereBumps.m` to produce the variant images below.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphereBumps%20%28PBRT%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphereBumps%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphereBumps%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphereBumps%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
 #### Remodeled Variant
-MaterialSphereRemodeled is a variant of the MaterialSphere recipe that uses a [remodeler](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/ExampleScenes/MaterialSphere/rtbJitterVertices.m) hook function to modify vertices on the fly during batch processing.
+MaterialSphereRemodeled is a variant of the MaterialSphere recipe that uses a [remodeler](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/MaterialSphere/rtbJitterVertices.m) hook function to modify vertices on the fly during batch processing.
 
 Use the script `rtbMakeMaterialSphereRemodeled.m` to produce the variant images below.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphereRemodeled%20%28PBRT%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphereRemodeled%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphereRemodeled%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphereRemodeled%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._

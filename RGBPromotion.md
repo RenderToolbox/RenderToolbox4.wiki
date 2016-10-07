@@ -26,7 +26,7 @@ There isn't any a priori reason why the down-converted RGB reflectances should m
 #### Figure
 Use the script `rtbMakeRGBPromotionFigure.m` to produce a summary of RGB promotion results.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/RGBPromotion/RGBPromotionFigure.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/RGBPromotion/RGBPromotionFigure.png]]
 
 Each row contains results for a different condition, with a different initial RGB value:
  * the "irregular" RGB has all different red, green, and blue components, and none zero or saturated.

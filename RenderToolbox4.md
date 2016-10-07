@@ -1,9 +1,9 @@
-Here are some notes about what's new in RenderToolbox4.  The previous version was [RenderToolbox3](https://github.com/RenderToolbox3/RenderToolbox3).
+Here are some notes about what's new in RenderToolbox4.  The previous version was [RenderToolbox3](https://github.com/RenderToolbox/RenderToolbox3).
 
 # Summary
 RenderToolbox4 is a lot like RenderToolbox3, but better.
 
-The basic [workflow](https://github.com/RenderToolbox3/RenderToolbox4/wiki/How-it-Works#overview) is the same.  Much has changed under the hood to make it better.  The biggest changes are:
+The basic [workflow](https://github.com/RenderToolbox/RenderToolbox4/wiki/How-it-Works#overview) is the same.  Much has changed under the hood to make it better.  The biggest changes are:
  - We now use [Assimp](http://www.assimp.org/) to read and write many 3D scene formats, not just Collada.
  - We now use JSON for the [[Mappings File Format]].
  - more below...
@@ -14,9 +14,9 @@ These are the big changes that we're most excited about.  They will affect how y
 ## Assimp and mexximp
 RenderToolbox4 uses the Assimp library to read and write a variety of 3D scene file formats.  This includes Collada as always, and [many others](http://www.assimp.org/main_features_formats.html).
 
-To get the scene data from Assimp into Matlab, RenderToolbox4 uses a new mex-function called [mexximp](https://github.com/RenderToolbox3/mexximp).  This gives you the whole scene as a Matlab struct, which you can explore and edit like any other Matlab struct.  Not that bad!
+To get the scene data from Assimp into Matlab, RenderToolbox4 uses a new mex-function called [mexximp](https://github.com/RenderToolbox/mexximp).  This gives you the whole scene as a Matlab struct, which you can explore and edit like any other Matlab struct.  Not that bad!
 
-This enables new kinds of workflows, for example [examining unfamiliar scenes](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/ExampleScenes/WildScene/rtbWildScene.m) or [authoring scenes from scratch](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/ExampleScenes/SceneFromScratch/rtbSceneFromScratch.m) entirely in Matlab.
+This enables new kinds of workflows, for example [examining unfamiliar scenes](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/WildScene/rtbWildScene.m) or [authoring scenes from scratch](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/SceneFromScratch/rtbSceneFromScratch.m) entirely in Matlab.
 
 ## JSON
 RenderToolbox4 uses JSON as the [[Mappings File Format]], instead of the old custom text file format.  This is a better approach because standards like JSON make reading and writing text files from programs a solved problem.  There's no need for RenderToolbox to re-invent this.
@@ -28,7 +28,7 @@ All of the RenderToolbox4 function names now begin with the prefix `rtb`.  This 
 
 This is conceptually a small change, but it will affect every call you make to RenderToolbox.
 
-For reverse compatibility, a few functions are still included that don't use the `rtb` prefix.  These will print annoying warnings encouraging you to update your code.  See [Compatibility and Migration](https://github.com/RenderToolbox3/RenderToolbox4/wiki/RenderToolbox4#rendertoolbox3-compatibility-and-migration), below.
+For reverse compatibility, a few functions are still included that don't use the `rtb` prefix.  These will print annoying warnings encouraging you to update your code.  See [Compatibility and Migration](https://github.com/RenderToolbox/RenderToolbox4/wiki/RenderToolbox4#rendertoolbox3-compatibility-and-migration), below.
 
 ## `inputParser` for Function Arguments
 All of the RenderToolbox4 functions now use Matlab's `inputParser` class to handle their arguments.  This changes the style of argument passing:
@@ -52,7 +52,7 @@ This is not a deep change in how RenderToolbox works, but it will affect every c
 ## Installation with ToolboxToolbox and Docker
 RenderToolbox4 can be installed with the [ToolboxToolbox](https://github.com/ToolboxHub/ToolboxToolbox), and pre-built renderers distributed with [[Docker]].
 
-This is an attempt to make the installation process easier for you, and easier for us to maintain.  Compare the [RenderToolox4 instructions](https://github.com/RenderToolbox3/RenderToolbox4#installation) to the [RenderToolbox3 instructions](https://github.com/RenderToolbox3/RenderToolbox3/wiki/Installing-RenderToolbox3).  Note the shorter length and fewer ifs, ands, and buts.
+This is an attempt to make the installation process easier for you, and easier for us to maintain.  Compare the [RenderToolox4 instructions](https://github.com/RenderToolbox/RenderToolbox4#installation) to the [RenderToolbox3 instructions](https://github.com/RenderToolbox/RenderToolbox3/wiki/Installing-RenderToolbox3).  Note the shorter length and fewer ifs, ands, and buts.
 
 ToolboxToolbox is a win because it automates downloading toolboxes and adding them to the Matlab path.  So you have less clicking, reading, and typing to do.  It also makes this process declarative and less error-prone.
 
@@ -64,12 +64,12 @@ Now that Docker is available on [OS X and Windows](https://blog.docker.com/2016/
 These changes are good, too.  But you might not notice them.
 
 ## Unit Tests
-We added an [automated test suite](https://github.com/RenderToolbox3/RenderToolbox4/tree/master/Test/Automated) based on Matlab's [unit test framework](https://www.mathworks.com/help/matlab/class-based-unit-tests.html).  
+We added an [automated test suite](https://github.com/RenderToolbox/RenderToolbox4/tree/master/Test/Automated) based on Matlab's [unit test framework](https://www.mathworks.com/help/matlab/class-based-unit-tests.html).  
 
 This allows us to check the code for regressions, without having to do renderings and comparisons by eye.  We should have had this all along.  Now we do!
 
 ## Remove Dynamic Library Path from `hints`
-RenderToolbox4 no longer uses the [hints](https://github.com/RenderToolbox3/RenderToolbox4/blob/master/BatchRenderer/rtbDefaultHints.m) struct to configure the dynamic library search path used with the `system()` command.  On some systems this was necessary when invoking renderers.  But `hints` was the wrong place for it.
+RenderToolbox4 no longer uses the [hints](https://github.com/RenderToolbox/RenderToolbox4/blob/master/BatchRenderer/rtbDefaultHints.m) struct to configure the dynamic library search path used with the `system()` command.  On some systems this was necessary when invoking renderers.  But `hints` was the wrong place for it.
 
 Now, the dynamic library search path is configured in a renderer-specific way.  And with [[Docker]], this may be unnecessary altogether.
 
@@ -81,7 +81,7 @@ In RenderToolbox3, we used a different style of documentation intended for use w
 # RenderToolbox3 Compatibility and Migration
 We want your old code from RenderToolbox3 to keep working with RenderToolbox4.  To support this, we added a "Collada Strategy" to the internals of RenderToolbox4.  This should behave like RenderToolbox3 by reading Collada scenes and mappings in the old custom text format.
 
-The Collada Strategy works on all of the old Collada-based RenderToolbox3 [Example Scenes](https://github.com/RenderToolbox3/RenderToolbox3/tree/master/ExampleScenes).  We hope it works for your code, too.
+The Collada Strategy works on all of the old Collada-based RenderToolbox3 [Example Scenes](https://github.com/RenderToolbox/RenderToolbox3/tree/master/ExampleScenes).  We hope it works for your code, too.
 
 However, to encourage you to migrate your code to take advantage of RenderToolbox4, the Collada Strategy will display irritating messages like this:
 ```
@@ -89,7 +89,7 @@ Warning: BatchRender is deprecated and will be removed.
 Please use rtbBatchRender instead.
 ```
 
-For help migrating to RenderToolbox4, please see the new [Example Scenes](https://github.com/RenderToolbox3/RenderToolbox4/tree/master/ExampleScenes).  Many of them do the same things as the old example scenes from RenderToolbox3, so the comparison may be helpful.
+For help migrating to RenderToolbox4, please see the new [Example Scenes](https://github.com/RenderToolbox/RenderToolbox4/tree/master/ExampleScenes).  Many of them do the same things as the old example scenes from RenderToolbox3, so the comparison may be helpful.
 
 # Have Fun!
 We think RenderToolbox4 is cool and we hope you will enjoy using it!

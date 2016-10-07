@@ -1,6 +1,6 @@
 Welcome to the RenderToolbox wiki!
 
-The current version of RenderToolbox is RenderToolbox4.  See what's new in [[RenderToolbox4]].  See also the previous version, [RenderToolbox3](https://github.com/RenderToolbox3/RenderToolbox3).
+The current version of RenderToolbox is RenderToolbox4.  See what's new in [[RenderToolbox4]].  See also the previous version, [RenderToolbox3](https://github.com/RenderToolbox/RenderToolbox3).
 
 RenderToolbox4 is compatible with RenderToolbox3 recipes and scripts, so old code should still work.  When writing new code, please use the new RenderToolbox4 style (it's better, and we would like to stop supporting the old style).
 
@@ -12,7 +12,7 @@ RenderToolbox4 is compatible with RenderToolbox3 recipes and scripts, so old cod
 | [[How it Works]] | with some details |
 
 #### Example Scenes
-RenderToolbox comes with a number of [ExampleScenes](https://github.com/RenderToolbox3/RenderToolbox4/tree/master/ExampleScenes).  We intend these to illustrate key features of RenderToolbox.
+RenderToolbox comes with a number of [ExampleScenes](https://github.com/RenderToolbox/RenderToolbox4/tree/master/ExampleScenes).  We intend these to illustrate key features of RenderToolbox.
 
 | | |
 | --- | --- |

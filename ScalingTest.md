@@ -1,10 +1,10 @@
 The ScalingTest recipe probes which rendering parameters affect the absolute magnitude of renderer outputs.  It varies things like camera lens radius and exposure time, and the number of light samples and image pixels used to create output images.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/ScalingTest/ScalingTest%20%28PBRT%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/ScalingTest/ScalingTest%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/ScalingTest/ScalingTest%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/ScalingTest/ScalingTest%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -36,7 +36,7 @@ Use the script `rtbMakeScalingTest.m` to produce the images above.
 #### Figure
 Use the script `rtbMakeScalingTestFigure.m` to produce a figure with a summary of results from the  ScalingTest conditions.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/ScalingTest/ScalingTestFigure.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/ScalingTest/ScalingTestFigure.png]]
 
 Renderings and data from each condition are shown in separate rows. The column on the left shows renderings from PBRT. The middle column shows renderings from Mitsuba. The renderers produce similar renderings, except for some changes in PBRT's output magnitude.
 

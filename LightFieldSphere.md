@@ -2,7 +2,7 @@ The LightFieldSphere recipe contains a sphere rendered under light field illumin
 
 This example was generously contributed by [Gizem Küçükoğlu](https://github.com/gzmk).
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/LightFieldSphere/LightFieldSphere%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/LightFieldSphere/LightFieldSphere%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -23,6 +23,6 @@ For this "spectral" variant of the LightFieldSphere scene, the *input* file for 
 
 The executive script `rtbMakeLightFieldSphere.m` produced the variant image below.  We changed one line of the `LightFieldSphereMappings.json` mappings file to specify the multi-spectral light probe.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/LightFieldSphere/SpectralLightFieldSphere%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/LightFieldSphere/SpectralLightFieldSphere%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._

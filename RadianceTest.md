@@ -1,10 +1,10 @@
 The RadianceTest recipe tests renderer outputs for consistency with physical principles.  It varies things like light intensity, distance between light and target, and distance between target and camera, and checks for expected changes in output magnitude.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/RadianceTest/RadianceTest%20%28PBRT%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/RadianceTest/RadianceTest%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/RadianceTest/RadianceTest%20%28Mitsuba%29.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/RadianceTest/RadianceTest%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -34,7 +34,7 @@ Use the script `rtbMakeRadianceTest.m` to produce the images above.
 #### Figure
 Use the script `rtbMakeRadianceTestFigure.m` to produce a figure with a summary of results from the  RadianceTest conditions.
 
-[[https://raw.githubusercontent.com/RenderToolbox3/RenderToolbox4/gh-pages/ExampleScenes/RadianceTest/RadianceTestFigure.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/RadianceTest/RadianceTestFigure.png]]
 
 Renderings and data from each condition are shown in separate rows.  The column on the left shows renderings from PBRT.  The middle column shows renderings from Mitsuba.  By visual inspection, the renderers produce similar renderings.
 
