@@ -1,6 +1,6 @@
 Welcome to the RenderToolbox wiki!
 
-The current version of RenderToolbox is [[RenderToolbox4]].
+The current version of RenderToolbox is RenderToolbox4.  See what's new in [[RenderToolbox4]].  See also the previous version, [RenderToolbox3](https://github.com/RenderToolbox3/RenderToolbox3).
 
 #### Introductory Pages
 
