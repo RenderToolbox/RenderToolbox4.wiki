@@ -1,6 +1,6 @@
-The WildScene example loads a 3D scene which was created by an author unrelated to RenderToolbox, and downloaded from a free website.
+The WildScene example loads and renders a 3D scene which was downloaded from a web site and created by an author who is unrelated to RenderToolbox.
 
-This demonstrates some utilities in RenderToolbx and [mexximp](https://github.com/RenderToolbox/mexximp) which are useful for "taming" cleaning up scenes which were downloaded "from the wild".  These utilities are necessary because wild scenes often contain broken image references, malformed geometry, etc.
+This demonstrates some utilities in RenderToolbx and [mexximp](https://github.com/RenderToolbox/mexximp) which are useful for cleaning up or "taming" scenes which were downloaded "from the wild".  These utilities are necessary because wild scenes often contain broken image references, malformed geometry, etc.
 
 [[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeWildScene/images/Mitsuba/rtbWildSceneHeadOn (Mitsuba).png]]
 
