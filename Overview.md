@@ -2,7 +2,7 @@ RenderToolbox is a set of [Matlab](http://www.mathworks.com/products/matlab/) to
 
 A particular focus is on easy manipulation of surface spectral reflectances, surface materials, and illuminant spectral power distributions.  One target application for the toolbox is visual psychophysics, where often manipulating these variables is of experimental interest.
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-21-01-30/rtbMakeDragonMaterials/images/PBRT/rtbMakeDragonMaterials-PBRT.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeDragonMaterials/images/PBRT/rtbMakeDragonMaterials-PBRT.png]]
 
 _Above, the renderer PBRT rendered a dragon scene, 4 times, with the dragon's material as a variable._
 
