@@ -1,10 +1,10 @@
 The Dragon recipe contains a detailed mesh model of a dragon, which was produced at [Stanford University](http://graphics.stanford.edu/data/3Dscanrep/) and made available at [MrBlueSummers.com](http://www.mrbluesummers.com/3572/downloads/stanford-dragon-model).
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dragon/Dragon%20%28PBRT%29.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeDragon/images/PBRT/rtbMakeDragon-PBRT.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dragon/Dragon%20%28Mitsuba%29.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeDragon/images/Mitsuba/rtbMakeDragon-Mitsuba.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -19,25 +19,22 @@ Use the script `rtbMakeDragon.m` to produce the images above.
 #### Color Checker Variant
 DragonColorChecker is a variant of the Dragon recipe.  It produces a family of 24 renderer-native scene files and renderings, one with each of the [Color Checker](http://en.wikipedia.org/wiki/ColorChecker) colors applied to dragon's diffuse reflectance.
 
-Use the script `rtbMakeDragonColorChecker.m` produced the variant images below.
+Use the script `rtbMakeDragonColorChecker.m` to produce the variant images below.
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dragon/DragonColorChecker%20%28PBRT%29.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeDragonColorChecker/images/PBRT/rtbMakeDragonColorChecker-PBRT.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dragon/DragonColorChecker%20%28Mitsuba%29.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeDragonColorChecker/images/Mitsuba/rtbMakeDragonColorChecker-Mitsuba.png]]
 
 _Above, Mitsuba rendered the scene._
 
 #### Materials Variant
 DragonMaterials is a variant of the Dragon recipe.  It produces a family of four renderer-native scene files and renderings, each with a different material for the dragon.  The materials are beige matte, blue plastic, silver metal, and clear glass.  Note that PBRT and Mitsuba materials are not all equivalent.  For example, "plastic" materials can have different specular highlights, and "glass" materials behave so differently that they must be rendered with different integrators, producing very different outputs.
 
-Use the script `rtbMakeDragonMaterials.m` to produce the variant images below.
+Use the script `rtbMakeDragonMaterials.m` to produce the variant image below.
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dragon/DragonMaterials%20%28PBRT%29.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeDragonMaterials/images/PBRT/rtbMakeDragonMaterials-PBRT.png]]
 
 _Above, PBRT rendered the scene._
 
-[[http://rendertoolbox3.github.io/RenderToolbox/ExampleScenes/Dragon/DragonMaterials%20%28Mitsuba%29.png]]
-
-_Above, Mitsuba rendered the scene._

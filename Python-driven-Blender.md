@@ -428,7 +428,7 @@ _**Rendered scene (non-dimpled checkerboard).**_
 
 The RenderToolbox-3 rendered scene (Mitsuba) is shown below. 
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/BlenderPython/CheckerShadowNoDimples.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeCheckerShadowScene/images/Mitsuba/rtbMakeCheckerShadowScene-Mitsuba.png]]
 
 _**Rendered scene (dimpled checkerboard).**_
 

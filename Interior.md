@@ -1,10 +1,10 @@
 The Interior recipe renders a furnished room based on a Blender parent scene created by [Nextwave Multimedia](http://www.nextwavemultimedia.com/html/3dblendermodel.html).
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Interior/render/interior-large-path%20%28PBRT%29.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-21-01-30/rtbMakeInterior/images/PBRT/interior-large-path+(PBRT).png]]
 
 _Above, PBRT rendered the scene with the path tracing integrator._
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Interior/render/interior-large-path%20%28Mitsuba%29.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-21-01-30/rtbMakeInterior/images/Mitsuba/interior-large-path+(Mitsuba).png]]
 
 _Above, Mitsuba rendered the scene with the path tracing integrator._
 
@@ -80,8 +80,8 @@ At this point the camera was all set.
 ##### Improve Lighting (Blender)
 The Interior parent scene has a few spot lights placed inside the room.  These do not fully illuminate the room.  Even when rendered with the path-tracing integrator that allows light to reflect among objects in the scene, renderings that use just the spot lights look dark and dominated by grainy artifacts:
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Interior/render/interior-small-direct-spots-only%20%28Mitsuba%29.png]]
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Interior/render/interior-small-path-spots-only%20%28Mitsuba%29.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-21-01-30/rtbMakeInterior/images/Mitsuba/interior-small-direct-spots-only+(Mitsuba).png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-21-01-30/rtbMakeInterior/images/Mitsuba/interior-small-path-spots-only+(Mitsuba).png]]
 
 _Above, Mitsuba rendered the Interior scene with only spot lights inside the room.  Left, direct-lighting with no reflections.  Right, path-tracing with reflections and image noise._
 

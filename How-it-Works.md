@@ -74,7 +74,7 @@ These utilities are based on [Psychtoolbox-3](http://psychtoolbox.org/), which i
 
 For this example we had 24 multi-spectral data files, one for each square on the ColorChecker chart.  We converted each one to RGB for viewing, and assembled them all into a montage that resembles the original chart:
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/Misc/rtbMakeDragonColorChecker-Mitsuba.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeDragonColorChecker/images/Mitsuba/rtbMakeDragonColorChecker-Mitsuba.png]]
 
 Making a montage like this is only one possibility.  Once you have the multi-spectral images in Matlab, you can process them and analyze them however want.
 

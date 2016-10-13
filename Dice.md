@@ -1,10 +1,10 @@
 The Dice recipe wraps a bitmap texture around modeled dice that are roughly cube-shaped.  Since the dice are modeled with smooth edges and indented "pips", the texture wrapping requires a custom UV map. 
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dice/Dice%20%28PBRT%29.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeDice/images/PBRT/rtbMakeDice-PBRT.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dice/Dice%20%28Mitsuba%29.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeDice/images/Mitsuba/rtbMakeDice-Mitsuba.png]]
 
 _Above, Mitsuba rendered the scene._
 

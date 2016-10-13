@@ -1,10 +1,10 @@
 The MaterialSphere recipe renders a sphere in three different materials.
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphere%20%28PBRT%29.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeMaterialSphere/images/PBRT/rtbMakeMaterialSphere-PBRT.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphere%20%28Mitsuba%29.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeMaterialSphere/images/Mitsuba/rtbMakeMaterialSphere-Mitsuba.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -19,11 +19,11 @@ MaterialSphereBumps is a variant of the MaterialSphere recipe that adds bumps to
 
 Use the script `rtbMakeMaterialSphereBumps.m` to produce the variant images below.
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphereBumps%20%28PBRT%29.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeMaterialSphereBumps/images/PBRT/rtbMakeMaterialSphereBumps-PBRT.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphereBumps%20%28Mitsuba%29.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeMaterialSphereBumps/images/Mitsuba/rtbMakeMaterialSphereBumps-Mitsuba.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -32,10 +32,10 @@ MaterialSphereRemodeled is a variant of the MaterialSphere recipe that uses a [r
 
 Use the script `rtbMakeMaterialSphereRemodeled.m` to produce the variant images below.
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphereRemodeled%20%28PBRT%29.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeMaterialSphereRemodeled/images/PBRT/rtbMakeMaterialSphereRemodeled-PBRT.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/MaterialSphere/MaterialSphereRemodeled%20%28Mitsuba%29.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeMaterialSphereRemodeled/images/Mitsuba/rtbMakeMaterialSphereRemodeled-Mitsuba.png]]
 
 _Above, Mitsuba rendered the scene._
