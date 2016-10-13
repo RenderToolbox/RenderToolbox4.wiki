@@ -2,6 +2,8 @@ The WildScene example loads and renders a 3D scene which was downloaded from a w
 
 This demonstrates some utilities in RenderToolbx and [mexximp](https://github.com/RenderToolbox/mexximp) which are useful for cleaning up or "taming" scenes which were downloaded "from the wild".  These utilities are necessary because wild scenes often contain broken image references, malformed geometry, etc.
 
+Although this example deals with only one wild scene, the utilities should be applicable to many scenes.  We hope they will reduce the manual effort required for loading and rendering scenes.
+
 [[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeWildScene/images/Mitsuba/rtbWildSceneHeadOn (Mitsuba).png]]
 
 _Above, Mitsuba rendered the scene with the camera facing head-on._
