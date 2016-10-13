@@ -1,4 +1,6 @@
-The SceneFromScratch example constructs a 3D scene from scratch, entirely within Matlab.  This takes advantage of the [mexximp]() tool which RenderToolbox uses under the hood to load 3D scenes into Matlab structs.  Instead of loading a scene, this example simply creates a struct of the appropriate format.
+The SceneFromScratch example constructs a 3D scene from scratch, entirely within Matlab.
+
+This takes advantage of the [mexximp](https://github.com/RenderToolbox/mexximp) tool which RenderToolbox uses under the hood to load 3D scenes into Matlab structs.  Instead of loading a scene, this example simply creates a struct of the appropriate format.
 
 [[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeSceneFromScratch/images/Mitsuba/rtbMakeSceneFromScratch-Mitsuba.png]]
 
