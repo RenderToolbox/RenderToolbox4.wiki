@@ -11,7 +11,7 @@ _Above, Mitsuba rendered the scene with the camera facing head-on._
 _Above, Mitsuba rendered the scene with an oblique camera angle._
 
 # Description
-The scene contains a model of the [Millenium Falcon](http://starwars.wikia.com/wiki/Millennium_Falcon downloaded from [tf3dml.com](http://tf3dm.com/3d-model/millenium-falcon-82947.html).  The model uses a matte material with spatially varying texture taken from an image file that was downloaded with the model.  Thanks to the contributor [ideastudio](http://tf3dm.com/user/ideastudio) and the author "glenn" for making the model available!
+The scene contains a model of the [Millenium Falcon](http://starwars.wikia.com/wiki/Millennium_Falcon) downloaded from [tf3dml.com](http://tf3dm.com/3d-model/millenium-falcon-82947.html).  The model uses a matte material with spatially varying texture taken from an image file that was downloaded with the model.  Thanks to the contributor [ideastudio](http://tf3dm.com/user/ideastudio) and the author "glenn" for making the model available!
 
 In addition to the Millenium Falcon model, the scene contains a camera which views the model head on (in the first rendering), or from an oblique angle (in the second).  Spectrally uniform point lights surround the camera to provide illumination which is harsh but effective.
 
