@@ -1,10 +1,10 @@
 The Interior recipe renders a furnished room based on a Blender parent scene created by [Nextwave Multimedia](http://www.nextwavemultimedia.com/html/3dblendermodel.html).
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-21-01-30/rtbMakeInterior/images/PBRT/interior-large-path+(PBRT).png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeInterior/images/PBRT/interior-large-path+(PBRT).png]]
 
 _Above, PBRT rendered the scene with the path tracing integrator._
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-21-01-30/rtbMakeInterior/images/Mitsuba/interior-large-path+(Mitsuba).png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeInterior/images/Mitsuba/interior-large-path+(Mitsuba).png]]
 
 _Above, Mitsuba rendered the scene with the path tracing integrator._
 
