@@ -7,7 +7,7 @@ This takes advantage of the [mexximp](https://github.com/RenderToolbox/mexximp) 
 _Above, Mitsuba rendered the scene._
 
 # Description
-The created scene contains a sphere with a purple-looking matte reflectance.  The sphere floats in front of a large flat panel with a matte reflectance and reflectance texture taken from an image of a stone wall.
+The created scene contains a sphere with a purple-looking matte reflectance.  The sphere floats in front of a large flat panel with a matte reflectance and spatially-varying texture taken from an image of a stone wall.
 
 Three spot lights illuminate the sphere, one aligned with each of the XYZ coordinate axes, and each using a daylight spectrum.  In addition, a spectrally uniform "distant" light source illuminates the sphere and wall, causing the sphere to cast a shadow on the wall.
 
