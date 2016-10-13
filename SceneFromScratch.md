@@ -22,4 +22,4 @@ In order to get the format right, `rtbMakeTestScene()` uses a utility called `me
 # Exporting
 In addition to rendering the generated scene, this example exports the same scene to a Collada 3D scene file.  This uses the script [rtbExportTestScene](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/SceneFromScratch/rtbExportTestScene.m) which is part of this example.  In turn, this script uses a mexximp utility called `mexximpExport()` which accepts a scene struct and passes it to Assimp for exporting to file.
 
-The exported scene is included with this example, and should be viewable by many programs that support Collada, including Blender, MeshLab, and OS X Preview.
+The exported scene is called [rtbSceneFromScratch.dae](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/SceneFromScratch/rtbSceneFromScratch.dae) and is included with this example.  It should be viewable by many programs that support Collada, including [Blender](https://www.blender.org/), [MeshLab](http://meshlab.sourceforge.net/), and OS X [Preview](https://en.wikipedia.org/wiki/Preview_(macOS)).
