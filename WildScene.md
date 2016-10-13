@@ -26,7 +26,7 @@ This example uses several utilities to tame the wild scene and make it ready for
 ## `mexximpCleanImport()`
 The mexximp utility [mexximpCleanImport()](https://github.com/RenderToolbox/mexximp/blob/master/utilities/import/mexximpCleanImport.m) loads the scene and does some automatic cleanup, such as polygon triangulation, making sure normals point out from their surfaces, generating missing UV coordinates, and converting texture images to the OpenEXR format which is good for both PBRT and Mitusba.
 
-## `mexximpCleanImport()`
+## `mexximpSceneScatter()`
 Then mexximp utility [mexximpSceneScatter()](https://github.com/RenderToolbox/mexximp/blob/master/utilities/mexximpSceneScatter.m) provides a scatter plot to preview the model geometry, which can be useful for rejecting wild models that are broken beyond repair.
 
 ## `mexximpCentralizeCamera()`
