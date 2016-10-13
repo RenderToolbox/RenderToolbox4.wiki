@@ -9,7 +9,7 @@ _Above, Mitsuba rendered the scene._
 # Description
 The created scene contains a sphere with a purple-looking matte reflectance.  The sphere floats in front of a large flat panel with a matte reflectance and spatially-varying texture taken from an image of a stone wall.
 
-Three spot lights illuminate the sphere, one aligned with each of the XYZ coordinate axes, and each using a daylight spectrum.  In addition, a spectrally uniform "distant" light source illuminates the sphere and wall, causing the sphere to cast a shadow on the wall.
+Three spot lights illuminate the sphere with a daylight spectrum, each spotlight aligned with one of the XYZ coordinate axes.  In addition, a spectrally uniform "distant" light source illuminates the sphere and wall, causing the sphere to cast a shadow on the wall.
 
 The camera views the sphere and wall from an oblique angle.
 
