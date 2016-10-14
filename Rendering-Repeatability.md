@@ -1,78 +1,79 @@
+Work in progress...
+
 Rendering algorithms used by PBRT and Mitsuba are stochastic because they sample light rays from an enormous space of possible light rays.  This means the output renderings will always contain some noise.  Usually we don't notice the noise: if a rendering looks "good" then a repeat rendering of the same scene should also look "good", and the two renderings should look the same.
 
-To check the repeatability of renderings, we rendered all of the RenderToolbox3 [Example Scenes](Example-Scene-Descriptions) twice and compared all the pairs of outputs.  We ran the utility function `TestAllExampleScenes()` twice, to generate two complete sets of renderings.  We used  `CompareAllExampleScenes()` to analyze and summarize the two sets.
+To check the repeatability of renderings, we rendered all of the RenderToolbox [Example Scenes](Ehttps://github.com/RenderToolbox/RenderToolbox4/tree/master/ExampleScenes) twice and compared all the pairs of outputs.
 
-Each set of renderings contained 304 distinct renderings.  Each distinct rendering represents a particular variant of a particular parent scene, as rendered by a particular renderer.
+This used the utilities [rtbTestAllExampleScenes()](https://github.com/RenderToolbox/RenderToolbox4/blob/master/Test/Interactive/rtbTestAllExampleScenes.m) and [rtbCompareAllExampleScenes()](https://github.com/RenderToolbox/RenderToolbox4/blob/master/Test/Interactive/rtbCompareAllExampleScenes.m).
+
+Each set of renderings contained ??? distinct renderings.  Each distinct rendering represents a particular variant of a particular parent scene, as rendered by a particular renderer.
 
 Generally, each rendering and its repeated counterpart looked the same by visual inspection.  Using two simple comparison metrics, we found that pairs or repeated renderings generally contained small overall differences and small per-pixel differences.
 
-#### Summary
-`CompareAllExampleScenes()` produced a summary of comparisons between repeated renderings.
+# Summary
+`rtbCompareAllExampleScenes()` produced a summary of comparisons between repeated renderings.
 
-The summary plot sorts these renderings using the Relative Difference metric described below.  Only the 26 renderings with the largest Relative Differences are shown.  These were the 26 "least repeatable" renderings.
+The summary plot sorts these renderings using the Relative Difference metric described below.  Only the ?? renderings with the largest Relative Differences are shown.  These were the "least repeatable" renderings.
 
 [[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RepeatRendering/bsh-vs-dhb.png]]
 
-_Summary of the 26 "least repeatable" scenes._
+_Summary of the "least repeatable" scenes._
 
-##### Correlation Coefficient
-The plot on the left shows the overall correlation between repeated renderings as blue circles.  This metric treats the renderings as large arrays of pixel components, and ignores the 3-dimensional structure of the renderings (height x width x wavelengths).  The comparison statistic is the correlation coefficient between the large array from the first rendering, and the large array from the second rendering.
 
-Generally, the correlation coefficients are close to 1.  The least correlation was about 0.9, which occurred for the 17th variant of the [[CubanSphere]] scene, as rendered by PBRT.  For some reason, this rendering was not as "repeatable" as others.  This may be related to how PBRT sampled rays in regions of specular reflectances or sharp edges, both of which are part of the CubanSphere scene.
+## Correlation Coefficient
+The plot on the left shows the overall correlations between repeated pairs as blue circles.  This metric treats the renderings as large arrays of pixel components, and ignores the 3-dimensional structure of the renderings (height x width x wavelengths).  The comparison statistic is the correlation coefficient between the large array from the first rendering, and the large array from the second rendering.
 
-##### Relative Difference
-The plot on the right compares individual pixel components between repeated renderings.  This metric is based on the  _difference image_ formed by subtracting pixel components in the second rendering from the corresponding components in the first.  For each pixel component, we express the absolute difference as a fraction of the component value from the first rendering.
+Generally, the correlation coefficients are close to 1.  The least correlation was about 0.?, which occurred for the ?th variant of the [[???]] scene, as rendered by ???.
+
+
+## Relative Difference
+The plot on the right compares individual pixel components between repeated renderings.  This metric is based on the difference image formed by subtracting pixel components in the second rendering from the corresponding components in the first.  For each pixel component, we express the absolute difference as a fraction of the component value from the first rendering.
 
 When component values in the fist rendering (the denominator) are very small, the relative difference may appear unfairly large.  So we ignore differences where the components of the first image fall below an arbitrary threshold (1/5 of the max value).
 
 Black circles show the mean relative difference between corresponding pixel components in the first and second renderings.  These values are generally close to 0, indicating that corresponding pixel components generally agree across renderings.
 
-Red crosses show the max relative difference between components.  This indicates the single spectral component of the single pixel that showed the greatest difference across renderings.  Often this component has an relative difference close to 50%.  This difference may be tolerable for single pixel components, as long as components in the rest of the rendering have smaller differences.  We might think of a speck of dust sitting on an otherwise pristine photograph.
+Red crosses show the max relative difference between components.  This indicates the single spectral component of the single pixel that showed the greatest difference between renderings.  Often this component has a relative difference close to 50%.  This difference may be tolerable for single pixel components, as long as components in the rest of the rendering have smaller differences -- it might be just a speck.
 
-The worst relative error occurred for a pixel component in the 1st variant of the [[Checkerboard]] scene as rendered by Mitsuba.  This may relate to ray sampling at the sharp edges between checkers.
+The worst relative error occurred for a pixel component in the ?th variant of the [[???]] scene as rendered by ???.
 
-#### Variability of This Test
+# Variability of This Test
 We found that agreement between renderings can vary quite a bit between comparison test runs.
 
-We generated three sets of CubanSphere renderings on our test machine, one immediately after the other.  We ran `CompareAllExampleScenes()` on each of the three pairs of rendering sets.  For one pair of rendering sets, the worst rendering correlation was about 0.85.  For another pair of rendering sets, the worst correlation was about 0.95.
+We generated three sets of ??? renderings on our test machine, one immediately after the other.  We ran `rtbCompareAllExampleScenes()` on each of the three pairs of renderings.  For one pair, the worst rendering correlation was about 0.?.  For another pair, the worst correlation was about 0.?.
 
-So even with no changes made to the CubanSphere recipe, nor to the RenderToolbox3 code, we should expect  significant variability across renderings and comparisons of renderings.
+So even with no changes made to the ??? recipe, nor to the RenderToolbox code, we may expect significant variability in these repeatability statistics.
 
-CubanSphere seems to be our least forgiving recipe, with respect to rendering repeatability and repeatability of comparisons.  CubanSphere might be challenging for renderers because it contains sharp edges, a contrasting black background, and specular reflectances.  Other recipes seemed to render more consistently.
+??? seems to be our least forgiving recipe, with respect to rendering repeatability and repeatability of comparisons.  Other recipes may render more consistently.
 
-#### Examples of Repeated Pairs
-`CompareAllExampleScenes()` also produced a detailed comparison figure for each pair of repeated renderings.  These show the first and second renderings as converted to sRGB.  They also show absolute difference images formed by subtracting the first rendering from the second, or the second from the first.  The difference images are also converted to sRGB.  All four sRGB images are scaled by maximum luminance.
+# Examples of Rendering Pairs
+`rtbCompareAllExampleScenes()` also produced a detailed comparison figure for each pair of repeated renderings.  These show the first and second renderings as converted to sRGB.  They also show absolute difference images formed by subtracting the first multi-spectral rendering from the second, and also the the second from the first.  The difference images are also converted to sRGB.  All four sRGB images are scaled by maximum luminance.
 
-Visual inspection of these comparison figures provides an intuitive "metric" for rendering repeatability.  Here are three of the "least repeatable" renderings, selected from the summary above.  Generally, the first and second renderings look the same, and the difference images contain a few noisy specks or strange artifacts.
+Visual inspection of these comparison figures provides some intuition about rendering repeatability.  Here are some of the "least repeatable" renderings, selected from the summary above.  Generally, the first and second renderings look the same, and the difference images contain a few noisy specks or strange artifacts.
 
-The 17th variant of the [[CubanSphere]] scene as rendered by PBRT gave the worst overall correlation between first and second renderings.
+The ?th variant of the [[???]] scene as rendered by ??? gave the worst overall correlation between first and second renderings.
 
 [[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RepeatRendering/Cuba17.png]]
 
-_Above, PBRT rendered the 17th variant of the [[CubanSphere]] scene, twice._
+_Above, ??? rendered the ?th variant of the [[???]] scene, twice._
 
-The 1st variant of the [[Checkerboard]] scene as rendered by Mitsuba gave the worst relative error for a single pixel component, between first and second renderings.
+The ?th variant of the [[???]] scene as rendered by ??? gave the worst relative error for a single pixel component, between first and second renderings.
 
 [[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RepeatRendering/Checkerboard-001.png]]
 
-_Above, Mitsuba rendered the 1st variant of the [[Checkerboard]] scene, twice._
+_Above, ??? rendered the ?th variant of the [[???]] scene, twice._
 
-#### Other Renderings
-This demonstration included 278 other renderings that don't appear in the summary figure above.  These renderings were all "at least as repeatable" than the examples shown.  They had higher rendering correlations and lower relative errors between pixel components.
 
-#### Rendering Setup
-For this demonstration, we Rendered all of the RenderToolbox3 example scenes twice, using the `TestAllExampleScenes()` utility function.
+# Other Renderings
+This test included ??? other renderings that don't appear in the summary figure above.  These renderings were all "at least as repeatable" than the examples shown.  They had higher rendering correlations and lower relative errors between pixel components.
 
-We did renderings on two machines:
- 1. 10 September 2015
-   - an Ubuntu instance on Amazon EC2
-   - Matlab R2015a
-   - [RenderToolbox3 version](https://github.com/RenderToolbox3/RenderToolbox3/commit/82f7f220ffc7622c7878371f323dfe1d61157a43)
-   - Mitsuba 0.5.0
-   - [PBRT version](https://github.com/ydnality/pbrt-v2-spectral/commit/b079ed8584259d5f74459f663fce2f481aa2dc5f)
- 2. 19 September 2015
-   - an OS X desktop machine
-   - Matlab R2015a
-   - [RenderToolbox3 version](https://github.com/RenderToolbox3/RenderToolbox3/commit/d43a1ea2b39c1a27211cb3a5f41c7d8811a2e99d)
-   - Mitsuba 0.5.0
-   - [PBRT version](https://github.com/ydnality/pbrt-v2-spectral/commit/b079ed8584259d5f74459f663fce2f481aa2dc5f)
+# Rendering Setup
+For this test, we rendered all of the RenderToolbox example scenes twice, using the `rtbTestAllExampleScenes()` utility function.
+
+We ran both rendering sets concurrently using Amazon Web Services, on 14 October 2016:
+  - Amazon EC2 m3.large instance type
+  - Ubuntu-based machine image
+  - Matlab R2015b
+  - RenderToolbox4 ([version](https://github.com/RenderToolbox/RenderToolbox4/commit/a172b7e9872cad0156517bbe4b776b60790b5671))
+  - Mitsuba 0.5.0 via Docker image [ninjaben/mitsuba-spectral](https://hub.docker.com/r/ninjaben/mitsuba-spectral/) ([version] (https://github.com/benjamin-heasly/pbrt-v2-spectral-docker/commit/f94ad239153f124a673a17a80e03b049d3ab3a7a))
+  - pbrt-v2-spectral via Docker image [ninjaben/pbrt-v2-spectral-docker/](https://hub.docker.com/r/ninjaben/pbrt-v2-spectral-docker/) ([version] (https://github.com/benjamin-heasly/mitsuba-docker/commit/ca79e9f99d18066e83bae5b10b6ae6f6d78a6a56))
