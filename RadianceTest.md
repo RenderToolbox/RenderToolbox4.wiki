@@ -1,10 +1,10 @@
 The RadianceTest recipe tests renderer outputs for consistency with physical principles.  It varies things like light intensity, distance between light and target, and distance between target and camera, and checks for expected changes in output magnitude.
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeRadianceTest/images/PBRT/rtbMakeRadianceTest+(PBRT).png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeRadianceTest/images/PBRT/rtbMakeRadianceTest+(PBRT).png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeRadianceTest/images/Mitsuba/rtbMakeRadianceTest+(Mitsuba).png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeRadianceTest/images/Mitsuba/rtbMakeRadianceTest+(Mitsuba).png]]
 
 _Above, Mitsuba rendered the scene._
 

@@ -1,14 +1,14 @@
 The SimpleSphere recipe compares outputs from 3 different renderers: PBRT, Mitsuba, and the [Sphere Renderer Toolbox](https://github.com/RenderToolbox/SphereRendererToolbox).  The Sphere Renderer Toolbox tests some rendering principles with a simple implementation, so it is able to validate the outputs from relatively complex renderers.
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeSimpleSphere/renderings/SphereRenderer/sphereRendererimageRGBtoneMapped.jpg]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeSimpleSphere/renderings/SphereRenderer/sphereRendererimageRGBtoneMapped.jpg]]
 
 _Above, the Sphere Renderer Toolbox rendered the scene._
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeSimpleSphere/images/PBRT/rtbMakeSimpleSphere+(PBRT).png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeSimpleSphere/images/PBRT/rtbMakeSimpleSphere+(PBRT).png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeSimpleSphere/images/Mitsuba/rtbMakeSimpleSphere+(Mitsuba).png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeSimpleSphere/images/Mitsuba/rtbMakeSimpleSphere+(Mitsuba).png]]
 
 _Above, Mitsuba rendered the scene._
 

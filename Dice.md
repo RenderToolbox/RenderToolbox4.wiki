@@ -1,10 +1,10 @@
 The Dice recipe wraps a bitmap texture around modeled dice that are roughly cube-shaped.  Since the dice are modeled with smooth edges and indented "pips", the texture wrapping requires a custom UV map. 
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeDice/images/PBRT/rtbMakeDice-PBRT.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeDice/images/PBRT/rtbMakeDice-PBRT.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeDice/images/Mitsuba/rtbMakeDice-Mitsuba.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeDice/images/Mitsuba/rtbMakeDice-Mitsuba.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -20,6 +20,7 @@ Here is the customized texture image:
 
 #### Rendering
 Use the script script `rtbMakeDice.m` to produce the images above.
+
 
 #### Transformations Variant
 DiceTransformations is a variant of the Dice recipe.  It produces a family of four renderer-native scene files and renderings, using a variety of spatial transformations on one of the dice.  These demonstrate interactions between spatial transformations that you might want to apply to an object with spatial transformations exported from the modeled, and one way to handle with the interactions.
@@ -38,6 +39,7 @@ At this point the modeled die will have the correct shape, but it will have bori
 
 [[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Dice/Naked%20Die.png]]
 
+
 #### Adding a Texture (Blender)
 You can add fancy coloring by wrapping a texture around the die model.  Texture wrapping requires you to define "UV" texture coordinates for each point on the surface of the die.  These coordinates range from 0 to 1, and indicate to horizontal and vertical locations in an image file.
 
@@ -46,6 +48,7 @@ This video tutorial, ["Image UV Mapping Texture Tutorial For Beginners"](http://
 The tutorial uses Blender's "UV/Image Editor" view.  Sometimes this view is obscured by a rendering preview, which is confusing!  As discussed on this [Blender Artists forum](http://blenderartists.org/forum/showthread.php?220415-Attempting-to-UV-unwrap-but-nothing-shows-in-UV-view), you can close the offending preview by clicking on an "X" next to the phrase "Render Result" at the bottom of the UV/Image Editor view.
 
 The tutorial will result in a "UV layout" image that you can edit.  It might look different from the UV layout in the UV mapping tutorial.  The idea is that the image will contain familiar landmarks from your 3D model that you can refer to when editing the texture image.
+
 
 #### Nonlinear Workflow (Blender)
 The modeling tutorial above produces a die with rounded edges.  However, the subsequent UV mapping tutorial expects a cube with sharp edges.  You might find it easier to mix the tutorials together as follows:
@@ -61,10 +64,12 @@ Although it came from the rough-edged die, it will still work with the rounded d
 
 The renderings above used a similar UV layout image, with red circles and blue squares drawn in.
 
+
 #### Collada Export (Blender)
 You can copy and modify the die to produce a fun parent scene.  In this parent scene, the die is copied, translated, and rotated four times, to evoke tumbling dice.  This parent scene also contains a floor, a sun light, and a point light.  When you have a parent scene you like, you can export a Collada file for use with RenderToolbox:
 
 **File** -> **Export** -> **COLLADA (.dae)**
+
 
 #### Rendering with a Texture (RenderToolbox)
 RenderToolbox defines a generic mappings syntax for assigning texture images to materials.

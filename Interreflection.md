@@ -1,10 +1,10 @@
 The Interreflection recipe demonstrates how renderers can control the reflection of light among scene objects, and how these reflections affect the spectrum of light that reaches the camera and perceived object color.
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeInterreflection/images/PBRT/rtbMakeInterreflection-PBRT.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeInterreflection/images/PBRT/rtbMakeInterreflection-PBRT.png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeInterreflection/images/Mitsuba/rtbMakeInterreflection-Mitsuba.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeInterreflection/images/Mitsuba/rtbMakeInterreflection-Mitsuba.png]]
 
 _Above, Mitsuba rendered the scene._
 

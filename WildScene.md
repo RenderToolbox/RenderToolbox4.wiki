@@ -4,11 +4,11 @@ This demonstrates some utilities in RenderToolbx and [mexximp](https://github.co
 
 Although this example deals with only one wild scene, the utilities should be applicable to many scenes.  We hope they will reduce the manual effort required for taming and rendering wild scenes.
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeWildScene/images/Mitsuba/rtbWildSceneHeadOn (Mitsuba).png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeWildScene/images/Mitsuba/rtbWildSceneHeadOn (Mitsuba).png]]
 
 _Above, Mitsuba rendered the scene with the camera facing head-on._
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeWildScene/images/Mitsuba/rtbWildSceneOblique (Mitsuba).png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeWildScene/images/Mitsuba/rtbWildSceneOblique (Mitsuba).png]]
 
 _Above, Mitsuba rendered the scene with an oblique camera angle._
 

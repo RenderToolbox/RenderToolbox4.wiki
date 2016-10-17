@@ -1,10 +1,10 @@
 The ScalingTest recipe probes which rendering parameters affect the absolute magnitude of renderer outputs.  It varies things like camera lens radius and exposure time, and the number of light samples and image pixels used to create output images.
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeScalingTest/images/PBRT/rtbMakeRadianceTest+(PBRT).png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeScalingTest/images/PBRT/rtbMakeRadianceTest+(PBRT).png]]
 
 _Above, PBRT rendered the scene._
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeScalingTest/images/Mitsuba/rtbMakeRadianceTest+(Mitsuba).png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeScalingTest/images/Mitsuba/rtbMakeRadianceTest+(Mitsuba).png]]
 
 _Above, Mitsuba rendered the scene._
 

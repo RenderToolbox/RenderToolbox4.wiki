@@ -2,7 +2,7 @@ The LightFieldSphere recipe contains a sphere rendered under light field illumin
 
 This example was generously contributed by [Gizem Küçükoğlu](https://github.com/gzmk).
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-20-50-56/rtbMakeLightFieldSphere/images/Mitsuba/rtbMakeLightFieldSphere-Mitsuba.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeLightFieldSphere/images/Mitsuba/rtbMakeLightFieldSphere-Mitsuba.png]]
 
 _Above, Mitsuba rendered the scene._
 
