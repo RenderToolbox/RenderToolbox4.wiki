@@ -34,7 +34,7 @@ Use the script `rtbMakeRadianceTest.m` to produce the images above.
 #### Figure
 Use the script `rtbMakeRadianceTestFigure.m` to produce a figure with a summary of results from the  RadianceTest conditions.
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/RadianceTest/RadianceTestFigure.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeRadianceTest/images/rtbMakeRadianceTest.png]]
 
 Renderings and data from each condition are shown in separate rows.  The column on the left shows renderings from PBRT.  The middle column shows renderings from Mitsuba.  By visual inspection, the renderers produce similar renderings.
 

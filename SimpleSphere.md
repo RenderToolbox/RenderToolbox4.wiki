@@ -25,7 +25,7 @@ Use the scripts `rtbMakeMatlabSimpleSphere.m` and `rtbMakeSimpleSphere.m` to pro
 #### Figure
 Use the script script `rtbMakeSimpleSphereFigure.m` to produce a figure with a summary of results from the SimpleSphere renderings.
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/SimpleSphere/SimpleSphereFigure.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeSimpleSphere/images/rtbMakeSimpleSphere.png]]
 
 6 images at the top of the figure show sRGB representations of renderer outputs: one image for each renderer, and one difference image for each pair of renderers.  The differences were computed before sRGB conversion.  The 6 images are arranged so that each difference image neighbors both of its source images.
 

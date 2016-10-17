@@ -22,7 +22,7 @@ Use the script `rtbMakeInterreflection.m` to produce the images above.
 #### Figure
 The script `rtbMakeInterreflectionFigure.m` produces a figure summarizing the results from the 3 Interreflection conditions.
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Interreflection/InterreflectionFigure.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeInterreflection/images/rtbMakeInterreflection.png]]
 
 Renderings and data from each condition are shown in separate rows.  The bottom row shows details from each rendering, at the location of the orange or blue square.  These emphasize visually the "blueness" of the white panel in the "reference" condition.
 

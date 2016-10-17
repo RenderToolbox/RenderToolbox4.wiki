@@ -36,7 +36,7 @@ Use the script `rtbMakeScalingTest.m` to produce the images above.
 #### Figure
 Use the script `rtbMakeScalingTestFigure.m` to produce a figure with a summary of results from the  ScalingTest conditions.
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/ScalingTest/ScalingTestFigure.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeScalingTest/images/rtbMakeScalingTest.png]]
 
 Renderings and data from each condition are shown in separate rows. The column on the left shows renderings from PBRT. The middle column shows renderings from Mitsuba. The renderers produce similar renderings, except for some changes in PBRT's output magnitude.
 

@@ -25,7 +25,7 @@ Use the script `rtbMakeSpectralIllusion.m` to produce the image above.
 #### Figure
 `rtbMakeSpectralIllusion.m` also produces a figure that examines the rendering in detail.
 
-[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/SpectralIllusion/SpectralIllusionFigure.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeSpectralIllusion/images/rtbMakeSpectralIllusion.png]]
 
 The top of the figure shows sRGB representations of 2 scene renderings.  The image on the left is from an "initial" rendering, used to estimate the illumination impinging on the destination pip.  The image on the right is from the final "clever" rendering that contains the visual illusion.  The image on the right is the same as the large image at the top of this page.
 
