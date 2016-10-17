@@ -1,6 +1,6 @@
 The RGBPromotion recipe exposes the algorithms that renderers use to "promote" RGB reflectances to internal spectral representations, and checks the promoted spectra for sanity.
 
-#### Description
+# Description
 The RGBPromotion recipe is based on the `rtbPromoteRGBReflectance()` utility, which renders a matte reflector with a given RGB reflectance, under an arbitrary illuminant.
 
 `rtbPromoteRGBReflectance()` is based on a simple parent scene.  A camera views a square matte reflector, such that the camera's viewing axis coincides with the normal vector at the center of the reflector.  The reflector uses an arbitrary RGB reflectance provided by the user.  The scene is illuminated with a "sun" light aligned so that all of the illuminating rays are parallel with the camera's viewing axis.  The "sun" uses an arbitrary spectrum provided by the user.
@@ -23,7 +23,7 @@ Generally, by visual comparison:
 
 There isn't any a priori reason why the down-converted RGB reflectances should match RGB specified for promotion, we were just interested in the comparison.  Indeed, we expect that the main application of understanding the promotion algorithm is to be able to produce full reflectance spectra that can be used elsewhere in a scene that employs RGB texture mapping, and that will match the texture mapped surfaces in reflectance. Thus, `rtbPromoteRGBReflectance()` makes it easy to expose the promotion that the renderers perform.
 
-#### Figure
+# Figure
 Use the script `rtbMakeRGBPromotionFigure.m` to produce a summary of RGB promotion results.
 
 [[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeRGBPromotionFigure/images/rtbMakeRGBPromotionFigure.png]]

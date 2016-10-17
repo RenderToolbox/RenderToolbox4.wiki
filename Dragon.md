@@ -8,15 +8,15 @@ _Above, PBRT rendered the scene._
 
 _Above, Mitsuba rendered the scene._
 
-#### Description
+# Description
 The parent scene contains the dragon model placed in a cube-shaped box with a floor, ceiling, and 2 walls.  Two area lights illuminate the dragon from the left and right of the camera.
 
 The dragon is manipulated to use a beige-looking reflectance.  The floor, ceiling, and walls are manipulated to use gray-looking reflectances.  The area lights are manipulated to use the CIE D65 "daylight" spectrum.
 
-#### Rendering
+# Rendering
 Use the script `rtbMakeDragon.m` to produce the images above.
 
-#### Color Checker Variant
+# Color Checker Variant
 DragonColorChecker is a variant of the Dragon recipe.  It produces a family of 24 renderer-native scene files and renderings, one with each of the [Color Checker](http://en.wikipedia.org/wiki/ColorChecker) colors applied to dragon's diffuse reflectance.
 
 Use the script `rtbMakeDragonColorChecker.m` to produce the variant images below.
@@ -29,7 +29,7 @@ _Above, PBRT rendered the scene._
 
 _Above, Mitsuba rendered the scene._
 
-#### Materials Variant
+# Materials Variant
 DragonMaterials is a variant of the Dragon recipe.  It produces a family of four renderer-native scene files and renderings, each with a different material for the dragon.  The materials are beige matte, blue plastic, silver metal, and clear glass.  Note that PBRT and Mitsuba materials are not all equivalent.  For example, "plastic" materials can have different specular highlights, and "glass" materials behave so differently that they must be rendered with different integrators, producing very different outputs.
 
 Use the script `rtbMakeDragonMaterials.m` to produce the variant images below.

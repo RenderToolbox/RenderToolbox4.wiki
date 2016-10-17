@@ -8,7 +8,7 @@ _Above, PBRT rendered the scene._
 
 _Above, Mitsuba rendered the scene._
 
-#### Description
+# Description
 The parent scene contains two square panels, arranged in a "V".  The camera and a point light with uniform white emission sit outside the "V", so as to view the interior angle.  Both panels are manipulated to use matte material.  The panel on the left, the "blue" panel, is a perfect reflector of short wavelengths and does not reflect long wavelengths.  The panel on the right, the "white" panel, is a perfect reflector of all wavelengths.
 
 The scene has 3 conditions that affect how light reflects between the panels:
@@ -16,10 +16,10 @@ The scene has 3 conditions that affect how light reflects between the panels:
  * In the "short path" condition, the scene is rendered with direct lighting only, so that the renderers do not permit reflection between panels, and the white panel cannot acquire any "blueness".
  * In the "convex" condition, the panels are rotated so that the camera views their exterior angle instead of their interior angle.  Even with the path tracing integrator, there is no opportunity for light to reflect between panels, and the white panel acquires no "blueness".
 
-#### Rendering
+# Rendering
 Use the script `rtbMakeInterreflection.m` to produce the images above.
 
-#### Figure
+# Figure
 The script `rtbMakeInterreflectionFigure.m` produces a figure summarizing the results from the 3 Interreflection conditions.
 
 [[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeInterreflection/images/rtbMakeInterreflection.png]]

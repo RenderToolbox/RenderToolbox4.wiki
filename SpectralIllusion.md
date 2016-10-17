@@ -4,7 +4,7 @@ The SpectralIllusion recipe produces a color illusion similar to an illusion see
 
 _Above, Mitsuba rendered the scene._
 
-#### Description
+# Description
 The parent scene contains a cube, modeled with rounded edges and 3 raised circular "pips": a "target" pip on the top face and "destination" and "reference" pips on the front right face.  Each face of the cube has 25 facets, manipulated to use matte material, with reflectances chosen so that neighboring facets look different.  The cube sits on a matte floor with beige-looking reflectance.  
 
 Two lights illuminate the scene.  A yellow "sun" point light is located above, behind, and to the left of the cube and emits with a CIE "daylight" spectrum correlated to 4000K.  A blue "sky" area light occupies a large circular plane above the entire scene and emits with a CIE "daylight" spectrum correlated to 10,000K.  The emission spectra are scaled so that neither light dominates the scene.
@@ -19,10 +19,10 @@ A third "reference" pip has the same reflectance as the target pip but sits on t
 
 **Note**: this illusion was produced with respect to a chosen target _pixel_ and destination _pixel_, as opposed to whole pips.  The quality of the RGB match between target and destination varies over the pip surfaces because there are illumination gradients.
 
-#### Rendering
+# Rendering
 Use the script `rtbMakeSpectralIllusion.m` to produce the image above.
 
-#### Figure
+# Figure
 `rtbMakeSpectralIllusion.m` also produces a figure that examines the rendering in detail.
 
 [[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeSpectralIllusion/images/rtbMakeSpectralIllusion.png]]

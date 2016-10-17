@@ -4,15 +4,15 @@ The BlenderPython example uses a parent scene generated procedurally via the Ble
 
 _Above, Mitsuba rendered the scene._
 
-#### Description
+# Description
 The parent scene itself is called "CheckerShadow", and models a checkerboard and a cylinder, which casts a shadow on the checkerboard.
 
 See [[Python-driven-Blender]] for more about modeling with Blender and Python in general.
 
-#### Rendering
+# Rendering
 Use the example script `rtbMakeCheckerShadowScene.m` to produce the image above.
 
-#### Details
+# Details
 The BlenderPython scene is special in that its geometry is defined procedurally, instead of using Blender's GUI. Procedural generation of scene geometry offers several advantages: 
 * Arbitrarily complex geometric patterns with specified spatial statistics can be easily generated, e.g., the table cloth in the scenes below. Such patterns would be very difficult, if at all possible, using Blender's GUI.
 * The geometric attributes of all each and every scene component can be loaded from a text file. In such a case, the mappings file, the conditions file, and this geometry file form a complete parametric description of the stimulus.
@@ -28,7 +28,7 @@ And here is what the non-dimpled checkerboard version looks like (Mitsuba render
 [[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeCheckerShadowScene/images/Mitsuba/rtbMakeCheckerShadowScene-Mitsuba.png]]
 
 
-#### Geometric scene modeling (Blender-Python code)
+# Geometric scene modeling (Blender-Python code)
 The scene geometry is generated procedurally via a Python script, `CheckerShadowScene.py`, located in `(path-to-RenderToolbox3)/ExampleScenes/BlenderPython/`. This script calls methods of our custom BlenderPython module, `SceneUtilsV1.py`, located in `(path-to-RenderToolbox3)/Utilities/BlenderPython/`. The `SceneUtilsV1.py` provides a high-level interface for generating a number of scene elements. Its methods interact directly with Blender's 3D modeling engine via the `bpy.py` module which ships with Blender (version 2.68a).
 
 To generate this scene, launch Blender from a terminal as described at [[Python-driven-Blender]]. Then open a TextEditor viewport, and type the following:

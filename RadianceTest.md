@@ -8,7 +8,7 @@ _Above, PBRT rendered the scene._
 
 _Above, Mitsuba rendered the scene._
 
-#### Description
+# Description
 The parent scene contains a point light with unit intensity at all wavelengths, shining on the surface of a square reflector.  The vector connecting the point light to the center of the reflector is normal to the reflector's surface.  The reflector has a matte material with perfect reflectance at all wavelengths.  A camera views the reflector from "above" and at an angle.  The vector connecting the center of the camera to the center of the reflector makes a 45 degree angle with the reflector's surface normal.
 
 The scene has 8 conditions that affect how much light should reach the reflector and the camera:
@@ -28,10 +28,10 @@ The scene has 8 conditions that affect how much light should reach the reflector
 
 For PBRT and Mitsuba, the results of all conditions are consistent with physical expectations for point lights, area lights, diffuse reflectors, and pinhole cameras.
 
-#### Rendering
+# Rendering
 Use the script `rtbMakeRadianceTest.m` to produce the images above.
 
-#### Figure
+# Figure
 Use the script `rtbMakeRadianceTestFigure.m` to produce a figure with a summary of results from the  RadianceTest conditions.
 
 [[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeRadianceTest/images/rtbMakeRadianceTest.png]]
@@ -40,7 +40,7 @@ Renderings and data from each condition are shown in separate rows.  The column 
 
 The column on the right shows power reflected towards the camera, at one wavelength, across the width of each rendering, at the location of the dashed orange or blue line.  The power has a central plateau in all conditions.  The width and height of the plateau are consistent with the physical expectations for each condition: remaining constant or shrinking by a predictable factor compared to the "reference" condition, as described above.
 
-#### Radiometric Units
+# Radiometric Units
 We would like to know the specific radiometric units used by the renderers PBRT and Mitsuba, including the units they expect for input spectra and the units they write to output files.  Determining these units relies on some of the things we learned from this [[RadianceTest]] and also the [[ScalingTest]].
  
 A key fact we learned in this [[RadianceTest]] is that the output of both PBRT and Mitsuba behaves (as it should) like illuminance (units of Power per Unit Area) in the sensor plane, for a rather simple camera model, as long as pixel size and properties of the samplers/integrators are held fixed.  (See [[ScalingTest]] for information on how those factors affect the output; these are renderer dependent.)  We'll use the term "fixed camera properties" below to refer to the case where we hold all the camera, pixel size, and sampler/integrator properties fixed, as what we want to do here is figure out the radiometric units that go with such "fixed camera properties".

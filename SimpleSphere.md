@@ -12,17 +12,17 @@ _Above, PBRT rendered the scene._
 
 _Above, Mitsuba rendered the scene._
 
-#### Description
+# Description
 The parent scene contains a sphere illuminated by a point light.  The camera views the sphere under orthographic projection.  The camera is located "below" and to the "left" of the point light, so that the light, camera, and sphere are not collinear.
 
 The sphere is manipulated to use the Ward material, with orange-looking diffuse reflectance and uniform specular reflectance.   The point light is manipulated to use the CIE D65 "daylight" spectrum.  
 
 Each renderer renders the scene once.  By visual inspection, the renderings are all similar.
 
-#### Rendering
+# Rendering
 Use the scripts `rtbMakeMatlabSimpleSphere.m` and `rtbMakeSimpleSphere.m` to produce the images above.
 
-#### Figure
+# Figure
 Use the script script `rtbMakeSimpleSphereFigure.m` to produce a figure with a summary of results from the SimpleSphere renderings.
 
 [[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeSimpleSphere/images/rtbMakeSimpleSphere.png]]

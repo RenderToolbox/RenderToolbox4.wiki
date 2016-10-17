@@ -6,15 +6,15 @@ This example was generously contributed by [Gizem Küçükoğlu](https://github.
 
 _Above, Mitsuba rendered the scene._
 
-#### Description
+# Description
 The parent scene contains a sphere and an "environment map" light source which accepts spectral information from a "light probe" RGBE data file.  The data file was generously made available by [Bernhard Vogl](http://dativ.at/lightprobes/).
 
 The sphere uses a Ward model material.  The sphere's specular reflectance varies across four conditions.  So the effects of the light field illumination may be observed only subtly, or as a crisp, mirror-like reflection.
 
-#### Rendering
+# Rendering
 Use the script `rtbMakeLightFieldSphere.m` to produce the images above.
 
-#### Spectral Variant
+# Spectral Variant
 In the above example, the RGBE light probe data were promoted to spectral representation internally by the Mitsuba renderer.  Mitsuba can also accept light probe data in the form of a multi-spectral OpenEXR file.  This allows fine control of illumination both spatially and spectrally.
 
 As of writing, we don't have any good multi-spectral light probe data.  But we have plenty of multi-spectral rendering outputs.  We used one of these as a proof of concept, that Mitsuba really accepts multi-spectral light probe inputs.

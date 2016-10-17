@@ -8,7 +8,7 @@ _Above, PBRT rendered the scene._
 
 _Above, Mitsuba rendered the scene._
 
-#### Description
+# Description
 The parent scene contains a square reflector, directly facing the camera.  A point light sits behind the camera.  Although the light, camera, and reflector are collinear, the point light is able to illuminate the reflector, and the camera casts no shadow. 
 
 The point light is manipulated to use the CIE D65 "daylight" emission spectrum.  The reflector is manipulated to use a matte material, with various reflectances.
@@ -17,10 +17,10 @@ The scene has 24 conditions that vary the reflectance of the the reflector.  Eac
 
 By visual inspection, the PBRT and Mistuba renderings are similar.
 
-#### Rendering
+# Rendering
 Use the script `rtbMakeSimpleSquare.m` to produce the images above.
 
-#### Figure
+# Figure
 Use the script `rtbMakeSimpleSquareFigure.m` to produce a summary of results from the  SimpleSquare conditions.
 
 [[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeSimpleSquare/images/rtbMakeSimpleSquare.png]]

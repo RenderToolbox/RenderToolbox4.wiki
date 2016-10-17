@@ -2,14 +2,14 @@ RenderToolbox uses renderers that render in multi-spectra (wavelength-by-wavelen
 
 This page describes spectrum bands as seen from renderers, RenderToolbox, and the Psychophysics toolbox.
 
-#### Renderers
-The renderers PBRT and Mitsuba must be built from source in order to use sampled spectra.  We make pre-build renderers available via [[Docker]].
+# Renderers
+The renderers PBRT and Mitsuba must be built from source in order to use sampled spectra.  We make pre-built renderers available via [[Docker]].
 
 Note that spectrum values specified at renderer build time refer to spectrum band **edges**.  So 395nm is the **low edge** of the first band, and 705nm is the **high edge** the last band.  This gives each band a width of 10nm.
 
 Each renderer outputs images with multiple color channels, one for each spectrum band.  Mitsuba saves a band description along with each color channel, so RenderToolbox is able to read band descriptions along with image data.  pbrt-v2-spectral doesn't save band descriptions, so RenderToolbox keeps track of PBRT spectrum bands using a different mechanism (see **Determining "S"**, below).
 
-#### Band Edges vs. Centers
+# Band Edges vs. Centers
 Unlike the renderers, RenderToolbox describes spectrum bands using band **centers**.  This allows RenderToolbox to use lots of colorimetric tools from [Psychtoolbox](http://docs.psychtoolbox.org/PsychColorimetric).
 
 Specifically, RenderToolbox uses the Psychtoolbox ["S"](http://docs.psychtoolbox.org/WlsToS) format, which is a compact description of the spectrum bands in an image.  It is matrix with 3 elements:
@@ -24,7 +24,7 @@ S = [400 10 31]
 ```
 with the `start` value falling half way along the first spectrum band, at 395nm + 10nm/2 = 400nm.
 
-#### Determining "S"
+# Determining "S"
 For Mitsuba, RenderToolbox determines the "S" of each multi-sprectral image by reading band descriptions saved in the image file.  The `rtbReadMultispectralEXR()` function returns an "S" along with multi-spectral image data.
 
 For PBRT, RenderToolbox always uses the same "S".  The `rtbLocalConfigTemplate()` function stores a default "S", which can be accessed later with Matlab's built-in `getpref()` and `setpref()` functions.  Try:
@@ -32,7 +32,7 @@ For PBRT, RenderToolbox always uses the same "S".  The `rtbLocalConfigTemplate()
 S = getpref('PBRT', 'S')
 ```
 
-#### Using a Different "S"
+# Using a Different "S"
 You might want to build the renderers with a different spectrum sampling.  For example, the official Mitsuba distribution samples the spectrum in the range 368-830nm.  If you build PBRT to use this range, you must tell RenderToolbox about your new "S".
 
 The range 368-830nm spans 462mn.  If you sampled it with 77 bands, the width of each band would be 6nm.  The first band **center** would fall half way along the first band, at 368nm + 3nm = 371nm.  So the "S" description for this sampling would be:
@@ -46,7 +46,7 @@ S = [371 6 77];
 setpref('PBRT', 'S', S);
 ```
 
-#### Wavelength Bands vs. Unit Wavelengths
+# Wavelength Bands vs. Unit Wavelengths
 RenderToolbox interprets spectral power distributions as having units of Power per Unit Wavelength.  In [[RadianceTest]], we determined that Mitsuba and PBRT obey the same convention.
 
 Psychtoolbox colorimetric functions use a different convention, interpreting spectral power distributions as having units of Power per Wavelength Band.

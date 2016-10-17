@@ -8,7 +8,7 @@ _Above, PBRT rendered the scene._
 
 _Above, Mitsuba rendered the scene._
 
-#### Description
+# Description
 The parent scene contains a sphere illuminated by a point light.  The camera views the sphere from "below" the point light, so that the light, camera and sphere are not collinear.  The sphere is manipulated to use a matte material and green-looking reflectance.  The point light is manipulated to emit uniform intensity across the spectrum.  
 
 The scene has 6 conditions that might affect the absolute values of the pixel spectrum components that the renderers write into their output image files:
@@ -30,10 +30,10 @@ For PBRT, 2 conditions affected output magnitude.  In the "2xSamples" condition,
 
 For Mitsuba, none of the conditions affected the absolute magnitude of output image pixels.  It seems that Mitsuba normalizes its output for changes in number of light samples and width of image reconstruction filter, where PBRT does not.
 
-#### Rendering
+# Rendering
 Use the script `rtbMakeScalingTest.m` to produce the images above.
 
-#### Figure
+# Figure
 Use the script `rtbMakeScalingTestFigure.m` to produce a figure with a summary of results from the  ScalingTest conditions.
 
 [[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeScalingTest/images/rtbMakeScalingTest.png]]

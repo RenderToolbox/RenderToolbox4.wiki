@@ -8,25 +8,25 @@ _Above, PBRT rendered the scene with the path tracing integrator._
 
 _Above, Mitsuba rendered the scene with the path tracing integrator._
 
-#### Description
+# Description
 The parent scene contains many objects in a closed space, so it looks brighter and more realistic when rendered with a path tracing integrator, as opposed to a direct lighting integrator.  Unfortunately, path tracing integrators can take a long time to finish, and can introduce noise artifacts in the renderings.  The renderings above required many minutes for Mitsuba, and over an hour for PBRT. 
 
-#### Rendering
+# Rendering
 Use the script `rtbMakeInterior.m` to produce the images above.
 
-#### Scene Preparation
+# Scene Preparation
 The Interior recipe required some extra steps before I could render it with RenderToolbox.  Some steps addressed the unusually large number of objects in the scene.  Some steps addressed the fact that the scene was not originally intended for use with RenderToolbox.
 
 The extra steps involved a web browser, Blender, and Matlab.
 
-##### Download from Nextwave (web browser)
+# Download from Nextwave (web browser)
 The Interior recipe started with a free Blender model from Nextwave Multimedia.  Thanks to Nextwave for making lots of free Blender models available!
 
 As of December 2012, the free Blender models are posted at the [Nextwave website](http://www.nextwavemultimedia.com/html/3dblendermodel.html).  The Interior scene used the model called _3D Architectural and Interior view_.  The download link at that site gave me a file called `interior.zip`.  Unzipping the file gave me some folders, including `interior/source/interio.blend` ("interio" might be a typo for "interior".  It is also Basque for "inside".).
 
 [[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Interior/wavefront-3D-Architectural-and-Interior-View.jpg]]
 
-##### View the Model (Blender)
+# View the Model (Blender)
 I opened `interio.blend` in Blender, to see what the model looked like.  It has some chairs, lights, and wall hangings inside a closed room.  The Blender preview started out as an extreme closeup of a spherical hanging lamp.  I moved the preview camera around using the mouse and numpad.
 
 [[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Interior/blender/closeup-preview.png]]
@@ -37,7 +37,7 @@ Blender's scene object **outliner** helped me with many of the steps below.  Thi
 
 **Note**: I used Blender version 2.63.  For more tips about using Blender, see [Blender Cookie](http://cgcookie.com/blender/). In particular, see the [Getting Started videos](http://cgcookie.com/blender/get-started-with-blender/).
 
-##### Tweak the Camera (Blender)
+# Tweak the Camera (Blender)
 The camera in this parent scene uses some Blender features that interfere with RenderToolbox.  I had to disable these before exporting to Collada.
 
 First, I turned off the "AutoTrack" feature, which constrains what the camera can look at.
@@ -77,7 +77,7 @@ Finally, I positioned the camera for a good view.
 
 At this point the camera was all set.
 
-##### Improve Lighting (Blender)
+# Improve Lighting (Blender)
 The Interior parent scene has a few spot lights placed inside the room.  These do not fully illuminate the room.  Even when rendered with the path-tracing integrator that allows light to reflect among objects in the scene, renderings that use just the spot lights look dark and dominated by grainy artifacts:
 
 [[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-11-21-01-30/rtbMakeInterior/images/Mitsuba/interior-small-direct-spots-only+(Mitsuba).png]]
