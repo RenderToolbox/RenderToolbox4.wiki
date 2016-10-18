@@ -1,5 +1,3 @@
-Work in progress...
-
 Rendering algorithms used by PBRT and Mitsuba are stochastic because they sample light rays from an enormous space of possible light rays.  This means the output renderings will always contain some noise.  Usually we don't notice the noise: if a rendering looks "good" then a repeat rendering of the same scene should also look "good", and the two renderings should look the same.
 
 To check the repeatability of renderings, we rendered all of the RenderToolbox [Example Scenes](Ehttps://github.com/RenderToolbox/RenderToolbox4/tree/master/ExampleScenes) twice and compared all the pairs of outputs.
@@ -13,9 +11,9 @@ Generally, each rendering and its repeated counterpart looked the same by visual
 # Summary
 `rtbCompareAllExampleScenes()` produced a summary of comparisons between repeated renderings.
 
-The summary plot sorts these renderings using the Relative Difference metric described below.  Only the ?? renderings with the largest Relative Differences are shown.  These were the "least repeatable" renderings.
+The summary plot sorts these renderings using the Relative Difference metric described below.  Only the 26 renderings with the largest Relative Differences are shown.  These were the "least repeatable" renderings.
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RepeatRendering/bsh-vs-dhb.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/comparisons/repeatability/rtbCompareAllExampleScenes-summary.png]]
 
 _Summary of the "least repeatable" scenes._
 
@@ -23,7 +21,7 @@ _Summary of the "least repeatable" scenes._
 ## Correlation Coefficient
 The plot on the left shows the overall correlations between repeated pairs as blue circles.  This metric treats the renderings as large arrays of pixel components, and ignores the 3-dimensional structure of the renderings (height x width x wavelengths).  The comparison statistic is the correlation coefficient between the large array from the first rendering, and the large array from the second rendering.
 
-Generally, the correlation coefficients are close to 1.  The least correlation was about 0.?, which occurred for the ?th variant of the [[???]] scene, as rendered by ???.
+Generally, the correlation coefficients are close to 1.  The least correlation was about 0.95, which occurred for the glass variant of the [[Dragon]] scene, as rendered by Mitsuba.
 
 
 ## Relative Difference
@@ -35,7 +33,7 @@ Black circles show the mean relative difference between corresponding pixel comp
 
 Red crosses show the max relative difference between components.  This indicates the single spectral component of the single pixel that showed the greatest difference between renderings.  Often this component has a relative difference close to 50%.  This difference may be tolerable for single pixel components, as long as components in the rest of the rendering have smaller differences -- it might be just a speck.
 
-The worst relative error occurred for a pixel component in the ?th variant of the [[???]] scene as rendered by ???.
+The worst relative error occurred for a pixel component in the glass variant of the [[Dragon]] scene, as rendered by Mitsuba.  This agrees with the worst correlation coefficient.
 
 # Variability of This Test
 We found that agreement between renderings can vary quite a bit between comparison test runs.
