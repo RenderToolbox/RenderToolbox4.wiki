@@ -57,6 +57,23 @@ This change highlights the major difference between RenderToolbox versions: Rend
 For most examples, we would not notice differences in RGB colors, because we usually provide explicit multi-spectral reflectances for scene elements using [[Mappings|Mappings File Format]] and [[Conditions|Conditions File Format]].  This CoordinatesTest example is intended to test the loaded scene without such modifications, so it allows the default loading behaviors to show through.
 
 ## Light Field Sphere
+The Mitsuba [[LightFieldSphere]] example also changed form RenderToolbox3 to RenderToolbox4.
+
+This example contains a Ward model sphere illuminated by a spatially varying light field.  The illumination reflected by the sphere was brighter overall in the RenderToolbox4 image.  However, the glancing reflections around the edge of the sphere were brighter in the RenderToolbox3 image.
+
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/comparisons/v3-v4/rtbMakeLightFieldSphere/renderings/Mitsuba/scene-004.png]]
+
+_Above, Mitsuba rendered the 4th variant of the [[LightFieldSphere]], twice._
+
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/comparisons/v3-v4/rtbMakeLightFieldSphere/renderings/Mitsuba/scene-003.png]]
+
+_Above, PBRT rendered the 3rd variant of the [[LightFieldSphere]], twice._
+
+This change came from two oversights in the Ward material specification:
+ - RenderToolbox4 used the original "ward" material variant, whereas RenderToolbox3 used the improved "balanced" variant.
+ - RenderToolbox4 used a default specular reflectance magnitude of 0.5, whereas RenderToolbox3 used 0.2
+
+These changes are immaterial to the general goal of this example, which is to demonstrate spatially-varying light field illumination.  Nevertheless, these oversights have been corrected for future renderings.
 
 # Other Renderings
-This test included 166 additional renderings that don't appear in the summary figure above.  These renderings were reproduced "at least as well as" the examples shown.  They had higher rendering correlations and lower relative errors between pixel components.
+This test included 166 additional renderings that don't appear in the summary figure above.  These renderings were reproduced "at least as well as" the examples shown.  They had higher rendering correlations and lower relative errors between pixel components.  We consider these remaining examples to be successfully reproduced in RenderToolbox4.
