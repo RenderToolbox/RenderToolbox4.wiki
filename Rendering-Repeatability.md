@@ -1,6 +1,6 @@
 Rendering algorithms used by PBRT and Mitsuba are stochastic because they sample light rays from an enormous space of possible light rays.  This means the output renderings will always contain some noise.  Usually we don't notice the noise: if a rendering looks "good" then a repeat rendering of the same scene should also look "good", and the two renderings should look the same.
 
-To check the repeatability of renderings, we rendered all of the RenderToolbox [Example Scenes](Ehttps://github.com/RenderToolbox/RenderToolbox4/tree/master/ExampleScenes) twice and compared all the pairs of outputs.
+To check the repeatability of renderings, we rendered all of the RenderToolbox [Example Scenes](https://github.com/RenderToolbox/RenderToolbox4/tree/master/ExampleScenes) twice and compared all the pairs of outputs.
 
 This used the utilities [rtbTestAllExampleScenes()](https://github.com/RenderToolbox/RenderToolbox4/blob/master/Test/Interactive/rtbTestAllExampleScenes.m) and [rtbCompareAllExampleScenes()](https://github.com/RenderToolbox/RenderToolbox4/blob/master/Test/Interactive/rtbCompareAllExampleScenes.m).
 
