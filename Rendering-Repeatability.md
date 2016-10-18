@@ -71,13 +71,17 @@ _Above, Mitsuba rendered the metal variant of the [[Dragon]] scene, twice._
 This test included 180 additional renderings that don't appear in the summary figure above.  These renderings were all "at least as repeatable" than the examples shown.  They had higher rendering correlations and lower relative errors between pixel components.
 
 # Variability of This Test
-We found that agreement between renderings can vary quite a bit between comparison test runs.
+We found that rendering repeatability has some variability across test runs.
 
-We generated three sets of ??? renderings on our test machine, one immediately after the other.  We ran `rtbCompareAllExampleScenes()` on each of the three pairs of renderings.  For one pair, the worst rendering correlation was about 0.?.  For another pair, the worst correlation was about 0.?.
+To check the repeatability of this test, we generated three sets of renderings on our test machine like the sets used above.  We ran `rtbCompareAllExampleScenes()` on each of the three pairs of rendering sets.
 
-So even with no changes made to the ??? recipe, nor to the RenderToolbox code, we may expect significant variability in these repeatability statistics.
+For all three pairs, the "least repeatable" example was the glass variant of the [[Dragon]] scene, as rendered by Mitsuba.  This had a correlation score of 0.95 at best, as shown above.  In the other two pairs, the correlation score was less than 0.85.  This scene consistently had a maximum relative diff score of about 1 -- a 100% change for at least one component of one pixel.
 
-??? seems to be our least forgiving recipe, with respect to rendering repeatability and repeatability of comparisons.  Other recipes may render more consistently.
+For all other examples, the correlation scores were consistently close to unity, and relative diffs consistently less than 1.
+
+The glass [[Dragon]] is probably our noisiest example, which might benefit from additional ray samples per pixel.  For noisy examples like this, the rendering repeatability is poor and variable, as measured by our correlation and relative diff statistics.
+
+For less noisy examples, rendering repeatability seems good and consistent.
 
 # Rendering Setup
 For this test, we rendered all of the RenderToolbox example scenes twice, using the `rtbTestAllExampleScenes()` utility function.
