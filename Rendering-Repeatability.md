@@ -35,15 +35,6 @@ Red crosses show the max relative difference between components.  This indicates
 
 The worst relative error occurred for a pixel component in the glass variant of the [[Dragon]] scene, as rendered by Mitsuba.  This agrees with the worst correlation coefficient.
 
-# Variability of This Test
-We found that agreement between renderings can vary quite a bit between comparison test runs.
-
-We generated three sets of ??? renderings on our test machine, one immediately after the other.  We ran `rtbCompareAllExampleScenes()` on each of the three pairs of renderings.  For one pair, the worst rendering correlation was about 0.?.  For another pair, the worst correlation was about 0.?.
-
-So even with no changes made to the ??? recipe, nor to the RenderToolbox code, we may expect significant variability in these repeatability statistics.
-
-??? seems to be our least forgiving recipe, with respect to rendering repeatability and repeatability of comparisons.  Other recipes may render more consistently.
-
 # Examples of Rendering Pairs
 `rtbCompareAllExampleScenes()` also produced a detailed comparison figure for each pair of repeated renderings.  These show the first and second renderings as converted to sRGB.  They also show absolute difference images formed by subtracting the first multi-spectral rendering from the second, and also the the second from the first.  The difference images are also converted to sRGB.  All four sRGB images are scaled by maximum luminance.
 
@@ -76,6 +67,15 @@ _Above, Mitsuba rendered the metal variant of the [[Dragon]] scene, twice._
 
 # Other Renderings
 This test included 180 additional renderings that don't appear in the summary figure above.  These renderings were all "at least as repeatable" than the examples shown.  They had higher rendering correlations and lower relative errors between pixel components.
+
+# Variability of This Test
+We found that agreement between renderings can vary quite a bit between comparison test runs.
+
+We generated three sets of ??? renderings on our test machine, one immediately after the other.  We ran `rtbCompareAllExampleScenes()` on each of the three pairs of renderings.  For one pair, the worst rendering correlation was about 0.?.  For another pair, the worst correlation was about 0.?.
+
+So even with no changes made to the ??? recipe, nor to the RenderToolbox code, we may expect significant variability in these repeatability statistics.
+
+??? seems to be our least forgiving recipe, with respect to rendering repeatability and repeatability of comparisons.  Other recipes may render more consistently.
 
 # Rendering Setup
 For this test, we rendered all of the RenderToolbox example scenes twice, using the `rtbTestAllExampleScenes()` utility function.
