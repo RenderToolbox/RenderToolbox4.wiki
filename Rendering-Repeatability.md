@@ -47,7 +47,7 @@ Generally, the Mitsuba renderings are "less repeatable" than the PBRT renderings
 ## Glass Dragon
 The glass variant of the [[Dragon]] scene as rendered by Mitsuba gave the worst overall correlation and the worst relative difference between first and second renderings.
 
-Because these images are scaled by max value, and they contain bright noise artifacts, the overall contrast in these images is low.  With better tone mapping they would look better. 
+Because these images are scaled by max value, and they contain bright noise artifacts, the useful contrast in these images is low.  With better tone mapping they would look better. 
 
 [[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/comparisons/repeatability/rtbMakeDragonMaterials/renderings/Mitsuba/glassDragon.png]]
 
