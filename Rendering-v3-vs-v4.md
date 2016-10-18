@@ -37,7 +37,7 @@ _Above, Mitsuba rendered the [[RGBPromotion]] scene, twice._
 
 _Above, PBRT rendered the [[RGBPromotion]] scene, twice._
 
-This change was caused by a small oversight: in RenderToolbox4 the camera's field of view was 60 degrees, as opposed to 49 degrees in RenderToolbox3.  Happily, this change is immaterial to the overall example which concerns the spectrum of the center pixel.
+This change was caused by a small oversight: in RenderToolbox4 the camera's field of view was 60 degrees, as opposed to 49 degrees in RenderToolbox3.  Happily, this change is immaterial to the goal of the example, which concerns the spectrum of the center pixel.
 
 ## CoordinatesTest
 For both PBRT and Mitsuba, the [[CoordinatesTest]] example also changed between RenderToolbox3 and RenderToolbox4.
