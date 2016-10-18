@@ -4,7 +4,7 @@ To check the repeatability of renderings, we rendered all of the RenderToolbox [
 
 This used the utilities [rtbTestAllExampleScenes()](https://github.com/RenderToolbox/RenderToolbox4/blob/master/Test/Interactive/rtbTestAllExampleScenes.m) and [rtbCompareAllExampleScenes()](https://github.com/RenderToolbox/RenderToolbox4/blob/master/Test/Interactive/rtbCompareAllExampleScenes.m).
 
-Each set of renderings contained ??? distinct renderings.  Each distinct rendering represents a particular variant of a particular parent scene, as rendered by a particular renderer.
+Each set of renderings contained 205 distinct renderings.  Each distinct rendering represents a particular variant of a particular parent scene, as rendered by a particular renderer.
 
 Generally, each rendering and its repeated counterpart looked the same by visual inspection.  Using two simple comparison metrics, we found that pairs or repeated renderings generally contained small overall differences and small per-pixel differences.
 
@@ -47,23 +47,35 @@ So even with no changes made to the ??? recipe, nor to the RenderToolbox code, w
 # Examples of Rendering Pairs
 `rtbCompareAllExampleScenes()` also produced a detailed comparison figure for each pair of repeated renderings.  These show the first and second renderings as converted to sRGB.  They also show absolute difference images formed by subtracting the first multi-spectral rendering from the second, and also the the second from the first.  The difference images are also converted to sRGB.  All four sRGB images are scaled by maximum luminance.
 
-Visual inspection of these comparison figures provides some intuition about rendering repeatability.  Here are some of the "least repeatable" renderings, selected from the summary above.  Generally, the first and second renderings look the same, and the difference images contain a few noisy specks or strange artifacts.
+Visual inspection of these comparison figures provides some intuition about rendering repeatability.  Here are some of the "least repeatable" renderings, selected from the summary above.
 
-The ?th variant of the [[???]] scene as rendered by ??? gave the worst overall correlation between first and second renderings.
+Generally, the first and second renderings look the same (top right and bottom left), and the difference images contain a few noisy specks or strange artifacts (top left and bottom right).
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RepeatRendering/Cuba17.png]]
+Generally, the Mitsuba renderings are "less repeatable" than the PBRT renderings, according to our correlation and relative difference statistics.  This is curious, because the repeated renderings have the same visual appearance.
 
-_Above, ??? rendered the ?th variant of the [[???]] scene, twice._
+## Glass Dragon
+The glass variant of the [[Dragon]] scene as rendered by Mitsuba gave the worst overall correlation and the worst relative difference between first and second renderings.
 
-The ?th variant of the [[???]] scene as rendered by ??? gave the worst relative error for a single pixel component, between first and second renderings.
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/comparisons/repeatability/rtbMakeDragonMaterials/renderings/Mitsuba/glassDragon.png]]
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RepeatRendering/Checkerboard-001.png]]
+_Above, Mitsuba rendered the glass variant of the [[Dragon]] scene, twice._
 
-_Above, ??? rendered the ?th variant of the [[???]] scene, twice._
+## Matte Sphere
+The matte variant of the [MaterialSphere bumps](https://github.com/RenderToolbox/RenderToolbox4/wiki/MaterialSphere#bump-map-variant) scene as rendered by Mitsuba gave the second-worst relative error for a single pixel component, between first and second renderings.
 
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/comparisons/repeatability/rtbMakeMaterialSphereBumps/renderings/Mitsuba/materialSphereMatte.png]]
+
+_Above, Mitsuba rendered the matte variant of the [MaterialSphere bumps](https://github.com/RenderToolbox/RenderToolbox4/wiki/MaterialSphere#bump-map-variant) scene, twice._
+
+## Metal Dragon
+The metal variant of the [[Dragon]] scene as rendered by Mitsuba gave the third-worst relative error for a single pixel component, between first and second renderings.
+
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/comparisons/repeatability/rtbMakeDragonMaterials/renderings/Mitsuba/metalDragon.png]]
+
+_Above, Mitsuba rendered the metal variant of the [[Dragon]] scene, twice._
 
 # Other Renderings
-This test included ??? other renderings that don't appear in the summary figure above.  These renderings were all "at least as repeatable" than the examples shown.  They had higher rendering correlations and lower relative errors between pixel components.
+This test included 180 additional renderings that don't appear in the summary figure above.  These renderings were all "at least as repeatable" than the examples shown.  They had higher rendering correlations and lower relative errors between pixel components.
 
 # Rendering Setup
 For this test, we rendered all of the RenderToolbox example scenes twice, using the `rtbTestAllExampleScenes()` utility function.
