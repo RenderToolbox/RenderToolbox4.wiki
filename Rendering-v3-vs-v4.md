@@ -54,8 +54,7 @@ _Above, PBRT rendered the [[CoordinatesTest]] scene, twice._
 
 This change highlights the major difference between RenderToolbox versions: RenderToolbox4 used Assimp and mexximp to load the scene from a Blender file, whereas RenderToolbox3 loaded the scene from a Collada file.  Blender and Colada use different defaults for vertex normals and RGB color scaling, and these differences are noticeable in the output images.
 
-For most examples, we would not notice differences in RGB colors, because we usually provide explicit multi-spectral reflectances for scene elements using [[Mappings|Mappings File Format]] and [[Conditions|Conditions File Format]].  This CoordinatesTest example is intended to test the loaded scene without such modifications, so it allows the default loading behavior to show.
-
+For most examples, we would not notice differences in RGB colors, because we usually provide explicit multi-spectral reflectances for scene elements using [[Mappings|Mappings File Format]] and [[Conditions|Conditions File Format]].  This CoordinatesTest example is intended to test the loaded scene without such modifications, so it allows the default loading behaviors to show through.
 
 ## Light Field Sphere
 
