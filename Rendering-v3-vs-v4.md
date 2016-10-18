@@ -73,7 +73,7 @@ This change came from two oversights in the Ward material specification:
  - RenderToolbox4 used the original "ward" material variant, whereas RenderToolbox3 used the improved "balanced" variant.
  - RenderToolbox4 used a default specular reflectance magnitude of 0.5, whereas RenderToolbox3 used 0.2
 
-These changes are immaterial to the general goal of this example, which is to demonstrate spatially-varying light field illumination.  Nevertheless, these oversights have been corrected for future renderings.
+These changes are immaterial to the general goal of this example, which is to demonstrate spatially-varying light field illumination.  Nevertheless, these oversights have been [corrected](https://github.com/RenderToolbox/RenderToolbox4/commit/424448912ddbc629eddf6637f3817940b491ea9f) for future renderings.
 
 # Other Renderings
 This test included 166 additional renderings that don't appear in the summary figure above.  These renderings were reproduced "at least as well as" the examples shown.  They had higher rendering correlations and lower relative errors between pixel components.  We consider these remaining examples to be successfully reproduced in RenderToolbox4.
