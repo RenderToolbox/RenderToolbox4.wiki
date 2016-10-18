@@ -37,9 +37,25 @@ _Above, Mitsuba rendered the [[RGBPromotion]] scene, twice._
 
 _Above, PBRT rendered the [[RGBPromotion]] scene, twice._
 
-This change was caused by a small oversight: in RenderToolbox4 the camera's field of view was 60 degrees, as opposed to 49 degrees in RenderToolbox3.  This oversight is immaterial to the overall example, which concerns the spectrum of the center pixel.
+This change was caused by a small oversight: in RenderToolbox4 the camera's field of view was 60 degrees, as opposed to 49 degrees in RenderToolbox3.  Happily, this change is immaterial to the overall example which concerns the spectrum of the center pixel.
 
 ## CoordinatesTest
+For both PBRT and Mitsuba, the [[CoordinatesTest]] example also changed between RenderToolbox3 and RenderToolbox4.
+
+This example contains mesh cubes and spheres, with positions and colors chosen to outline the XYZ coordinate axes.  For both renderers, the shading and colors look different in RenderToolbox4 than they did in RenderToolbox3
+
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/comparisons/v3-v4/rtbMakeCoordinatesTest/renderings/Mitsuba/scene-001.png]]
+
+_Above, Mitsuba rendered the [[CoordinatesTest]] scene, twice._
+
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/comparisons/v3-v4/rtbMakeCoordinatesTest/renderings/PBRT/scene-001.png]]
+
+_Above, PBRT rendered the [[CoordinatesTest]] scene, twice._
+
+This change highlights the major difference between RenderToolbox versions: RenderToolbox4 used Assimp and mexximp to load the scene from a Blender file, whereas RenderToolbox3 loaded the scene from a Collada file.  Blender and Colada use different defaults for vertex normals and RGB color scaling, and these differences are noticeable in the output images.
+
+For most examples, we would not notice differences in RGB colors, because we usually provide explicit multi-spectral reflectances for scene elements using [[Mappings|Mappings File Format]] and [[Conditions|Conditions File Format]].  This CoordinatesTest example is intended to test the loaded scene without such modifications, so it allows the default loading behavior to show.
+
 
 ## Light Field Sphere
 
