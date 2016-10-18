@@ -89,7 +89,7 @@ Warning: BatchRender is deprecated and will be removed.
 Please use rtbBatchRender instead.
 ```
 
-For help migrating to RenderToolbox4, please see the new [Example Scenes](https://github.com/RenderToolbox/RenderToolbox4/tree/master/ExampleScenes).  Many of them do the same things as the old example scenes from RenderToolbox3, so the comparison may be helpful.
+For help migrating to RenderToolbox4, please see the new [Example Scenes](https://github.com/RenderToolbox/RenderToolbox4/tree/master/ExampleScenes).  Most of them [[produce the same results|Rendering v3 vs v4]] as the old example scenes from RenderToolbox3, so the comparison may be helpful.
 
 # Have Fun!
 We think RenderToolbox4 is cool and we hope you will enjoy using it!
