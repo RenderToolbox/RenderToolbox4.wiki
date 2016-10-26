@@ -76,7 +76,7 @@ This remodeling function is called [rtbFlythroughMitsubaRemodeler](https://githu
  - The Mitsuba integrator and sampler are configured [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m#L10).
  - A fog medium is created and configured [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m#L19).
  - Several meshes are "blessed" as area lights [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m#L29).
- - Mitsuba-specific material models are confgiured [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m#L89).
+ - Mitsuba-specific materials are confgiured [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m#L89).
 
 The abstract interface for renderer-native remodeling functions like this comes from the RenderToolbox4 [Converter](https://github.com/RenderToolbox/RenderToolbox4/blob/master/BatchRenderer/RtbConverter.m) class.
 
