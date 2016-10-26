@@ -13,7 +13,7 @@ _Above, Mitsuba rendered the scene._
 # Description
 The night club model contains a detailed night club interior including floor, ceiling, walls, a bar, stools and chairs, and a loft seating area.  For illumination, several meshes are "blessed" as area lights, including a "neon" light running around the walls, and the ceiling itself.  The volume of the night club is filled with a "fog" medium, which creates a moody effect.
 
-The Millennium Falcon model contains a finely detailed version of the [Millennium Falcon](http://starwars.wikia.com/wiki/Millennium_Falcon) star ship from Star Wars.  For illumination the rear  portion of the model is blessed as an area light.
+The Millennium Falcon model contains a finely detailed representation of the [Millennium Falcon](http://starwars.wikia.com/wiki/Millennium_Falcon) star ship from Star Wars.  For illumination the rear  portion of the model is blessed as an area light.
 
 The Falcon model is scaled and inserted into the night club in various positions and orientations.  Over several conditions, the Falcon appears to fly from the loft seating area, through the club, to a circular rug or landing pad.  The camera also moves, in order to track the Falcon.
 
