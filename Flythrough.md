@@ -33,6 +33,16 @@ It takes an "outer" scene, the night club, and appends the meshes, materials, an
 Here's where the function is [used](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L25 in this example).
 
 ## `mexximpScenePreview()`
+The function [mexximpScenePreview()](https://github.com/RenderToolbox/mexximp/blob/master/utilities/mexximpScenePreview.m) is able to preview a scene's geometry and simplified materials, from within a Matlab figure.
+
+It takes a mexximp scene and creates a 3D [patch](https://www.mathworks.com/help/matlab/ref/patch.html) for each mesh.  If found, it colors each patch like the diffuse RGB value associated with each mesh's material.  It places the Matlab perspective camera at the same position and orientation as the camera in the mexximp scene.
+
+Here are two previews, taken from the beginning and end of the flythrough sequence:
+
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeDragon/images/Mitsuba/rtbMakeDragon-Mitsuba.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeDragon/images/Mitsuba/rtbMakeDragon-Mitsuba.png]]
+
+The preview is able to respond to clicks within the axes.  This can move the camera around the scene and print information about the clicked mesh and camera position.  This facilitated creation of the flythrough sequence, since the positions and orientations of the falcon and the camera could be chosen by "clicking around" rather than guess and check.
 
 ## mexximp remodeler
 
