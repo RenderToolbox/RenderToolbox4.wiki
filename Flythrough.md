@@ -35,7 +35,7 @@ Here's where the function is [used](https://github.com/RenderToolbox/RenderToolb
 ## `mexximpScenePreview()`
 The function [mexximpScenePreview()](https://github.com/RenderToolbox/mexximp/blob/master/utilities/mexximpScenePreview.m) is able to preview a scene's geometry and simplified materials, from within a Matlab figure.
 
-It takes a mexximp scene and creates a 3D [patch](https://www.mathworks.com/help/matlab/ref/patch.html) for each mesh.  If found, it colors each patch like the diffuse RGB value associated with each mesh's material.  It places the Matlab perspective camera at the same position and orientation as the camera in the mexximp scene.
+It takes a mexximp scene and creates a 3D [patch](https://www.mathworks.com/help/matlab/ref/patch.html) for each mesh.  If found, it colors each patch like the diffuse RGB value associated with each mesh's material.  It positions the Matlab perspective camera like the camera in the mexximp scene.
 
 Here are two previews, taken from the beginning and end of the flythrough sequence:
 
