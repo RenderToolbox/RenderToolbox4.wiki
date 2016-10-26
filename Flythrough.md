@@ -78,7 +78,7 @@ This remodeling function is called [rtbFlythroughMitsubaRemodeler](https://githu
  - Several meshes are "blessed" as area lights [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m#L29).
  - Mitsuba-specific materials are confgiured [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m#L89).
 
-The abstract interface for renderer-native remodeling functions like this comes from the RenderToolbox4 [Converter](https://github.com/RenderToolbox/RenderToolbox4/blob/master/BatchRenderer/RtbConverter.m) class.
+The abstract interface for renderer-native remodeling functions like this comes from the RenderToolbox4 [RtbConverter](https://github.com/RenderToolbox/RenderToolbox4/blob/master/BatchRenderer/RtbConverter.m) class.
 
 The specific function used for this example is configured [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L45).  The idea is to explicitly create an instance of the RtbConverter and set the remodeling function handle to it.  This is instead of letting Render Toolbox create a default RtbConverter, internally.
 ```
