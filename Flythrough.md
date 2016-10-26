@@ -53,7 +53,7 @@ Several "waypoint" values were chosen by hand, by "clicking around" the scene pr
 
 Then, additional values were chosen by spline interpolation of the waypoints.  The splining happens [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L78).  The splining has the advantage that the number of frames rendered may be independent of the number of waypoints chosen by hand.  Thus it would be easy to increase the number of frames and make enough for a movie.
 
-Finally, the splined values are written automatically to a conditions file for use in later processing and rendering.  This happens [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L91)./
+Finally, the splined values are written automatically to a conditions file for use in later processing and rendering.  This happens [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L91).
 
 ## mexximp remodeler
 
