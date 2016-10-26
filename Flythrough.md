@@ -1,4 +1,4 @@
-The Flythrough example combines two 3D models: a night club and the Millennium Falcon.  It makes the Falcon fly through the night club.
+The Flythrough example combines two 3D models: a night club and the Millennium Falcon.  The Falcon flies through the night club.
  - The NightClub scene is from [Turbosquid.com](http://www.turbosquid.com/FullPreview/Index.cfm/ID/711367).  Thanks to user [Lip1996](http://www.turbosquid.com/Search/Artists/Lip1996) for sharing it.
  - The MillenniumFalcon scene is from [tf3dm.com](http://tf3dm.com/3d-model/millenium-falcon-82947.html).  Thanks to user [ideastudio](http://tf3dm.com/user/ideastudio) for sharing it.
 
