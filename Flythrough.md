@@ -44,7 +44,7 @@ Here are two previews, taken from the beginning and end of the flythrough sequen
 
 The preview is able to respond to clicks within the axes.  Clicks can move the camera around the scene or print information about the clicked mesh and camera position.  This facilitated creation of the flythrough sequence, since the positions and orientations of the Falcon and the camera could be chosen by "clicking around" rather than guess and check.
 
-This example invokes the preview multiple times, once per condition.  This happens [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMexximpRemodeler.m#L28), in a scene remodeler function.  See below for more about remodeling functions.
+This example invokes the preview multiple times, once per condition.  This happens [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMexximpRemodeler.m#L39), in a scene remodeler function.  See below for more about remodeling functions.
 
 ## Generate conditions file by `spline()`
 The Flythrough example uses a conditions file to specify Falcon and camera positions and orientations.  However, it was not necessary to create this file by hand.  Instead, these values were chosen programmatically and written to file automatically.
