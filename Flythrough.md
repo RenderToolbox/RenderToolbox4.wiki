@@ -44,8 +44,17 @@ Here are two previews, taken from the beginning and end of the flythrough sequen
 
 The preview is able to respond to clicks within the axes.  This can move the camera around the scene and print information about the clicked mesh and camera position.  This facilitated creation of the flythrough sequence, since the positions and orientations of the falcon and the camera could be chosen by "clicking around" rather than guess and check.
 
+This example invokes the preview multiple times, once per condition.  This happens [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMexximpRemodeler.m#L28), in a scene remodeler function.  See below for more about remodeling functions.
+
+## Generate conditions file by `spline()`
+The Flythrough example uses a conditions file to specify falcon and camera positions and orientations.  However, it was not necessary to create this file by hand.  Instead, these values were chosen programmatically and written to file automatically.
+
+Several "waypoint" values were chosen by hand, by "clicking around" the scene preview figure.  These are recorded [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L48).
+
+Then, additional values were chosen by spline interpolation of the waypoints.  The splining happens [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L78).  The splining has the advantage that the number of frames rendered may be independent of the number of waypoints chosen by hand.  Thus it would be easy to increase the number of frames and make enough for a movie.
+
+Finally, the splined values are written automatically to a conditions file for use in later processing and rendering.  This happens [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L91)./
+
 ## mexximp remodeler
 
 ## Mitsuba remodeler
-
-## Generate conditions file by `spline()`
