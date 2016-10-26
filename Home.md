@@ -16,6 +16,7 @@ RenderToolbox comes with a number of [ExampleScenes](https://github.com/RenderTo
 
 | | |
 | --- | --- |
+| [[Flythrough]] | scene modifications with "remodeler" functions instead of mappings |
 | [[BlenderPython]] | programmatic 3D modeling with Python and Blender |
 | [[CoordinatesTest]] | render a simple scene as-is |
 | [[Dice]] | UV mapping for surface reflectance image texture |
