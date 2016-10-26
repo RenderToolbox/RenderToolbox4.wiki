@@ -47,9 +47,9 @@ The preview is able to respond to clicks within the axes.  Clicks can move the c
 This example invokes the preview multiple times, once per condition.  This happens [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMexximpRemodeler.m#L37), in a scene remodeler function.  See below for more about remodeling functions.
 
 ## Generate conditions file by `spline()`
-The Flythrough example uses a conditions file to specify Falcon and camera positions and orientations.  However, it was not necessary to create this file by hand.  Instead, these values were chosen programmatically and written to file automatically.
+The Flythrough example uses a conditions file to specify Falcon and camera positions and orientations.  However, it was not necessary to create this file by hand.  Instead, these values were programmatically chosen and written to file.
 
-Several "waypoint" values were chosen by hand, by "clicking around" the scene preview figure.  These are recorded [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L48).
+Several initial "waypoint" values were chosen by hand, by "clicking around" the scene preview figure.  These are recorded [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L48).
 
 Then, additional values were chosen by spline interpolation of the waypoints.  The splining happens [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L78).  The splining has the advantage that the number of frames rendered may be independent of the number of waypoints chosen by hand.  Thus it would be easy to increase the number of frames and make enough for a movie.
 
