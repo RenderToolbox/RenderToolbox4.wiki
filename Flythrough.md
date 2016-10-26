@@ -11,7 +11,7 @@ Work in progress...
 _Above, Mitsuba rendered the scene._
 
 # Description
-The night club model contains a detailed night club interior, including floor, ceiling, walls, a bar, stools and chairs, and a loft seating area.  For illumination, several meshes are "blessed" as area lights, including a "neon" light running around the walls, and the ceiling itself.  The volume of the night club is filled with a "fog" medium, based on Powdered Sugar, which creates a moody effect.
+The night club model contains a detailed night club interior including floor, ceiling, walls, a bar, stools and chairs, and a loft seating area.  For illumination, several meshes are "blessed" as area lights, including a "neon" light running around the walls, and the ceiling itself.  The volume of the night club is filled with a "fog" medium, based on Powdered Sugar, which creates a moody effect.
 
 The Millennium Falcon model contains a finely detailed version of the [Millennium Falcon](http://starwars.wikia.com/wiki/Millennium_Falcon) star ship from Star Wars.  For illumination the rear  portion of the model is blessed as an area light.
 
