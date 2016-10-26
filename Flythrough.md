@@ -42,7 +42,7 @@ Here are two previews, taken from the beginning and end of the flythrough sequen
 [[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Flythrough/flythrough-preview-2.png]]
 [[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Flythrough/flythrough-preview-10.png]]
 
-The preview is able to respond to clicks within the axes.  This can move the camera around the scene and print information about the clicked mesh and camera position.  This facilitated creation of the flythrough sequence, since the positions and orientations of the Falcon and the camera could be chosen by "clicking around" rather than guess and check.
+The preview is able to respond to clicks within the axes.  Clicks can move the camera around the scene or print information about the clicked mesh and camera position.  This facilitated creation of the flythrough sequence, since the positions and orientations of the Falcon and the camera could be chosen by "clicking around" rather than guess and check.
 
 This example invokes the preview multiple times, once per condition.  This happens [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMexximpRemodeler.m#L28), in a scene remodeler function.  See below for more about remodeling functions.
 
