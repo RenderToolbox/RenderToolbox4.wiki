@@ -58,11 +58,11 @@ Finally, the splined values are written automatically to a conditions file for l
 ## mexximp remodeler
 The chosen positions and orientations for the Falcon and the camera are applied to the mexximp scene in a "remodeling" function.  This is an alternative to using a mappings file.
 
-This remodeling function is called [rtbFlythroughMexximpRemodeler](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMexximpRemodeler.m)receives the mexximp scene itself, as well as values for the current condition, read from the conditions file.  It uses the conditions values to create transformation matrices and assigns these to the camera and the falcon mode.  It returns the updated scene struct.
+This remodeling function is called [rtbFlythroughMexximpRemodeler](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMexximpRemodeler.m).  It receives the mexximp scene itself, as well as values for the current condition, as read from the conditions file.  It uses the conditions values to create transformation matrices and assigns these to the camera and the Falcon.  It returns the updated scene struct.
 
-The abstract interface for mexximp remodeling functions like this comes from the RenderToolbox4 [AssimpStrategy](https://github.com/RenderToolbox/RenderToolbox4/blob/master/BatchRenderer/AssimpStrategy/RtbAssimpStrategy.m).
+The abstract interface for mexximp remodeling functions like this comes from the RenderToolbox4 [RtbAssimpStrategy](https://github.com/RenderToolbox/RenderToolbox4/blob/master/BatchRenderer/AssimpStrategy/RtbAssimpStrategy.m) class.
 
-The specific function used for this example is configured [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L44).  The idea is to explicitly create an instance of the RtbAssimpStrategy and set the remodeling function handle to it.  This is instead of letting Render Toolbox create a default RtbAssimpStrategy, internally.
+The specific function used for this example is configured [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L44).  The idea is to explicitly create an instance of the RtbAssimpStrategy and set the remodeling function handle to it.  This is an alternative to letting Render Toolbox create a default RtbAssimpStrategy, internally.
 ```
 hints.renderer = 'Mitsuba';
 hints.batchRenderStrategy = RtbAssimpStrategy(hints);
@@ -70,7 +70,7 @@ hints.batchRenderStrategy.remodelPerConditionAfterFunction = @rtbFlythroughMexxi
 ```
 
 ## Mitsuba remodeler
-This example uses a second remodeling function to control the Mitsuba scene file that's generated.  This function is able to directly modify the [mMitsuba](https://github.com/RenderToolbox/mMitsuba) scene before it's written to disk.  Thus, it's able to specify arbitrary Mitsuba-specific behaviors.
+This example uses a second remodeling function to control the Mitsuba scene file that's generated.  This function is able to directly modify the [mMitsuba](https://github.com/RenderToolbox/mMitsuba) scene before the scene is written to disk.  Thus, it's able to specify arbitrary Mitsuba-specific behaviors.
 
 This remodeling function is called [rtbFlythroughMitsubaRemodeler](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m) receives the mMitsuba native scene itself, as well as values for the current condition.  It makes several modifications to the mMitsuba scene elements:
  - The Mitsuba integrator and sampler are configured [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m#L10).
