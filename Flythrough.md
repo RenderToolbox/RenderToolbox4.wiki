@@ -46,7 +46,7 @@ The preview is able to respond to clicks within the axes.  Clicks can move the c
 
 This example invokes the preview multiple times, once per condition.  This happens [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMexximpRemodeler.m#L37), in a scene remodeler function.  See below for more about remodeling functions.
 
-## Generate conditions file by `spline()`
+## Conditions by `spline()`
 The Flythrough example uses a conditions file to specify Falcon and camera positions and orientations.  However, it was not necessary to create this file by hand.  Instead, these values were programmatically chosen and written to file.
 
 Several initial "waypoint" values were chosen by hand, by "clicking around" the scene preview figure.  These are recorded [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L48).
