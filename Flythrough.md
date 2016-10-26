@@ -20,4 +20,17 @@ The falcon model is scaled and inserted into the night club in various positions
 # Rendering
 Use the script `rtbMakeFlythrough.m` to produce the images above.
 
-# Details
+# Internals
+The Flythrough example uses some new RenderToolbox4 features.  It demonstrates a new kind of workflow that favors scripting and exploration in Matlab.  In this workflow, the user is not required to write a conditions file by hand, or a mappings file at all.
+
+Below are some highlights for this new workflow, along with screenshots and links to the code.
+
+## `mexximpCombineScenes()`
+
+## `mexximpScenePreview()`
+
+## mexximp remodeler
+
+## Mitsuba remodeler
+
+## Generate conditions file by `spline()`
