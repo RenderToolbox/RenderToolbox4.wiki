@@ -55,7 +55,7 @@ Then, additional values were chosen by spline interpolation of the waypoints.  T
 
 Finally, the splined values are written automatically to a conditions file for later processing and rendering.  This happens [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L91).
 
-## mexximp remodeler
+## mexximp Remodeler
 The chosen positions and orientations for the Falcon and the camera are applied to the mexximp scene in a "remodeling" function.  This is an alternative to using a mappings file.
 
 This remodeling function is called [rtbFlythroughMexximpRemodeler](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMexximpRemodeler.m).  It receives the mexximp scene itself, as well as values for the current condition, as read from the conditions file.  It uses the conditions values to create transformation matrices and assigns these to the camera and the Falcon.  It returns the updated scene struct.
@@ -69,7 +69,7 @@ hints.batchRenderStrategy = RtbAssimpStrategy(hints);
 hints.batchRenderStrategy.remodelPerConditionAfterFunction = @rtbFlythroughMexximpRemodeler;
 ```
 
-## Mitsuba remodeler
+## Mitsuba Remodeler
 This example uses a second remodeling function to control the Mitsuba scene file that's generated.  This function is able to directly modify the [mMitsuba](https://github.com/RenderToolbox/mMitsuba) scene before the scene is written to disk.  Thus, it's able to specify arbitrary Mitsuba-specific behaviors.
 
 This remodeling function is called [rtbFlythroughMitsubaRemodeler](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m) receives the mMitsuba native scene itself, as well as values for the current condition.  It makes several modifications to the mMitsuba scene elements:
