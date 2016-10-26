@@ -39,8 +39,8 @@ It takes a mexximp scene and creates a 3D [patch](https://www.mathworks.com/help
 
 Here are two previews, taken from the beginning and end of the flythrough sequence:
 
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeDragon/images/Mitsuba/rtbMakeDragon-Mitsuba.png]]
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeDragon/images/Mitsuba/rtbMakeDragon-Mitsuba.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Flythrough/flythrough-preview-2.png]]
+[[https://raw.githubusercontent.com/RenderToolbox/RenderToolbox4/gh-pages/ExampleScenes/Flythrough/flythrough-preview-10.png]]
 
 The preview is able to respond to clicks within the axes.  This can move the camera around the scene and print information about the clicked mesh and camera position.  This facilitated creation of the flythrough sequence, since the positions and orientations of the Falcon and the camera could be chosen by "clicking around" rather than guess and check.
 
