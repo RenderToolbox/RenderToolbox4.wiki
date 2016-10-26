@@ -28,9 +28,9 @@ Below are some highlights for this new workflow, along with screenshots and link
 ## `mexximpCombineScenes()`
 The function [mexximpCombineScenes()](https://github.com/RenderToolbox/mexximp/blob/master/utilities/mexximpCombineScenes.m) is used to combine the night club model with the falcon model.
 
-It takes an "outer" scene -- the night club -- and appends the meshes, materials, and nodes from an "inner" scene -- the falcon.  It transforms the falcon model to place it at the origin and give it unit size.  This makes the import process predictable.  Then it applies an additional transform to scale and position the falcon model relative to the rest of the night club scene.
+It takes an "outer" scene, the night club, and appends the meshes, materials, and nodes from an "inner" scene, the falcon.  Initially it transforms the falcon geometry to place it at the origin and give it unit size.  This makes the import process predictable.  Then it applies an additional transform to scale and position the falcon geometry relative to the night club geometry.
 
-Here's where the function is [used](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L25 in this example.
+Here's where the function is [used](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L25 in this example).
 
 ## `mexximpScenePreview()`
 
