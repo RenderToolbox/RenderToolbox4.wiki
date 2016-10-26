@@ -26,6 +26,11 @@ The Flythrough example uses some new RenderToolbox4 features.  It demonstrates a
 Below are some highlights for this new workflow, along with screenshots and links to the code.
 
 ## `mexximpCombineScenes()`
+The function [mexximpCombineScenes()](https://github.com/RenderToolbox/mexximp/blob/master/utilities/mexximpCombineScenes.m) is used to combine the night club model with the falcon model.
+
+It takes an "outer" scene -- the night club -- and appends the meshes, materials, and nodes from an "inner" scene -- the falcon.  It transforms the falcon model to place it at the origin and give it unit size.  This makes the import process predictable.  Then it applies an additional transform to scale and position the falcon model relative to the rest of the night club scene.
+
+Here's where the function is [used](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbMakeFlythrough.m#L25 in this example.
 
 ## `mexximpScenePreview()`
 
