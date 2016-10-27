@@ -4,9 +4,7 @@ The Flythrough example combines two 3D models: a night club and the Millennium F
 
 This example represents a new kind of workflow enabled by RenderToolbox4.  It emphasizes scripting and scene exploration in Matlab, and downplays the conditions and mappings files.
 
-Work in progress...
-
-[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-14-18-28-35/rtbMakeDragon/images/Mitsuba/rtbMakeDragon-Mitsuba.png]]
+[[https://s3-us-west-2.amazonaws.com/render-toolbox-reference/all-example-scenes/2016-10-26-21-24-21/rtbMakeFlythrough/images/Mitsuba/rtbMakeFlythrough-Mitsuba.png]]
 
 _Above, Mitsuba rendered the scene._
 
