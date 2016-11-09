@@ -71,10 +71,10 @@ hints.batchRenderStrategy.remodelPerConditionAfterFunction = @rtbFlythroughMexxi
 This example uses a second remodeling function to control the Mitsuba scene file that's generated.  This function is able to directly modify the [mMitsuba](https://github.com/RenderToolbox/mMitsuba) scene before the scene is written to disk.  Thus, it's able to specify arbitrary Mitsuba-specific behaviors.
 
 This remodeling function is called [rtbFlythroughMitsubaRemodeler](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m) receives the mMitsuba native scene itself, as well as values for the current condition.  It makes several modifications to the mMitsuba scene elements:
- - The Mitsuba integrator and sampler are configured [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m#L10).
- - A fog medium is created and configured [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m#L19).
- - Several meshes are "blessed" as area lights [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m#L29).
- - Mitsuba-specific materials are confgiured [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m#L89).
+ - The Mitsuba integrator and sampler are configured [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m#L14).
+ - A fog medium is created and configured [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m#L23).
+ - Several meshes are "blessed" as area lights [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m#L33).
+ - Mitsuba-specific materials are confgiured [here](https://github.com/RenderToolbox/RenderToolbox4/blob/master/ExampleScenes/Flythrough/rtbFlythroughMitsubaRemodeler.m#L93).
 
 The abstract interface for renderer-native remodeling functions like this comes from the RenderToolbox4 [RtbConverter](https://github.com/RenderToolbox/RenderToolbox4/blob/master/BatchRenderer/RtbConverter.m) class.
 
