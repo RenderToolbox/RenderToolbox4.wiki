@@ -1,4 +1,4 @@
 * [Home](Home)
-   * [Overview](Overview)
-   * [General Installation](Installation)
-   * [Installation with CISET](Installation-CISET)
+* [Conceptual overview](Overview)
+* [General Installation](Installation)
+* [Installation with CISET](Installation-CISET)
