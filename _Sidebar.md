@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Conceptual overview](Overview)
+* [How it works](How-it-works)
 * Installation
     * [Classic Installation](Installation)
     * [CISET Installation](Installation-CISET)
