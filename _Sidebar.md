@@ -3,8 +3,10 @@
 * Installation
     * [Classic Installation](Installation)
     * [CISET Installation](Installation-CISET)
-* Scene construction
+* Scene construction and translation
     * [Blender and Python](BlenderPython)
+    * [Mexximp](mexximp)
+    * [mPbrt](mPbrt)
 * Rendering
     * PBRT, dockers, something ...
     * Mitsuba .... something
