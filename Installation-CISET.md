@@ -1,6 +1,8 @@
 # Overview
 
-This document helps you go through the installation of Computational Image Systems Engineering toolbox (CISET) on a Mac OS and Linux system. The installation consists of 5 steps. Make sure you are following the instructions of your operating system. At the end of document, we show several issues that you may encounter in the process of installation. Feel free to refer them when you have troubles!
+This document helps you install RenderToolbox4 and the Computational Image Systems Engineering toolbox (CISET) on a Mac OS and Linux system. These two toolboxes are being co-developed, though both can be useful on their own.
+
+The installation consists of 5 steps. Make sure you are following the instructions of your operating system. At the end of document, we show several issues that you may encounter in the process of installation. Feel free to refer them when you have troubles!
 
 ## Step 1.  Download repositories from github (For both MacOS and Linux) 
 As a preparation for both system, you will want to install a set of closely related toolboxes to make the most out of CISET. First create a local directory in terminal (i.e git_repo in this example) and type the following commands under that directory to download the toolboxs:
@@ -12,7 +14,7 @@ As a preparation for both system, you will want to install a set of closely rela
     git clone https://github.com/imageval/iset.git
 
 We suggest that after you clone the directories you arrange them in this nested way.  This arrangement makes it easier to set your Matlab path
-![file_arrangement](https://github.com/scienstanford/ciset/wiki/images/file_arrangement.png)
+![file_arrangement](https://github.com/RenderToolbox/RenderToolbox4/wiki/images/file_arrangement.png)
 
 This is only a suggestion, and you can reorganize them.  Make sure all the directories are on your Matlab path.
 
@@ -63,7 +65,7 @@ Finally, when you use ['assimp' on Linux](https://github.com/RenderToolbox/mexxi
 
 Download and install the community edition of [Docker](https://www.docker.com/).  The docker default memory allocation is small (2 GB and 2 CPUs).  You might want to adjust it to 6 or 8 GB and 3 or 4 CPUs in the preferences page under "Advanced".
 
- ![Docker_setting_page](https://github.com/scienstanford/ciset/wiki/images/Docker_setting_page.png)
+ ![Docker_setting_page](https://github.com/RenderToolbox/RenderToolbox4/wiki/images/Docker_setting_page.png)
 
 At the Stanford site, we also need to make sure that users are in the 'docker group'.  See your system admin if you receive an error saying that you do not have permission to run docker!
 
@@ -118,7 +120,7 @@ You are now ready to see if the whole package is functioning.  Try running
 
 When the program finishes, you should see a image as below:
 
-![Front Page](https://github.com/scienstanford/ciset/wiki/images/rtbMakeChessSet.png)
+![Front Page](https://github.com/RenderToolbox/RenderToolbox4/wiki/images/rtbMakeChessSet.png)
 
 # Possible issues
 
