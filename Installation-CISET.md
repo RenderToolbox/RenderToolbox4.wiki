@@ -2,10 +2,10 @@
 
 This document helps you install RenderToolbox4 and the Computational Image Systems Engineering toolbox (CISET) on a Mac OS and Linux system. These two toolboxes are being co-developed, though both can be useful on their own.
 
-The installation consists of 5 steps. Make sure you are following the instructions of your operating system. At the end of document, we show several issues that you may encounter in the process of installation. Feel free to refer them when you have troubles!
+The installation consists of 5 steps. Make sure you are following the instructions of your operating system. At the end of document, we describe a few issues that you may encounter in the process of installation. Feel free to contact us about errors or to offer suggestions. 
 
 ## Step 1.  Download repositories from github (For both MacOS and Linux) 
-As a preparation for both system, you will want to install a set of closely related toolboxes to make the most out of CISET. First create a local directory in terminal (i.e git_repo in this example) and type the following commands under that directory to download the toolboxs:
+You will want to install a set of closely related toolboxes to make the most out of CISET. First create a local directory in terminal (i.e git_repo in this example) and use git to download the following repositories:
 
     git clone https://github.com/scienstanford/ciset.git
     git clone https://github.com/scienstanford/RenderToolbox4.git
@@ -13,27 +13,27 @@ As a preparation for both system, you will want to install a set of closely rela
     git clone https://github.com/RenderToolbox/mPbrt
     git clone https://github.com/imageval/iset.git
 
-We suggest that after you clone the directories you arrange them in this nested way.  This arrangement makes it easier to set your Matlab path
+We suggest that you arrange them in this nested way.  This arrangement makes it easier to set your Matlab path
 ![file_arrangement](https://github.com/RenderToolbox/RenderToolbox4/wiki/images/file_arrangement.png)
 
-This is only a suggestion, and you can reorganize them.  Make sure all the directories are on your Matlab path.
+This is only a suggestion; you can organize them as you like. Just make sure the directories are all on your Matlab path.
 
 ## Step 2. Install assimp and openexr in terminal 
 ### 2.1 MacOS Version  
 
-In MacOS system, we use brew command to install assimp and openexr. If you do not yet have Homebrew installed, we suggest you [get it](https://brew.sh/). This is the command used to install Homebrew on MacOS
+In MacOS system, we use Homebrew to install assimp and openexr. If you do not yet have Homebrew installed, we suggest you [get it](https://brew.sh/). This is the command used to install Homebrew on MacOS
 
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)";
 
-If you already installed Homebrew on your computer, we still recommend you to check the version of your brew and update it if it's an old version since an old version of Homebrew may let you download old versions of assimp and openexr. RenderToolBox4 may not be compatible to very old versions of them. To check the version of Homebrew:
+If you already installed Homebrew on your computer, we still recommend you to check the version of your brew and update it if it's an old version since an old version of Homebrew may let you download old versions of assimp and openexr. RenderToolBox4 may not be compatible with older versions. To check the version of Homebrew:
 
     brew list --versions git
 
-To update your Homebrew:
+To update Homebrew:
 
     brew update
 
-Then use the following commands to install assimp and openexr: 
+Use the following commands to install assimp and openexr: 
 
     brew install assimp
     brew install openexr
@@ -71,7 +71,9 @@ At the Stanford site, we also need to make sure that users are in the 'docker gr
 
 ## Step 4. Few more steps to set RenderToolbox4 in Matlab (For both Matlab and Linux)
 
-There is a complete installation instructions to set up RenderToolbox4 here [on this site](https://github.com/RenderToolbox/RenderToolbox4).  We have a shortened and simplified version here. (Add toolboxtoolbox notes at some point.) Open Matlab and go to the directory where you downloaded all the resources in Step 1. 
+There is a complete installation instructions to set up RenderToolbox4 here [on this site](https://github.com/RenderToolbox/RenderToolbox4).  We have a shortened and simplified version here. (We should add toolboxtoolbox notes at some point.) 
+
+Open Matlab and go to the directory where you downloaded all the resources in Step 1. 
 
 First, make sure you can compile mex files on your system. On the MacOS, most people install Xcode from the Apple Developers Edition. To confirm that your mex compiler works. 
 
@@ -106,7 +108,7 @@ Fourth, configure RenderToolbox4 preferences by using the template provided in t
 
      rtbLocalConfigTemplate.m
 
-If you wish to customize, then copy rtbLocalConfigTemplate.m to rtbLocalConfig.m and run the modified version. his program, and it will set your RenderToolbox4 preferences in your Matlab environment.
+If you wish to customize, then copy rtbLocalConfigTemplate.m to rtbLocalConfig.m and run the modified version. This program will set your RenderToolbox4 preferences in your Matlab environment.
 
 Defaults you might want to change are
 
@@ -114,7 +116,7 @@ Defaults you might want to change are
 
 ## Step 5. Run a test script
 
-You are now ready to see if the whole package is functioning.  Try running
+You are now ready to test the whole package.  Try running
 
     rtbMakeChessSet
 
