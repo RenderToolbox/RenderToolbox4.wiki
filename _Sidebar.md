@@ -5,6 +5,7 @@
     * [CISET Installation](Installation-CISET)
 * Scene construction and translation
     * [Blender and Python](BlenderPython)
+    * [Python driving blender](Python-driven-blender)
     * [Mexximp](mexximp)
     * [mPbrt](mPbrt)
 * Rendering
