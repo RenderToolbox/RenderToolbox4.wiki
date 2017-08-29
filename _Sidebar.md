@@ -1,7 +1,8 @@
 * [Home](Home)
 * [Conceptual overview](Overview)
-* [General Installation](Installation)
-* [Installation with CISET](Installation-CISET)
+* Installation
+    * [Classic Installation](Installation)
+    * [CISET Installation](Installation-CISET)
 * Computing
     * PBRT, dockers, something ...
     * Mitsuba .... something
