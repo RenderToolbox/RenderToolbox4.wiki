@@ -5,6 +5,6 @@
 * Computing
     * PBRT, dockers, something ...
     * Mitsuba .... something
-    * [Google Cloud Usage](Google-Cloud-Usage)
-    * [Aliyun usage](Aliyun computing)
+    * [Google cloud set up and use](Google-Cloud-Usage)
+    * [Aliyun setup and use](Aliyun-computing)
 * [About Us](About-Us)
