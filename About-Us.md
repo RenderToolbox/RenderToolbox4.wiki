@@ -1,10 +1,10 @@
 RenderToolbox4 is being developed and maintained by The RenderToolbox Team.  The team includes:
 * David Brainard, RRL Professor of Psychology at the University of Pennsylvania
 * Nicolas Cottaris, Scientific Programmer in the Brainard Lab at the University of Pennsylvania
-* Benjamin Heasly, Scientific Programmer in the Brainard Lab at the University of Pennsylvania
+* Benjamin Heasly, Former Scientific Programmer in the Brainard Lab at the University of Pennsylvania
 * Henryk Blasinski, Stanford graduate student
 * Trisha Lian, Stanford graduate student
-* Brian Wandell, yet another prof at Stanford
+* Brian Wandell, Professor at Stanford
 
 RenderToolbox4 has a predecessor, RenderToolbox3, which was developed by the Penn team.  The Stanford folks climbed on board because they found the earlier work useful and cool.
 
