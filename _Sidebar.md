@@ -7,7 +7,7 @@
 * Scene construction and translation
     * [Blender and Python](BlenderPython)
     * [Python driving blender](Python-driven-blender)
-    * [Mexximp](mexximp)
+    * [mexximp](mexximp)
     * [mPbrt](mPbrt)
 * Rendering
     * PBRT, dockers, something ...
