@@ -8,7 +8,7 @@ The installation consists of 5 steps. Make sure you are following the instructio
 You will want to install a set of closely related toolboxes to make the most out of CISET. First create a local directory in terminal (i.e git_repo in this example) and use git to download the following repositories:
 
     git clone https://github.com/scienstanford/ciset.git
-    git clone https://github.com/scienstanford/RenderToolbox4.git
+    git clone https://github.com/RenderToolbox/RenderToolbox4.git
     git clone https://github.com/RenderToolbox/mexximp.git
     git clone https://github.com/RenderToolbox/mPbrt
     git clone https://github.com/imageval/iset.git
