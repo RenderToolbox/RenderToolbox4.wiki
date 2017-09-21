@@ -79,6 +79,25 @@ First, make sure you can compile mex files on your system. On the MacOS, most pe
 
     mex -setup 
 
+If you are running on OS X and have a version of Xcode that is not recognized by Matlab you need to edit `clang_maci64.xml` and `clang++_maci64` in `/Applications/MATLAB_R2016b.app/bin/maci64/mexopts`.
+In each file find a section that starts with `<cmdReturns name='xcode-select -print-path:/>`. The list of
+SDKs below should contain the one you are working on (and that is supplied with Xcode version). If it's not there
+simply add it to the list.
+
+```
+                    <dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk" />
+                    <dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk" />
+                    <dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.11.sdk" />
+                    <dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk" />
+                    <dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.9.sdk" />	
+                    <cmdReturns name="find $$ -name MacOSX10.12.sdk | egrep 'MacOSX10.13.sdk'" />
+                    <cmdReturns name="find $$ -name MacOSX10.12.sdk | egrep 'MacOSX10.12.sdk'" />
+                    <cmdReturns name="find $$ -name MacOSX10.11.sdk | egrep 'MacOSX10.11.sdk'" />
+                    <cmdReturns name="find $$ -name MacOSX10.10.sdk | egrep 'MacOSX10.10.sdk'" />
+                    <cmdReturns name="find $$ -name MacOSX10.9.sdk | egrep 'MacOSX10.9.sdk'" />
+```
+
+
 (We had trouble with Matlab 2016a and Xcode, but later versions seem to be OK.)  A satisfactory return on the Mac is
 ```
 MEX configured to use 'Xcode with Clang' for C language compilation.
@@ -136,7 +155,6 @@ The brew install had some version issues that caused Wandell trouble. The build 
      brew install openexr
 
 Further brew issue was that `brew install assimp` did not create the necessary symbolic links.  So, Wandell had to run `brew link assimp`
-
 
 
 
