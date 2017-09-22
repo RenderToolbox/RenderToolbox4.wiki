@@ -10,11 +10,24 @@ Download and install the gcloud SDK.  You will want the whole package which incl
 
 (BW note) I have not yet set up the port and am getting a port 8080 error.  I am reading [these issues pages](https://github.com/kubernetes/kubernetes/issues/23726).
 
-
+## Create project
+Go to a web page for the whole lab
 At Stanford, HB set up a google cloud (gcloud) project that we use for running the docker container (pbrt-v2-spectral).  These notes describe the general installation of gcloud (and with it kubernetes).
 
+## Add user to the project
+Go to a web page to add the user once
+
+## Initialization user's access
+
+Each user has to do this once
+
+    gcloud init
 
 There are a few places you must adjust to use the google cloud.
+
+## RenderToolbox4 hints settings
+
+Adjusting hints lets you run either locally or on the cloud
 
 ```
 hints.batchRenderStrategy.renderer = RtbPBRTCloudRenderer(hints);  % NOT SURE ABOUT ORDERING BUT THIS WORKS
@@ -25,30 +38,25 @@ hints.batchRenderStrategy.renderer.cloudFolder = ...
 %% Initialize for kubernetes on google cloud
 rtbCloudInit(hints);
 ```
-We also need to specify a JSON file that serves as a token giving you permission to access the system.
 
-    % Path to a storage admin access key in HB's case.  You will have to
-    hints.tokenPath = fullfile('JSON TOKEN FILE FOR YOU');
-
-To generate your very own JSON token file, it may be possible to use the [service account](https://cloud.google.com/iam/docs/creating-managing-service-accounts#creating_a_service_account)
-
-```
-gcloud iam service-accounts create my-sa-123 --display-name "my service account"
-gcloud iam service-accounts list
-```
-
-The straightforward way is to go to your cloud.google.com login, 
-
-* choose from the left IAM and admin services
-* service account
-* create service account
-* use a name like storage-admin-username
-* Pick the role Storage -> Storage admin
-* Check furnish new private key (select JSON)
+## Data management
 
 Notice that HB had to create a special docker container that wraps around the pbrt-v2-spectral and can be run on the google cloud.  The reason is that on google cloud you have to download the data from the server (which is the cloudFolder) and then return the data.  The gcloud container takes care of moving the data from the cloud bucket and then return the data there.
 
-HB set the cloud branch up so that we can run multiple docker containers at once on an elastic cloud implementation, and then we harvest the results.  This all runs from grey (which has gcloud installed).  You can sign in to gcloud with your google login.  Then run gcloud init.  The process looked like this
+
+## Notes
+
+Useful commands include finding the status of your running jobs
+
+    kubectl get jobs --all-namespaces
+    
+Some things to try next:
+
+* Run `gcloud --help` to see the Cloud Platform services you can interact with. And run `gcloud help COMMAND` to get help on any gcloud command.
+* Run `gcloud topic -h` to learn about advanced features of the SDK like arg files and output formatting
+
+
+## What gcloud init looks like
 
 ```
 gcloud init
@@ -104,27 +112,6 @@ Run `gcloud help config` to learn how to change individual settings
 
 This gcloud configuration is called [default]. You can create additional configurations if you work with multiple accounts and/or projects.
 Run `gcloud topic configurations` to learn more.
-
-### kubectl
-
-To install kubernetes, see [this page](https://kubernetes.io/docs/tasks/tools/install-kubectl/).
-
-You can use a curl command, or 
-
-    gcloud components install kubectl
-
-or 
-
-    brew install kubectl
-
-Useful commands include finding the status of your running jobs
-
-    kubectl get jobs --all-namespaces
-    
-### Some things to try next:
-
-* Run `gcloud --help` to see the Cloud Platform services you can interact with. And run `gcloud help COMMAND` to get help on any gcloud command.
-* Run `gcloud topic -h` to learn about advanced features of the SDK like arg files and output formatting
 ```
 
 
