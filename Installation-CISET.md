@@ -69,7 +69,7 @@ Download and install the community edition of [Docker](https://www.docker.com/).
 
 At the Stanford site, we also need to make sure that users are in the 'docker group'.  See your system admin if you receive an error saying that you do not have permission to run docker!
 
-## Step 4. Few more steps to set RenderToolbox4 in Matlab (For both OSX and Linux)
+## Step 4. Few more steps to set RenderToolbox4
 
 There is a complete installation instructions to set up RenderToolbox4 here [on this site](https://github.com/RenderToolbox/RenderToolbox4).  We have a shortened and simplified version here. (We should add toolboxtoolbox notes at some point.) 
 
