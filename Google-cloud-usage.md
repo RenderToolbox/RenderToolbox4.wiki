@@ -4,7 +4,7 @@ The rtbBatchRenderer and related commands are configured to call a docker contai
 ## Gcloud command line tools 
 This section describes what you need to install on your computer to use gcloud.  There is a separate page for how you set up your account to use the Alibaba Cloud (aliyun) servces.
 
-Download and install the command line tools [gcloud and gsutil](https://cloud.google.com/storage/docs/gsutil_install). Then, using gcloud, install
+Download and install the gcloud SDK.  You will want the whole package which includes these functions [gcloud, gsutil, kubectl](https://cloud.google.com/sdk/)
 
     gcloud components install kubectl
 
@@ -13,7 +13,6 @@ Download and install the command line tools [gcloud and gsutil](https://cloud.go
 
 At Stanford, HB set up a google cloud (gcloud) project that we use for running the docker container (pbrt-v2-spectral).  These notes describe the general installation of gcloud (and with it kubernetes).
 
-Download [gcloud, gsutil, kubectl here](https://cloud.google.com/sdk/)
 
 There are a few places you must adjust to use the google cloud.
 
