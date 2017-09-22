@@ -3,8 +3,9 @@ The rtbBatchRenderer and related commands are configured to call a docker contai
 
 
 ## Create project
-Go to a web page for the whole lab
-At Stanford, HB set up a google cloud (gcloud) project that we use for running the docker container (pbrt-v2-spectral).  These notes describe the general installation of gcloud (and with it kubernetes).
+Once you have a Google account set up, you can control access from the [cloud console](https://console.cloud.google.com).  You will need to provide a credit card.
+
+You then create a project from the console page.  Choose the project pull down at the upper left and add a project with your name.  You will have to configure its resources (the storage bucket).  The compute cluster will be created using Matlab functions within RenderToolbox4, so you don't have to worry about that.
 
 ## Add user to the project
 Go to a web page to add the user once
