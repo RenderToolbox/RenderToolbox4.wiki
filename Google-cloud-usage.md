@@ -13,15 +13,19 @@ From the console, select the IAM & admin tab on the left. Choose the 'Add' butto
 
 ## Gcloud command line tools 
 
-Each user has to have access to the gcloud SDK. You will want the whole package which includes these functions [gcloud, gsutil, kubectl](https://cloud.google.com/sdk/) On a Linux machine, these should be installed for everybody.  On a Mac, you will have to download them for yourself.
+Each user has to have access to the gcloud SDK. You will want the whole package which includes these functions [gcloud, gsutil, kubectl](https://cloud.google.com/sdk/) On a Linux machine, these should be installed for everybody.  On a Mac, you will have to download them for yourself. Once the archive is extracted, run
+
+    ./google-cloud-sdk/install.sh
+
+Note that you will need to make an explicit call to install kubernetess tools
+
+    gcloud components install kubectl
 
 Once you download the initialization is simply this (see longer description below)
 
     gcloud init
 
-Then to make sure you have kubernetes installed, do this
-
-    gcloud components install kubectl
+Once you run this command you will be asked to provide your Google credentials in a browser. Next select the project you will work on.
 
 (BW note) I have not yet set up the port and am getting a port 8080 error.  I am reading [these issues pages](https://github.com/kubernetes/kubernetes/issues/23726).
 
@@ -115,5 +119,4 @@ Run `gcloud help config` to learn how to change individual settings
 This gcloud configuration is called [default]. You can create additional configurations if you work with multiple accounts and/or projects.
 Run `gcloud topic configurations` to learn more.
 ```
-
 
