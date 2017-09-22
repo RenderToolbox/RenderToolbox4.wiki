@@ -1,14 +1,6 @@
 ## Overview
 The rtbBatchRenderer and related commands are configured to call a docker container (pbrt-v2-spectral).  The container  is stored on dockerHub and we normally download it either locally or to a bucket on Google Cloud. Depending on how you set up "hints" slots (see below) the container will be executed either locally or on the Google Cloud.  This page describes how to configure your script and computer to execute on Google Cloud.
 
-## Gcloud command line tools 
-This section describes what you need to install on your computer to use gcloud.  There is a separate page for how you set up your account to use the Alibaba Cloud (aliyun) servces.
-
-Download and install the gcloud SDK.  You will want the whole package which includes these functions [gcloud, gsutil, kubectl](https://cloud.google.com/sdk/)
-
-    gcloud components install kubectl
-
-(BW note) I have not yet set up the port and am getting a port 8080 error.  I am reading [these issues pages](https://github.com/kubernetes/kubernetes/issues/23726).
 
 ## Create project
 Go to a web page for the whole lab
@@ -17,17 +9,25 @@ At Stanford, HB set up a google cloud (gcloud) project that we use for running t
 ## Add user to the project
 Go to a web page to add the user once
 
-## Initialization user's access
+## Gcloud command line tools 
 
-Each user has to do this once
+Each user has to have access to the gcloud SDK. You will want the whole package which includes these functions [gcloud, gsutil, kubectl](https://cloud.google.com/sdk/) On a Linux machine, these should be installed for everybody.  On a Mac, you will have to download them for yourself.
+
+Once you download the initialization is simply this (see longer description below)
 
     gcloud init
 
-There are a few places you must adjust to use the google cloud.
+Then to make sure you have kubernetes installed, do this
+
+    gcloud components install kubectl
+
+(BW note) I have not yet set up the port and am getting a port 8080 error.  I am reading [these issues pages](https://github.com/kubernetes/kubernetes/issues/23726).
 
 ## RenderToolbox4 hints settings
 
 Adjusting hints lets you run either locally or on the cloud
+There are a few places you must adjust to use the google cloud.
+
 
 ```
 hints.batchRenderStrategy.renderer = RtbPBRTCloudRenderer(hints);  % NOT SURE ABOUT ORDERING BUT THIS WORKS
