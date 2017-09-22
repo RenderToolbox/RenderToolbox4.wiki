@@ -8,7 +8,8 @@ Once you have a Google account set up, you can control access from the [cloud co
 You then create a project from the console page.  Choose the project pull down at the upper left and add a project with your name.  You will have to configure its resources (the storage bucket).  The compute cluster will be created using Matlab functions within RenderToolbox4, so you don't have to worry about that.
 
 ## Add user to the project
-Go to a web page to add the user once
+
+From the console, select the IAM & admin tab on the left. Choose the 'Add' button at the top of the screen and fill out the forms.  You will have to assign a role. Typically, lab members are Project -> Editors.  One person is the Project -> Owner.
 
 ## Gcloud command line tools 
 
