@@ -69,49 +69,11 @@ Download and install the community edition of [Docker](https://www.docker.com/).
 
 At the Stanford site, we also need to make sure that users are in the 'docker group'.  See your system admin if you receive an error saying that you do not have permission to run docker!
 
-## Step 4. Few more steps to set RenderToolbox4 in Matlab (For both Matlab and Linux)
+## Step 4. Few more steps to set RenderToolbox4 in Matlab (For both OSX and Linux)
 
 There is a complete installation instructions to set up RenderToolbox4 here [on this site](https://github.com/RenderToolbox/RenderToolbox4).  We have a shortened and simplified version here. (We should add toolboxtoolbox notes at some point.) 
 
 Open Matlab and go to the directory where you downloaded all the resources in Step 1. 
-
-First, make sure you can compile mex files on your system. On the MacOS, most people install Xcode from the Apple Developers Edition. To confirm that your mex compiler works. 
-
-    mex -setup 
-
-If you are running on OS X and have a version of Xcode that is not recognized by Matlab you need to edit `clang_maci64.xml` and `clang++_maci64` in `/Applications/MATLAB_R2016b.app/bin/maci64/mexopts`.
-In each file find a section that starts with `<cmdReturns name='xcode-select -print-path'/>`. The list of
-SDKs below should contain the one you are working on (and that is supplied with Xcode version). If it's not there
-simply add it to the list.
-
-```
-<dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk" />
-<dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk" />
-<dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.11.sdk" />
-<dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk" />
-<dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.9.sdk" />	
-<cmdReturns name="find $$ -name MacOSX10.13.sdk | egrep 'MacOSX10.13.sdk'" />
-<cmdReturns name="find $$ -name MacOSX10.12.sdk | egrep 'MacOSX10.12.sdk'" />
-<cmdReturns name="find $$ -name MacOSX10.11.sdk | egrep 'MacOSX10.11.sdk'" />
-<cmdReturns name="find $$ -name MacOSX10.10.sdk | egrep 'MacOSX10.10.sdk'" />
-<cmdReturns name="find $$ -name MacOSX10.9.sdk | egrep 'MacOSX10.9.sdk'" />
-```
-
-
-(We had trouble with Matlab 2016a and Xcode, but later versions seem to be OK.)  A satisfactory return on the Mac is
-```
-MEX configured to use 'Xcode with Clang' for C language compilation.
-Warning: The MATLAB C and Fortran API has changed to support MATLAB
-	 variables with more than 2^32-1 elements. You will be required
-	 to update your code to utilize the new API.
-	 You can find more information about this at:
-	 http://www.mathworks.com/help/matlab/matlab_external/upgrading-mex-files-to-use-64-bit-api.html.
-
-To choose a different language, select one from the following:
- mex -setup C++ 
- mex -setup FORTRAN
-```
-The situation is a little different on Linux, where mostly people use `gcc`.
 
 Second, change into the mexximp directory (RenderToolbox4/mexximp/makeMexximp.m) and run
 
@@ -157,4 +119,47 @@ The brew install had some version issues that caused Wandell trouble. The build 
 Further brew issue was that `brew install assimp` did not create the necessary symbolic links.  So, Wandell had to run `brew link assimp`
 
 
+## Setting up mex 
 
+### OSX
+
+First, make sure you can compile mex files on your system. On the MacOS, most people install Xcode from the Apple Developers Edition. To confirm that your mex compiler works. 
+
+    mex -setup 
+
+If you are running on OS X and have a version of Xcode that is not recognized by Matlab you need to edit `clang_maci64.xml` and `clang++_maci64` in `/Applications/MATLAB_R2016b.app/bin/maci64/mexopts`.
+In each file find a section that starts with `<cmdReturns name='xcode-select -print-path'/>`. The list of
+SDKs below should contain the one you are working on (and that is supplied with Xcode version). If it's not there
+simply add it to the list.
+
+```
+<dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk" />
+<dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk" />
+<dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.11.sdk" />
+<dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk" />
+<dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.9.sdk" />	
+<cmdReturns name="find $$ -name MacOSX10.13.sdk | egrep 'MacOSX10.13.sdk'" />
+<cmdReturns name="find $$ -name MacOSX10.12.sdk | egrep 'MacOSX10.12.sdk'" />
+<cmdReturns name="find $$ -name MacOSX10.11.sdk | egrep 'MacOSX10.11.sdk'" />
+<cmdReturns name="find $$ -name MacOSX10.10.sdk | egrep 'MacOSX10.10.sdk'" />
+<cmdReturns name="find $$ -name MacOSX10.9.sdk | egrep 'MacOSX10.9.sdk'" />
+```
+
+
+(We had trouble with Matlab 2016a and Xcode, but later versions seem to be OK.)  A satisfactory return on the Mac is
+```
+MEX configured to use 'Xcode with Clang' for C language compilation.
+Warning: The MATLAB C and Fortran API has changed to support MATLAB
+	 variables with more than 2^32-1 elements. You will be required
+	 to update your code to utilize the new API.
+	 You can find more information about this at:
+	 http://www.mathworks.com/help/matlab/matlab_external/upgrading-mex-files-to-use-64-bit-api.html.
+
+To choose a different language, select one from the following:
+ mex -setup C++ 
+ mex -setup FORTRAN
+```
+
+### Linux
+
+The situation is a little different on Linux, where mostly people use `gcc`.  There are rarely problems with Linux and mex.
