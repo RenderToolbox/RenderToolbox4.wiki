@@ -60,13 +60,20 @@ There is an issue about pbrt-v2-spectral.  Running on GCE we have to move the da
 
 ## Useful commands
 
-Useful commands include finding the status of your running jobs
+Useful GCE and kubectl commands include finding the status of your running jobs
 
     'kubectl get jobs --all-namespaces' - to check the running jobs
     `gcloud --help`  - to see the Cloud Platform services you can interact with. 
     `gcloud help COMMAND` to get help on any gcloud command
      gcloud topic -h` - to learn about advanced features of the SDK like arg files and output formatting
 
+## RenderToolbox4 utilties
+
+We have the gcloud and kubernetes classes.  These are in progress.
+
+We have rtbKubectlConfig and rtbDockerConfig to make the paths to these programs right.  The kubectl one is pretty lame, but at least it reminds us of what to do.
+
+We have rtbKubernetesExists and rtbDockerExists and rtbDockerTest.
 
 ## Running "gcloud init"
 
