@@ -51,16 +51,14 @@ rtbCloudInit(hints);
 Notice that HB had to create a special docker container that wraps around the pbrt-v2-spectral and can be run on the google cloud.  The reason is that on google cloud you have to download the data from the server (which is the cloudFolder) and then return the data.  The gcloud container takes care of moving the data from the cloud bucket and then return the data there.
 
 
-## Notes
+## Useful commands
 
 Useful commands include finding the status of your running jobs
 
-    kubectl get jobs --all-namespaces
-    
-Some things to try next:
-
-* Run `gcloud --help` to see the Cloud Platform services you can interact with. And run `gcloud help COMMAND` to get help on any gcloud command.
-* Run `gcloud topic -h` to learn about advanced features of the SDK like arg files and output formatting
+    'kubectl get jobs --all-namespaces' - to check the running jobs
+    `gcloud --help`  - to see the Cloud Platform services you can interact with. 
+    `gcloud help COMMAND` to get help on any gcloud command
+     gcloud topic -h` - to learn about advanced features of the SDK like arg files and output formatting
 
 
 ## Running "gcloud init"
