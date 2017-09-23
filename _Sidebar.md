@@ -14,6 +14,6 @@
     * Mitsuba .... something
 * Computing - local and cloud
     * Local methods
-    * [Google cloud set up and use](Google-Cloud-Usage)
-    * [Aliyun setup and use](Aliyun-computing)
+    * [Google cloud engine](Google-Cloud-Usage)
+    * [Aliyun engine](Aliyun-computing)
 * [About Us](About-Us)
