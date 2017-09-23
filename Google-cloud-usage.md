@@ -63,7 +63,7 @@ Some things to try next:
 * Run `gcloud topic -h` to learn about advanced features of the SDK like arg files and output formatting
 
 
-## What gcloud init looks like
+## Running "gcloud init"
 
 ```
 gcloud init
