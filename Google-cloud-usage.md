@@ -6,7 +6,7 @@ Whether you run locally or on a Google Cloud Engine (GCE) is determined by how y
 ## Create project
 To run on the Google cloud you need an account; to set up an account, you (or your lab) needs to provide a credit card.
 
-You then create a project from the [cloud console web page](https://console.cloud.google.com).  Click on the project pull down at the upper left of the web page and add a project, giving it a reasonable name. (Google adds some numbers to insure uniqueness).  You will have to configure the project resources, mainly the properties of the storage bucket. The compute cluster used for running kubernetes will be created using Matlab functions within RenderToolbox4, so you don't have to worry about that.
+Once you have an account, you can create a project from the [cloud console web page](https://console.cloud.google.com).  Click on the project pull down at the upper left of the web page and add a project, giving it a reasonable name. (Google adds some numbers to insure uniqueness).  You will have to configure the project resources, mainly the properties of the storage bucket. The compute cluster used for running kubernetes will be created using Matlab functions within RenderToolbox4, so you don't have to worry about that.
 
 ## Add user to the project
 
