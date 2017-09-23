@@ -1,19 +1,22 @@
 ## Overview
-The rtbBatchRenderer and related commands are configured to call a docker container (pbrt-v2-spectral).  The container  is stored on dockerHub and we normally download it either locally or to a bucket on Google Cloud. Depending on how you set up "hints" slots (see below) the container will be executed either locally or on the Google Cloud.  This page describes how to configure your script and computer to execute on Google Cloud.
+The function rtbBatchRenderer (Render Toolbox Batch Renderer) and related functions manage the call of a docker container (usually pbrt-v2-spectral).  This is a critical container that implements the rendering.  The master version of the container is stored on dockerHub, and the normal control checks whether your local copy matches the master.  If it does, your local copy is used.  Otherwise, the new copy is downloaded to your disk or to a bucket on Google Cloud. 
 
+Whether you run locally or on a Google Cloud Engine (GCE) is determined by how you set up critical slots in the "hints" variable (see below). In many cases we want to render multiple images, and using a kubernetes cluster on the GCE greatly speeds up the rendering. This page describes how to configure your computer and set the parameters so that the Docker container with pbrt is executed on Google Cloud Engine.
 
 ## Create project
-Once you have a Google account set up, you can control access from the [cloud console](https://console.cloud.google.com).  You will need to provide a credit card.
+Naturally, to run on the Google cloud you need an account.   You will need to provide a credit card.
 
-You then create a project from the console page.  Choose the project pull down at the upper left and add a project with your name.  You will have to configure its resources (the storage bucket).  The compute cluster will be created using Matlab functions within RenderToolbox4, so you don't have to worry about that.
+You then create a project from the [cloud console web page](https://console.cloud.google.com).  Click on the project pull down at the upper left of the web page and add a project, giving it a reasonable name. (Google adds some numbers to insure uniqueness).  You will have to configure the project resources, mainly the properties of the storage bucket. The compute cluster used for running kubernetes will be created using Matlab functions within RenderToolbox4, so you don't have to worry about that.
 
 ## Add user to the project
 
-From the console, select the IAM & admin tab on the left. Choose the 'Add' button at the top of the screen and fill out the forms.  You will have to assign a role. Typically, lab members are Project -> Editors.  One person is the Project -> Owner.
+You control access to your project from the console page.  Select the IAM & admin tab on the left. Choose the 'Add' button at the top of the screen and fill out the forms.  You will have to assign a role. Typically, lab members are Project -> Editors.  One person is the Project -> Owner.
 
 ## Gcloud command line tools 
 
-Each user has to have access to the gcloud SDK. You will want the whole package which includes these functions [gcloud, gsutil, kubectl](https://cloud.google.com/sdk/) On a Linux machine, these should be installed for everybody.  On a Mac, you will have to download them for yourself. Once the archive is extracted, run
+The RenderToolbox4 functions address the GCE using a set of command line tools.  The Matlab calls are just wrappers that invoke these tools. For the tools to run, the user must have access to the gcloud SDK. On a Linux machine, these should be installed for everybody.  
+
+On a Mac, you will have to download them for yourself. The SDK package can be downloaded for different operating systems, and it includes these functions [gcloud, gsutil, kubectl](https://cloud.google.com/sdk/). Once the archive is downloaded and extracted, run
 
     ./google-cloud-sdk/install.sh
 
@@ -21,19 +24,17 @@ Note that you will need to make an explicit call to install kubernetess tools
 
     gcloud components install kubectl
 
-Once you download the initialization is simply this (see longer description below)
+Once you download and install, initialization is simply this
 
     gcloud init
 
-Once you run this command you will be asked to provide your Google credentials in a browser. Next select the project you will work on.
+A typical output of the gcloud init is included at the bottom of this page.
 
 (BW note) I have not yet set up the port and am getting a port 8080 error.  I am reading [these issues pages](https://github.com/kubernetes/kubernetes/issues/23726).
 
 ## RenderToolbox4 hints settings
 
-Adjusting hints lets you run either locally or on the cloud
-There are a few places you must adjust to use the google cloud.
-
+To invoke the GCE with a kubernetes cluster, you must set certain slots in the 'hints' variable created by RenderToolbox4. The critical variables are in hints.bathRenderStrategy.renderer.  If these are set properly, then the function rtbCloudInit() will call the relevant system commands to spin up the kubernetes cluster on the GCE.
 
 ```
 hints.batchRenderStrategy.renderer = RtbPBRTCloudRenderer(hints);  % NOT SURE ABOUT ORDERING BUT THIS WORKS
