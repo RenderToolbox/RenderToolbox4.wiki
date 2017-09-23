@@ -69,11 +69,22 @@ Useful GCE and kubectl commands include finding the status of your running jobs
 
 ## RenderToolbox4 utilties
 
-We have the gcloud and kubernetes classes.  These are in progress.
+We have the classes.
 
-We have rtbKubectlConfig and rtbDockerConfig to make the paths to these programs right.  The kubectl one is pretty lame, but at least it reminds us of what to do.
+    gcloud 
+    kubernetes   
 
-We have rtbKubernetesExists and rtbDockerExists and rtbDockerTest.
+These are in progress.
+
+We have 
+
+    rtbKubectlConfig 
+    rtbDockerConfig 
+    rtbKubernetesExists
+    rtbDockerExists
+    rtbDockerTest
+
+to make the paths to these programs right.  The kubectl one is pretty lame, but at least it reminds us of what to do.
 
 ## Running "gcloud init"
 
