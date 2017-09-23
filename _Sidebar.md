@@ -12,8 +12,8 @@
 * Rendering
     * PBRT, dockers, something ...
     * Mitsuba .... something
-* Computing - local and cloud
-    * Local methods
+* Computation
+    * Local
     * [Google cloud engine](Google-Cloud-Usage)
     * [Aliyun engine](Aliyun-computing)
 * [About Us](About-Us)
