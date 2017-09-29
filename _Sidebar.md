@@ -10,7 +10,7 @@
     * [mexximp](mexximp)
     * [mPbrt](mPbrt)
 * Rendering
-    * [PBRT file](PBRT_file)
+    * [PBRT file](PBRT-file)
     * PBRT batch
     * Mitsuba .... something
 * Computation
