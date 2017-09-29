@@ -1,4 +1,6 @@
-Sometimes we have a file in PBRT format and we want to use RenderToolbox4 to invoke the PBRT command to return an ISET object (either scene or oi).  This page explains how to do that.
+Sometimes we have a single file in PBRT format and we want to use RenderToolbox4 to invoke the PBRT command to return an ISET object (either scene or oi).  This page explains how to use [rtbPBRTSingleFile.m](https://github.com/RenderToolbox/RenderToolbox4/blob/cloud/Utilities/rtbPBRTSingleFile.m) to invoke the docker container (locally) on that file.
+
+The more general case, of having a series of conditions, is handled by the rtbBatchRenderer() command.
 
 (We are working with PBRT V2 files now.  In the future we should upgrade to V3, but it hasn't happened yet).
 
