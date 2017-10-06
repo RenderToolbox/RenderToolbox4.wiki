@@ -17,7 +17,7 @@
     * Local
 * Cloud usage
     * [Google setup](Google-Cloud-Usage)
-    * [gsutil commands](google-utilities)
+    * [Gcloud](google-utilities)
     * [Aliyun setup](Aliyun-computing)
-    * [ossutil commands](alibaba-utilities)
+    * [Acloud](alibaba-utilities)
 * [About Us](About-Us)
