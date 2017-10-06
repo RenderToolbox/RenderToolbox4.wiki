@@ -1,10 +1,41 @@
-In which our heros describe how to use Aliyun services (Zhenyi).
+Alibaba Cloud has a command line utility for various platforms that enables copying files between your local computer and our storage on the cloud.  This page describes how to download the utility, and then we describe the Matlab function that we are developing to use the utility to both move data and start docker computations.
 
-## Setup
+## Install
 
-Install oss utility from Alibaba Cloud.  The [downloads are here](https://www.alibabacloud.com/help/doc-detail/50452.htm). 
+We are using the ossutil function.  While this is not a complete tool, it has the functionality we need at this point.  Alibaba recommends using this rather than osscmd which works within Python.
 
-## Alicloud set up
+The [download page is here](https://www.alibabacloud.com/help/doc-detail/50452.htm). When we downloaded to the the /Applications folder on the MAC, the permissions were not correct. As they suggest on the page we had to set the permissions from the command line.  Also, we moved the file to the more generic name, ossutil.
+
+    cd /Applications
+    chmod 755 ossutilmac64
+    mv ossutilmac64 ossutil
+
+## The Wandell Lab account on Alibaba Cloud
+
+The general instructions for configuring your [Alibaba OSS Services are here](https://www.alibabacloud.com/help/doc-detail/50452.htm). What we did was run the configuration utility, which poses a set of questions
+
+```
+ossutil config
+./ossutil config -L en
+
+Please enter the config file path(default /Users/wandell/.ossutilconfig, carriage return will use the default path. 
+If you specified this option to other path, you should specify --config-file option to the path when you use other commands):
+
+No config file entered, will use the default config file /Users/wandell/.ossutilconfig
+
+For the following settings, carriage return means skip the configuration. 
+Please try "help config" to see the meaning of the settings.
+
+Please enter language(CH/EN, default is:CH, the configuration will go into effect after the command successfully executed):EN
+Please enter accessKeySecret: ******
+Please enter stsToken: (leave this blank)
+Please enter endpoint:oss-us-west-1.aliyuncs.com
+Please enter accessKeyID: *******
+To get the token for the Wandell Lab see Zhenyi.  
+
+```
+
+Once you have the token, you can set up to access all Alibaba Cloud services (ossutilmac64, kubernetes implementation, and all services).  To 
 
 ZenhyiLiu and WingYang had an alibaba account. 
 
