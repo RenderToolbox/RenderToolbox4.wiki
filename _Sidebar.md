@@ -15,7 +15,9 @@
     * Mitsuba .... something
 * Computation
     * Local
-* Cloud provider setup
-    * [Google cloud engine](Google-Cloud-Usage)
-    * [Aliyun engine](Aliyun-computing)
+* Cloud usage
+    * [Google setup](Google-Cloud-Usage)
+    * [gsutil commands](google-utilities)
+    * [Aliyun setup](Aliyun-computing)
+    * [ossutil commands](alibaba-utilities)
 * [About Us](About-Us)
