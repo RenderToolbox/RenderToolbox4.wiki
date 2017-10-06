@@ -1,6 +1,6 @@
 Alibaba Cloud has a command line utility for various platforms that enables copying files between your local computer and our storage on the cloud.  This page describes how to download the utility, and then we describe the Matlab function that we are developing to use the utility to both move data and start docker computations.
 
-## Install
+## Install - command line
 
 We are using the ossutil function.  While this is not a complete tool, it has the functionality we need at this point.  Alibaba recommends using this rather than osscmd which works within Python.
 
@@ -41,4 +41,9 @@ We are using ossutil to set up access to all Alibaba Cloud services (kubernetes 
 
 ## Additional resources
 
+### Alibaba App
+There is a GUI for the ossutil accessible for the [Alibaba console](oss.console.aliyun.com) page.  But we are not encouraging the use of this app.
+
+
+### Kubernetes
 We used [this alibaba page](https://help.aliyun.com/document_detail/53752.html?spm=5176.doc53751.6.805.uNzuIf) instructions to build up an ECS (elastic compute service) cluster that works with kubernetes (k8s).  It is k8s because there is a convention to use the first letter, the number of in between letters, and the last letter.
