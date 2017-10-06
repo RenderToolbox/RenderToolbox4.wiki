@@ -1,1 +1,0 @@
-In which we describe how we control google infrastructure from Matlab and the gsutil command.
