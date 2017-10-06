@@ -7,11 +7,16 @@ The installation consists of 5 steps. Make sure you are following the instructio
 ## Step 1.  Download repositories from github (For both MacOS and Linux) 
 You will want to install a set of closely related toolboxes to make the most out of CISET. First create a local directory in terminal (i.e git_repo in this example) and use git to download the following repositories:
 
-    git clone https://github.com/scienstanford/ciset.git
     git clone https://github.com/RenderToolbox/RenderToolbox4.git
     git clone https://github.com/RenderToolbox/mexximp.git
     git clone https://github.com/RenderToolbox/mPbrt
+
+    # Ask us for access
     git clone https://github.com/imageval/iset.git
+    
+    # This is optional for some users.
+    git clone https://github.com/scienstanford/ciset.git
+
 
 We suggest that you arrange them in this nested way.  This arrangement makes it easier to set your Matlab path
 ![file_arrangement](https://github.com/RenderToolbox/RenderToolbox4/wiki/images/file_arrangement.png)
