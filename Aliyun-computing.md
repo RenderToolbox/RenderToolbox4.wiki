@@ -37,8 +37,8 @@ To get the token for the Wandell Lab see Zhenyi.
 
 ```
 
-We are using ossutil to set up access to all Alibaba Cloud services (ossutilmac64, kubernetes implementation, and all services). 
+We are using ossutil to set up access to all Alibaba Cloud services (kubernetes and data storage services). 
 
 ## Additional resources
 
-We used [this alibaba page](https://help.aliyun.com/document_detail/53752.html?spm=5176.doc53751.6.805.uNzuIf) instructions to build up an ECS (elastic compute service) cluster that works with kubernetes (k8s).  It is k8s because we use the first letter, the number of in between letters, and the last letter.
+We used [this alibaba page](https://help.aliyun.com/document_detail/53752.html?spm=5176.doc53751.6.805.uNzuIf) instructions to build up an ECS (elastic compute service) cluster that works with kubernetes (k8s).  It is k8s because there is a convention to use the first letter, the number of in between letters, and the last letter.
