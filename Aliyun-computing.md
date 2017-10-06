@@ -1,5 +1,8 @@
 In which our heros describe how to use Aliyun services (Zhenyi).
 
+## Setup
+
+Install oss utility from Alibaba Cloud.  The [downloads are here](https://www.alibabacloud.com/help/doc-detail/50452.htm). 
 
 ## Alicloud set up
 
