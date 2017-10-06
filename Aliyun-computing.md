@@ -18,8 +18,10 @@ The general instructions for configuring your [Alibaba OSS Services are here](ht
 ossutil config
 ./ossutil config -L en
 
-Please enter the config file path(default /Users/wandell/.ossutilconfig, carriage return will use the default path. 
-If you specified this option to other path, you should specify --config-file option to the path when you use other commands):
+Please enter the config file path(default /Users/wandell/.ossutilconfig, carriage return 
+will use the default path. 
+If you specified this option to other path, you should specify --config-file option 
+to the path when you use other commands):
 
 No config file entered, will use the default config file /Users/wandell/.ossutilconfig
 
@@ -35,8 +37,8 @@ To get the token for the Wandell Lab see Zhenyi.
 
 ```
 
-Once you have the token, you can set up to access all Alibaba Cloud services (ossutilmac64, kubernetes implementation, and all services).  To 
+We are using ossutil to set up access to all Alibaba Cloud services (ossutilmac64, kubernetes implementation, and all services). 
 
-ZenhyiLiu and WingYang had an alibaba account. 
+## Additional resources
 
 We used [this alibaba page](https://help.aliyun.com/document_detail/53752.html?spm=5176.doc53751.6.805.uNzuIf) instructions to build up an ECS (elastic compute service) cluster that works with kubernetes (k8s).  It is k8s because we use the first letter, the number of in between letters, and the last letter.
