@@ -17,14 +17,10 @@ You will want to install a set of closely related toolboxes to make the most out
     # This is optional for some users.
     git clone https://github.com/scienstanford/ciset.git
 
-
-We suggest that you arrange them this way and set your Matlab path to include them all.
-![file_arrangement](https://github.com/RenderToolbox/RenderToolbox4/wiki/images/file_arrangement.png)
-
-This is only a suggestion; you can organize them as you like. Just make sure the directories are all on your Matlab path.
+You can organize the directories as you like. Just make sure they are all on your Matlab path.
 
 ## Step 2. Install assimp and openexr in terminal 
-### 2.1 MacOS Version  
+### 2.1 MacOS  
 
 In MacOS system, we use Homebrew to install assimp and openexr. If you do not yet have Homebrew installed, we suggest you [get it](https://brew.sh/). This is the command used to install Homebrew on MacOS
 
@@ -43,7 +39,7 @@ Use the following commands to install assimp and openexr:
     brew install assimp
     brew install openexr
 
-### 2.2 Linux Version
+### 2.2 Linux
 
 We have installed on our Ubuntu Linux platform. We use the apt-get package manager to install **libopenexr**:
      
