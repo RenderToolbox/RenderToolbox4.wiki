@@ -18,7 +18,7 @@ You will want to install a set of closely related toolboxes to make the most out
     git clone https://github.com/scienstanford/ciset.git
 
 
-We suggest that you arrange them in this nested way.  This arrangement makes it easier to set your Matlab path
+We suggest that you arrange them this way and set your Matlab path to include them all.
 ![file_arrangement](https://github.com/RenderToolbox/RenderToolbox4/wiki/images/file_arrangement.png)
 
 This is only a suggestion; you can organize them as you like. Just make sure the directories are all on your Matlab path.
