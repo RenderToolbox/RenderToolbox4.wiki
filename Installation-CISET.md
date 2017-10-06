@@ -2,9 +2,9 @@
 
 This document helps you install RenderToolbox4 and the Computational Image Systems Engineering toolbox (CISET) on a Mac OS and Linux system. These two toolboxes are being co-developed, though both can be useful on their own.
 
-The installation consists of 5 steps. Make sure you are following the instructions of your operating system. At the end of document, we describe a few issues that you may encounter in the process of installation. Feel free to contact us about errors or to offer suggestions. 
+The installation consists of 5 steps. Please follow the instructions for your operating system (MacOS or Linux). At the end of document, we describe a few issues that you may encounter in the process of installation. Feel free to contact us about errors or to offer suggestions. 
 
-## Step 1.  Download repositories from github (For both MacOS and Linux) 
+## Step 1.  Download repositories from github
 You will want to install a set of closely related toolboxes to make the most out of CISET. First create a local directory in terminal (i.e git_repo in this example) and use git to download the following repositories:
 
     git clone https://github.com/RenderToolbox/RenderToolbox4.git
@@ -62,7 +62,7 @@ Finally, when you use ['assimp' on Linux](https://github.com/RenderToolbox/mexxi
 
     export LD_PRELOAD=/usr/lib/x86_64-linux-gnu/libstdc++.so.6
 
-## Step 3. Installing Docker (For both MacOs and Linux) 
+## Step 3. Installing Docker 
 
 Download and install the community edition of [Docker](https://www.docker.com/).  The docker default memory allocation is small (2 GB and 2 CPUs).  You might want to adjust it to 6 or 8 GB and 3 or 4 CPUs in the preferences page under "Advanced".
 
