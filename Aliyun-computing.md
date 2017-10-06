@@ -42,8 +42,7 @@ We are using ossutil to set up access to all Alibaba Cloud services (kubernetes 
 ## Additional resources
 
 ### Alibaba App
-There is a GUI for the ossutil accessible for the [Alibaba console](oss.console.aliyun.com) page.  But we are not encouraging the use of this app.
-
+There is a GUI for the ossutil accessible after logging in on the [Alibaba console page](https://oss.console.aliyun.com).  We are not (yet) encouraging the use of this app.
 
 ### Kubernetes
 We used [this alibaba page](https://help.aliyun.com/document_detail/53752.html?spm=5176.doc53751.6.805.uNzuIf) instructions to build up an ECS (elastic compute service) cluster that works with kubernetes (k8s).  It is k8s because there is a convention to use the first letter, the number of in between letters, and the last letter.
