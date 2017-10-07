@@ -20,7 +20,7 @@ RenderToolbox uses [Assimp](http://www.assimp.org/) to read scene files into mem
 
 ## Batch Processing
 RenderToolbox has a "batch renderer", which runs in Matlab.  The batch renderer can manipulate a scene loaded by Assimp and produce a family of renderer-native scene files, each of which may differ by parameter values.
-Parameters and values are defined in a [[conditions file|Conditions File Format]] and assigned to parts of the scene in a [[mappings file|Mappings File Format]].
+Parameters and values are defined in a [[conditions file|Conditions File Format]] and assigned to parts of the scene.  UPenn uses [[mappings file|Mappings File Format]] to coordinate with the conditions; Stanford uses [remodeler functions](https://github.com/RenderToolbox/RenderToolbox4/tree/master/ExampleScenes/IsetbioExamples/ChessSet) for this purpose.  Both are means that enable RenderToolbox4 to modify the PBRT file to align with the conditions file.
 
 Examples of values that can be assigned to the scene are multi-spectral reflectances and illuminant spectra.
 
