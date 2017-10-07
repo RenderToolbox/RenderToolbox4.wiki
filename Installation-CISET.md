@@ -106,7 +106,7 @@ When the program finishes, you should see a image as below:
 
 ![Front Page](https://github.com/RenderToolbox/RenderToolbox4/wiki/images/rtbMakeChessSet.png)
 
-# Possible issues
+# Troubleshooting
 
 ## Mac OS brew issues
 
