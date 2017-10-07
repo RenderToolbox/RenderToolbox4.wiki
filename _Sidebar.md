@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Conceptual overview](Overview)
 * [How it works](How-it-works)
-* [Installation](Installation-CISET)
+* [Installation](Installation)
 * Scene construction and translation
     * [Blender and Python](BlenderPython)
     * [Python driving blender](Python-driven-blender)
