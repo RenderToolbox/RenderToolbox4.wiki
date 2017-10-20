@@ -1,3 +1,3 @@
-Alibaba compute resources are managed by the Resource Orchestration Services (ROS) and ossutil commands. Please see (Aliyun setup) for installation instructions.
+Alibaba compute resources are managed by the Resource Orchestration Services (ROS) and ossutil commands. Please see [Aliyun setup] for installation instructions.
 
 Installation instructions are found on the page ...
