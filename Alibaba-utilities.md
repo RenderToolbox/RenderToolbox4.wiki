@@ -1,3 +1,3 @@
-Alibaba compute resources are managed by th Resource Orchestration Services (ROS). We use this as a command line interface to set up K8S clusters.  Data management, such as copying, listing, and deleting files, is managed by the ossutil.  You will need both of these to be installed to run on Aliyun.
+Alibaba compute resources are managed by the Resource Orchestration Services (ROS) and ossutil commands. Please see Aliyun setup for installation instructions.
 
 Installation instructions are found on the page ...
