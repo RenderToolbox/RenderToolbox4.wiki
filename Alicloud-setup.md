@@ -7,6 +7,10 @@ The [ossutil download page is here](https://www.alibabacloud.com/help/doc-detail
     chmod 755 ossutilmac64
     mv ossutilmac64 ossutil
 
+You can test that ossutil and the acloud Matlab objects are installed correctly using the Matlab validation script 
+
+    v_acloudTest
+
 **Note**:  We are using the ossutil function.  While this is not a complete tool, it has the functionality we need at this point.  Alibaba recommends using this rather than osscmd which works within Python.
 
 ## Install ros
