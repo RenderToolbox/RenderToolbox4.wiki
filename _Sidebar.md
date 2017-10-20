@@ -14,8 +14,8 @@
 * Computation
     * Local
 * Cloud usage
-    * [Google setup](Google-Cloud-Usage)
-    * [Gcloud](google-utilities)
-    * [Aliyun setup](Aliyun-computing)
-    * [Acloud](alibaba-utilities)
+    * [Google setup](Google-setup)
+    * [Gcloud](Google-utilities)
+    * [Alicloud setup](Alicloud-setup)
+    * [Acloud](Alicloud-utilities)
 * [About Us](About-Us)
