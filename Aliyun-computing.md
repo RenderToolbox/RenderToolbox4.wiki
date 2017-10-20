@@ -53,4 +53,5 @@ We are using ossutil to set up access to all Alibaba Cloud services (kubernetes 
 There is a GUI for the ossutil accessible, [you can download it here](https://oss.aliyuncs.com/marketsupplier1188576972723562/aa671dea-dcb8-4e67-be3e-32a758761ce7.zip?spm=5176.8466032.adossclient.dmac.6f21d58bW0S5Ak&file=aa671dea-dcb8-4e67-be3e-32a758761ce7.zip).  We are not (yet) encouraging the use of this app.
 
 ### Kubernetes
-We used [this alibaba page](https://help.aliyun.com/document_detail/53752.html?spm=5176.doc53751.6.805.uNzuIf) instructions to build up an ECS (elastic compute service) cluster that works with kubernetes (k8s).  It is k8s because there is a convention to use the first letter, the number of in between letters, and the last letter.
+We used [this alibaba page](https://help.aliyun.com/document_detail/53752.html?spm=5176.doc53751.6.805.uNzuIf) instructions to build up an ECS (elastic compute service) cluster that works with kubernetes (k8s).  It is k8s because there is a convention to use the first letter, the number of in between letters, and the last letter.  But you shouldn't have to use these instructions.  If life is good, the Matlab acloud class will start up and stop your k8s clusters.
+
