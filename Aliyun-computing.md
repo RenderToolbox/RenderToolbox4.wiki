@@ -1,6 +1,6 @@
-Alibaba Cloud has a command line utility for various platforms that enables copying files between your local computer and our storage on the cloud.  This page describes how to download the utility, and then we describe the Matlab function that we are developing to use the utility to both move data and start docker computations.
+Alibaba Cloud has a command line utility for various platforms that enables copying files between your local computer and our storage on the cloud. It also has a method for allocating resources (Resource Orchestration Services, ROS). This page describes how to download these utilities. In subsequent pages we describe the Matlab functions that invoke these utilities to move data, start k8s clusters, and run docker computations.
 
-## Install - command line
+## Install ossutil
 
 We are using the ossutil function.  While this is not a complete tool, it has the functionality we need at this point.  Alibaba recommends using this rather than osscmd which works within Python.
 
@@ -9,6 +9,9 @@ The [download page is here](https://www.alibabacloud.com/help/doc-detail/50452.h
     cd /Applications
     chmod 755 ossutilmac64
     mv ossutilmac64 ossutil
+
+## Install ossutil
+ the [Alibaba platform is here](https://www.alibabacloud.com/help/doc-detail/57847.htm?spm=a3c0i.o57843en.b99.58.88f3249s1X2tL). 
 
 ## The Wandell Lab account on Alibaba Cloud
 
