@@ -1,17 +1,23 @@
 Alibaba Cloud has a command line utility for various platforms that enables copying files between your local computer and our storage on the cloud. It also has a method for allocating resources (Resource Orchestration Services, ROS). This page describes how to download these utilities. In subsequent pages we describe the Matlab functions that invoke these utilities to move data, start k8s clusters, and run docker computations.
 
 ## Install ossutil
-
 We are using the ossutil function.  While this is not a complete tool, it has the functionality we need at this point.  Alibaba recommends using this rather than osscmd which works within Python.
 
-The [download page is here](https://www.alibabacloud.com/help/doc-detail/50452.htm). When we downloaded to the the /Applications folder on the MAC, the permissions were not correct. As they suggest on the page we had to set the permissions from the command line.  Also, we moved the file to the more generic name, ossutil.
+The [download page is here](https://www.alibabacloud.com/help/doc-detail/50452.htm). When we downloaded to the /Applications folder on the MAC, the permissions were not correct. As they suggest on the page we had to set the permissions from the command line.  Also, we moved the file to the more generic name, ossutil.
 
     cd /Applications
     chmod 755 ossutilmac64
     mv ossutilmac64 ossutil
 
-## Install ossutil
- the [Alibaba platform is here](https://www.alibabacloud.com/help/doc-detail/57847.htm?spm=a3c0i.o57843en.b99.58.88f3249s1X2tL). 
+## Install ros
+
+The [quick installation for ros is here](https://www.alibabacloud.com/help/doc-detail/57843.htm?spm=a3c0i.o57847en.b99.57.453a500a6nVVaQ). The best way on a MAC is to use pip
+
+    pip install aliyun-ros-cli
+
+If you don't have pip, we suggest you get it. 
+
+Instructions for using the [ROS utility are here](https://www.alibabacloud.com/help/doc-detail/57843.htm?spm=a3c0i.o57847en.b99.57.453a500a6nVVaQ). 
 
 ## The Wandell Lab account on Alibaba Cloud
 
