@@ -1,1 +1,3 @@
-In which we describe how we control the alibaba cloud using the ossutil commands from within Matlab.
+Alibaba compute resources are managed by th Resource Orchestration Services (ROS). We use this as a command line interface to set up K8S clusters.  Data management, such as copying, listing, and deleting files, is managed by the ossutil.  You will need both of these to be installed to run on Aliyun.
+
+Installation instructions are found on the page ...
