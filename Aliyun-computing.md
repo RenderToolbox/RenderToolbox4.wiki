@@ -7,14 +7,14 @@ The [ossutil download page is here](https://www.alibabacloud.com/help/doc-detail
     chmod 755 ossutilmac64
     mv ossutilmac64 ossutil
 
-Note:  We are using the ossutil function.  While this is not a complete tool, it has the functionality we need at this point.  Alibaba recommends using this rather than osscmd which works within Python.
+**Note**:  We are using the ossutil function.  While this is not a complete tool, it has the functionality we need at this point.  Alibaba recommends using this rather than osscmd which works within Python.
 
 ## Install ros
 The [quick installation for ros is here](https://www.alibabacloud.com/help/doc-detail/57843.htm?spm=a3c0i.o57847en.b99.57.453a500a6nVVaQ). The best way on a MAC is to use pip (If you don't have pip, we suggest you get it.  The Internet is filled with tutorials on how to do this.)
 
     pip install aliyun-ros-cli
 
-Important:  Alibaba only supports Python 2.7, not the later versions.  Yes, we know that Python is infinitely superior in all ways to Matlab.
+**Note**:  Alibaba only supports Python 2.7, not the later versions.  Yes, we know that Python is infinitely superior in all ways to Matlab.
 
 Instructions for using the [ROS utility are here](https://www.alibabacloud.com/help/doc-detail/57843.htm?spm=a3c0i.o57847en.b99.57.453a500a6nVVaQ). 
 
