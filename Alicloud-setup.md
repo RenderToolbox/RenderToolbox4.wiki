@@ -49,6 +49,12 @@ The [quick installation for ros is here](https://www.alibabacloud.com/help/doc-d
 
 **Note**:  Alibaba only supports Python 2.7, not the later versions.  Yes, we know that Python is infinitely superior in all ways to Matlab.
 
+To configure ros you must have Python 2.7 installed (for example Anaconda is popular). You can set your user data for ros with this command
+
+    python ros set-userdata --key-id access-key --key-secret access-secret --region us-west-1
+
+Please get the access-key and access-secret from Zhenyi
+
 Instructions for using the [ROS utility are here](https://www.alibabacloud.com/help/doc-detail/57843.htm?spm=a3c0i.o57847en.b99.57.453a500a6nVVaQ). 
 
 ## Additional resources
