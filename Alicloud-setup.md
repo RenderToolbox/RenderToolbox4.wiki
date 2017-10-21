@@ -1,4 +1,4 @@
-Alibaba Cloud has a command line utility for various platforms that enables copying files between your local computer and our storage on the cloud. It also has a method for allocating resources (Resource Orchestration Services, ROS). This page describes how to download these utilities. In subsequent pages we describe the Matlab functions that invoke these utilities to move data, start k8s clusters, and run docker computations.
+Alibaba Cloud has a command line utility, **ossutil**, for various platforms that enables copying files between your local computer and our storage on the cloud. It also has a method for resource orchestration services (**ros**). This page describes how to download, install, and test these utilities. In [Alicloud](Alicloud-utilities) we describe the Matlab functions that use these utilities to move data, start k8s clusters, and run docker computations.
 
 ## Install ossutil
 The [ossutil download page is here](https://www.alibabacloud.com/help/doc-detail/50452.htm). When we downloaded to the /Applications folder on the MAC, the permissions were not correct. As they suggest on the page we had to set the permissions from the command line.  Also, we moved the file to the more generic name, ossutil.
@@ -7,20 +7,7 @@ The [ossutil download page is here](https://www.alibabacloud.com/help/doc-detail
     chmod 755 ossutilmac64
     mv ossutilmac64 ossutil
 
-You can test that ossutil and the acloud Matlab objects are installed correctly using the Matlab validation script 
-
-    v_acloudTest
-
 **Note**:  We are using the ossutil function.  While this is not a complete tool, it has the functionality we need at this point.  Alibaba recommends using this rather than osscmd which works within Python.
-
-## Install ros
-The [quick installation for ros is here](https://www.alibabacloud.com/help/doc-detail/57843.htm?spm=a3c0i.o57847en.b99.57.453a500a6nVVaQ). The best way on a MAC is to use pip (If you don't have pip, we suggest you get it.  The Internet is filled with tutorials on how to do this.)
-
-    pip install aliyun-ros-cli
-
-**Note**:  Alibaba only supports Python 2.7, not the later versions.  Yes, we know that Python is infinitely superior in all ways to Matlab.
-
-Instructions for using the [ROS utility are here](https://www.alibabacloud.com/help/doc-detail/57843.htm?spm=a3c0i.o57847en.b99.57.453a500a6nVVaQ). 
 
 ## The Wandell Lab account on Alibaba Cloud
 
@@ -50,6 +37,19 @@ To get the token for the Wandell Lab see Zhenyi.
 ```
 
 We are using ossutil to set up access to all Alibaba Cloud services (kubernetes and data storage services). 
+
+You can test that ossutil and the acloud Matlab objects are installed correctly using the Matlab validation script 
+
+    v_acloudTest
+
+## Install ros
+The [quick installation for ros is here](https://www.alibabacloud.com/help/doc-detail/57843.htm?spm=a3c0i.o57847en.b99.57.453a500a6nVVaQ). The best way on a MAC is to use pip (If you don't have pip, we suggest you get it.  The Internet is filled with tutorials on how to do this.)
+
+    pip install aliyun-ros-cli
+
+**Note**:  Alibaba only supports Python 2.7, not the later versions.  Yes, we know that Python is infinitely superior in all ways to Matlab.
+
+Instructions for using the [ROS utility are here](https://www.alibabacloud.com/help/doc-detail/57843.htm?spm=a3c0i.o57847en.b99.57.453a500a6nVVaQ). 
 
 ## Additional resources
 
