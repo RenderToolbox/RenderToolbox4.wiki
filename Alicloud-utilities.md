@@ -13,7 +13,7 @@ WorkerType = MasterType;          % Match the workers to the master or use anoth
 NumberWorkerNodes = '2';          % A string, though we are planning to make it a number
 Password   = 'yourPassword';      % Creating a password for this cluster
 [result, status, masterIp, cmd] = alicloud.k8sCreate(StackName, MasterType, ... 
-                                            WorkerType,NumberWorkerNodes,'Password',Password);
+                                            WorkerType,NumberWorkerNodes,Password);
 
 % Copy kube config file from the alicloud master machine to local machine.
 cmd = sprintf('scp root@%s:/etc/kubernetes/kube.conf $HOME/.kube/config',masterIp);
