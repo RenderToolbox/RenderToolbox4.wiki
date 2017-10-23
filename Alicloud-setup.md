@@ -57,8 +57,8 @@ You will be queried for the access-key, access-secret and us-west-1.
 
 ```
 Please set Aliyun access info first.
-Enter your access key id:LTAIjNCTAolgmJt8
-Enter your access key secret, without quote:Gcq1x7PjOTy0R5U8920GoNJIU2NZYi
+Enter your access key id: <string here>
+Enter your access key secret, without quote: <string here>
 Enter default region id, without quote:us-west-1
 Write : /Users/wandell/anaconda/ros/ros.conf
 ```
