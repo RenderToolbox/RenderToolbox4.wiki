@@ -10,7 +10,7 @@ You will want to install a set of closely related toolboxes to make the most out
     git clone https://github.com/RenderToolbox/RenderToolbox4.git
     git clone https://github.com/RenderToolbox/mexximp.git
     git clone https://github.com/RenderToolbox/mPbrt
-    git clone https://github.com/gllmflndn/JSONio
+    git clone https://github.com/gllmflndn/JSONio    (For Cloud usage)
 
 
     # Ask us for access
