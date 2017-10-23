@@ -53,7 +53,16 @@ To configure ros you must have Python 2.7 installed (for example Anaconda is pop
 
     python <full path to ros>
 
-You will be queried for the access-key, access-secret and us-west-1. Please get the access-key and access-secret from Zhenyi (or Brian).
+You will be queried for the access-key, access-secret and us-west-1. 
+
+```
+Please set Aliyun access info first.
+Enter your access key id:LTAIjNCTAolgmJt8
+Enter your access key secret, without quote:Gcq1x7PjOTy0R5U8920GoNJIU2NZYi
+Enter default region id, without quote:us-west-1
+Write : /Users/wandell/anaconda/ros/ros.conf
+```
+Please get the access-key and access-secret from Zhenyi (or Brian).
 
 Instructions for using the [ROS utility are here](https://www.alibabacloud.com/help/doc-detail/57843.htm?spm=a3c0i.o57847en.b99.57.453a500a6nVVaQ). 
 
