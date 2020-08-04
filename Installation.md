@@ -89,11 +89,13 @@ Second, change into the mexximp directory (RenderToolbox4/mexximp/makeMexximp.m)
 
     makeMexximp
 
-You may get some warnings, but we think that's OK.
+You may get some warnings, but we think that's OK. If you have also installed a mexximp_binary toolbox (which will happen if you use ToolboxToolbox to do the install), copy the mex files you built into mexximp_binary_build as well.
 
 Third, change into the directory (RenderToolbox4/Utilities/ReadMultispectralEXR/ReadMultichannelEXR/) and run 
 
      rtbMakeReadMultichannelEXR
+
+If you have also installed a RenderToolbox4_binary toolbox (which will happen if you use ToolboxToolbox to do the install), copy the mex file you built into RenderToolbox4_binary/build as well.
 
 Fourth, configure RenderToolbox4 preferences by using the template provided in the root directory of RenderToolBox 4. For many people, you can initialize by simply running
 
