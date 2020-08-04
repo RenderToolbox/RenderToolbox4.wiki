@@ -60,6 +60,8 @@ To install assimp, first you need to download the source code using:
 
     git clone https://github.com/assimp/assimp.git
 
+(You will need to figure out how to get version 4.1.0, which we have not done yet.  The above gets the current version.)
+
 Go to the source folder ( cd assimp/) and type the following command:
 
     cmake CMakeLists.txt -G 'Unix Makefiles'
