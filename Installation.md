@@ -36,10 +36,15 @@ To update Homebrew:
 
     brew update
 
-Use the following commands to install assimp and openexr: 
+Use the following command to install openexr: 
 
-    brew install assimp
     brew install openexr
+
+Assimp is a little trickier.  RTB 4 works with version 4.1.0 of Assimp, which is no longer current.  We need to install that version, and the basic homebrew system is not set up to do so.  The easiest way we have found to install 4.1.0 is to use the script brewv.sh, which we have included in the Admin directory of RTB 4.  Download this file to your computer and open a terminal window.  Change the working directory to wherever you put brewv.sh, make it executable, and run:
+
+    cd <wherever_you_put_it>
+    chmod a+x brewv.sh
+    ./brewv.sh assimp 4.1.0
 
 ### 2.2 Linux
 
