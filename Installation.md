@@ -13,10 +13,8 @@ You will want to install a set of closely related toolboxes to make the most out
     git clone https://github.com/gllmflndn/JSONio    (For Cloud usage)
 
 
-    # Ask us for access
-    git clone https://github.com/imageval/iset.git
-    
-    # This is optional for some users.
+    # To use CISET with RTB
+    git clone https://github.com/iset/isetcam.git
     git clone https://github.com/scienstanford/ciset.git
 
 You can organize the directories as you like. Just make sure they are all on your Matlab path.
