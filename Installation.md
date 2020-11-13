@@ -18,11 +18,8 @@ You will also need two functions from Mathworks Central (xml2struct and struct2x
     https://www.mathworks.com/matlabcentral/mlc-downloads/downloads/submissions/59411/versions/1/download/zip
     https://www.mathworks.com/matlabcentral/mlc-downloads/downloads/submissions/28518/versions/9/download/zip
 
+To use CISET with RTB, also get
 
-"url": "https://github.com/RenderToolbox/pbrt2iset.git"
-
-
-    # To use CISET with RTB
     git clone https://github.com/iset/isetcam.git OR git clone https://github.com/isetbio/isetbio.git
     git clone https://github.com/scienstanford/ciset.git
     git clone https://github.com/RenderToolbox/pbrt2iset.git
