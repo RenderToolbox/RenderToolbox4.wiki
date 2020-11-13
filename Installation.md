@@ -42,7 +42,18 @@ Assimp is a little trickier.  RTB 4 works with version 4.1.0 of Assimp, which is
 
     cd <wherever_you_put_it>
     chmod a+x brewv.sh
-    ./brewv.sh assimp 4.1.0
+    ./brewv.sh install assimp 4.1.0
+
+If this doesn't work, an alternative is to use CMake.  Here are instructions from Jenny Bosten, who got this to work:
+
+    Download cmake and used this line in readme.rst to build and install
+    ./bootstrap && make && sudo make install
+    Download the source code for Assimp 4.1.0 (https://github.com/assimp/assimp/releases/tag/v4.1.0/)
+    Follow the INSTALL text file and run
+    cmake CMakeLists.txt -G 'Unix Makefiles'
+    make
+    Assimp ends up installed in a location other than that expected in makeMexximp.m
+    So, either change the paths in makeMexximp.m, or else move assimp to /usr/local/Cellar
 
 ### 2.2 Linux
 
