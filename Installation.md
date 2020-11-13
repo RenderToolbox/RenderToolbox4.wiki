@@ -9,13 +9,29 @@ You will want to install a set of closely related toolboxes to make the most out
 
     git clone https://github.com/RenderToolbox/RenderToolbox4.git
     git clone https://github.com/RenderToolbox/mexximp.git
-    git clone https://github.com/RenderToolbox/mPbrt
+    git clone https://github.com/RenderToolbox/mPbrt.git
+    git clone https://github.com/RenderToolbox/mMitsuba.git
     git clone https://github.com/gllmflndn/JSONio    (For Cloud usage)
 
 
+I looked more carefully at our ToolboxToolbox configuration for RenderToolbox4. Looks we also put on our path
+
+"url": "https://github.com/RenderToolbox/mPbrt.git"
+"https://www.mathworks.com/matlabcentral/mlc-downloads/downloads/submissions/59411/versions/1/download/zip"
+"https://www.mathworks.com/matlabcentral/mlc-downloads/downloads/submissions/28518/versions/9/download/zip"
+
+"url": "https://github.com/RenderToolbox/pbrt2iset.git"
+"https://github.com/RenderToolbox/SphereRendererToolbox.git"
+"url": "https://github.com/Psychtoolbox-3/Psychtoolbox-3.git"
+
+
+
+
     # To use CISET with RTB
-    git clone https://github.com/iset/isetcam.git
+    git clone https://github.com/iset/isetcam.git OR git clone https://github.com/isetbio/isetbio.git
     git clone https://github.com/scienstanford/ciset.git
+    git clone https://github.com/RenderToolbox/pbrt2iset.git
+
 
 You can organize the directories as you like. Just make sure they are all on your Matlab path.
 
