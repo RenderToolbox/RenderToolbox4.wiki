@@ -13,18 +13,13 @@ You will want to install a set of closely related toolboxes to make the most out
     git clone https://github.com/RenderToolbox/mMitsuba.git
     git clone https://github.com/gllmflndn/JSONio    (For Cloud usage)
 
+You will also need two functions from Mathworks Central (xml2struct and struct2xml)
 
-I looked more carefully at our ToolboxToolbox configuration for RenderToolbox4. Looks we also put on our path
+    https://www.mathworks.com/matlabcentral/mlc-downloads/downloads/submissions/59411/versions/1/download/zip
+    https://www.mathworks.com/matlabcentral/mlc-downloads/downloads/submissions/28518/versions/9/download/zip
 
-"url": "https://github.com/RenderToolbox/mPbrt.git"
-"https://www.mathworks.com/matlabcentral/mlc-downloads/downloads/submissions/59411/versions/1/download/zip"
-"https://www.mathworks.com/matlabcentral/mlc-downloads/downloads/submissions/28518/versions/9/download/zip"
 
 "url": "https://github.com/RenderToolbox/pbrt2iset.git"
-"https://github.com/RenderToolbox/SphereRendererToolbox.git"
-"url": "https://github.com/Psychtoolbox-3/Psychtoolbox-3.git"
-
-
 
 
     # To use CISET with RTB
@@ -32,6 +27,9 @@ I looked more carefully at our ToolboxToolbox configuration for RenderToolbox4. 
     git clone https://github.com/scienstanford/ciset.git
     git clone https://github.com/RenderToolbox/pbrt2iset.git
 
+Finally, we have these two additional toolboxes on our path when we use RTB, but you may not need them.
+    git clone https://github.com/RenderToolbox/SphereRendererToolbox.git
+    git clone https://github.com/Psychtoolbox-3/Psychtoolbox-3.git
 
 You can organize the directories as you like. Just make sure they are all on your Matlab path.
 
